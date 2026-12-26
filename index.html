@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flag Template Emoji · 全部 365 面旗帜</title>
+<style>
+@font-face { font-family: BC; src: url("fonts/current/FlagEmoji-Bitmap.ttf") format("truetype"); }
+@font-face { font-family: BW; src: url("fonts/current/FlagEmoji-Bitmap.woff2") format("woff2"); }
+@font-face { font-family: CT; src: url("fonts/current/FlagEmoji-COLR.ttf") format("truetype"); }
+@font-face { font-family: CW; src: url("fonts/current/FlagEmoji-COLR.woff2") format("woff2"); }
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #0d1622; color: #edf3fb; font-family: Arial, "Microsoft YaHei", sans-serif; line-height: 1.5; }
+.variant-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.page { max-width: 1560px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 44px) 64px; }
+.hero { position: sticky; top: 0; z-index: 5; margin: 0 calc(-1 * clamp(16px, 3vw, 44px)); padding: 22px clamp(16px, 3vw, 44px) 16px; background: rgba(13, 22, 34, .95); border-bottom: 1px solid #23344a; backdrop-filter: blur(10px); }
+.eyebrow { margin: 0 0 4px; color: #f3b45e; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(25px, 3.2vw, 38px); line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
+.summary { margin: 8px 0 14px; color: #a7b9ce; font-size: 14px; }
+.summary strong { color: #edf3fb; font-weight: 600; }
+.variants { display: flex; flex-wrap: wrap; gap: 8px; }
+.variants label { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border: 1px solid #30445e; border-radius: 999px; color: #c5d4e7; background: #142235; font-size: 13px; cursor: pointer; user-select: none; transition: background .12s, border-color .12s, color .12s; }
+.variants label:hover { border-color: #6a91b9; }
+.variants small { padding: 1px 6px; border-radius: 999px; background: #2c4765; color: #dbeafe; font-size: 10px; }
+.variant-input:focus-visible ~ .page .variants label[for="v-bitmap-woff2"], .variant-input:focus-visible ~ .page .variants label[for="v-bitmap-ttf"], .variant-input:focus-visible ~ .page .variants label[for="v-colr-woff2"], .variant-input:focus-visible ~ .page .variants label[for="v-colr-ttf"] { outline: 2px solid #84b8f0; outline-offset: 2px; }
+#v-bitmap-woff2:checked ~ .page label[for="v-bitmap-woff2"], #v-bitmap-ttf:checked ~ .page label[for="v-bitmap-ttf"], #v-colr-woff2:checked ~ .page label[for="v-colr-woff2"], #v-colr-ttf:checked ~ .page label[for="v-colr-ttf"] { color: #102033; background: #8cc4ff; border-color: #8cc4ff; font-weight: 700; }
+#v-bitmap-woff2:checked ~ .page label[for="v-bitmap-woff2"] small, #v-bitmap-ttf:checked ~ .page label[for="v-bitmap-ttf"] small, #v-colr-woff2:checked ~ .page label[for="v-colr-woff2"] small, #v-colr-ttf:checked ~ .page label[for="v-colr-ttf"] small { color: #102033; background: rgba(16, 32, 51, .14); }
+#v-bitmap-woff2:checked ~ .page .glyph { font-family: BW, sans-serif; }
+#v-bitmap-ttf:checked ~ .page .glyph { font-family: BC, sans-serif; }
+#v-colr-woff2:checked ~ .page .glyph { font-family: CW, sans-serif; }
+#v-colr-ttf:checked ~ .page .glyph { font-family: CT, sans-serif; }
+.glyph { display: flex; align-items: center; justify-content: center; height: 66px; font-family: BW, sans-serif; font-size: 60px; line-height: 1; font-weight: 400; font-synthesis: none; text-rendering: auto; unicode-bidi: isolate; }
+.category { margin-top: 30px; }
+.category h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin: 0 0 3px; font-size: 21px; font-weight: 650; }
+.category h2 .count { color: #f3b45e; font: 700 13px/1.4 ui-monospace, Consolas, monospace; }
+.category .category-note { margin: 0 0 13px; color: #8097b0; font-size: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(114px, 1fr)); gap: 9px; }
+.flag-card { min-width: 0; margin: 0; padding: 10px 7px 9px; background: #162435; border: 1px solid #273a50; border-radius: 11px; text-align: center; }
+.flag-card .code { display: block; margin-top: 2px; color: #edf3fb; font: 700 14px/1.3 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .04em; }
+.flag-card .name { display: block; margin-top: 1px; color: #9cb0c6; font-size: 11.5px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid #23344a; color: #7f95ad; font-size: 12px; }
+.footer code { color: #abc1da; font-family: ui-monospace, Consolas, monospace; }
+@media (max-width: 560px) { .hero { position: static; } .grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 7px; } .glyph { font-size: 52px; height: 58px; } .flag-card { padding: 8px 4px; } .flag-card .code { font-size: 12px; } .flag-card .name { font-size: 10.5px; } }
+.fallback-panel { margin-top: 26px; padding: 18px 20px 16px; border: 1px solid #3b526b; border-radius: 14px; background: linear-gradient(135deg, #16283b, #142133); }
+.fallback-panel h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin: 0 0 5px; font-size: 21px; font-weight: 650; }
+.fallback-panel h2 .count { color: #f3b45e; font: 700 13px/1.4 ui-monospace, Consolas, monospace; }
+.fallback-panel p { margin: 0 0 12px; color: #a7b9ce; font-size: 13px; }
+.fallback-demo { display: flex; flex-wrap: wrap; gap: 10px; }
+.demo-card { display: flex; align-items: center; gap: 11px; padding: 8px 14px 8px 9px; border: 1px solid #2a4058; border-radius: 11px; background: #111e2e; }
+.demo-card .glyph { height: 58px; width: 58px; font-size: 52px; flex: none; }
+.demo-card .demo-label { display: flex; flex-direction: column; min-width: 0; }
+.demo-card .demo-label strong { font: 700 14px/1.4 ui-monospace, Consolas, monospace; color: #edf3fb; }
+.demo-card .demo-label span { color: #95acc3; font-size: 12px; white-space: nowrap; }
+
+@font-face { font-family: BC2; src: url("fonts/alternate/FlagEmoji-Bitmap.ttf") format("truetype"); }
+@font-face { font-family: BW2; src: url("fonts/alternate/FlagEmoji-Bitmap.woff2") format("woff2"); }
+@font-face { font-family: CT2; src: url("fonts/alternate/FlagEmoji-COLR.ttf") format("truetype"); }
+@font-face { font-family: CW2; src: url("fonts/alternate/FlagEmoji-COLR.woff2") format("woff2"); }
+#edition-current:checked ~ .page label[for="edition-current"], #edition-alternate:checked ~ .page label[for="edition-alternate"] { color: #102033; background: #8cc4ff; border-color: #8cc4ff; font-weight: 700; }
+#edition-alternate:checked ~ #v-bitmap-woff2:checked ~ .page .glyph { font-family: BW2, sans-serif; }
+#edition-alternate:checked ~ #v-bitmap-ttf:checked ~ .page .glyph { font-family: BC2, sans-serif; }
+#edition-alternate:checked ~ #v-colr-woff2:checked ~ .page .glyph { font-family: CW2, sans-serif; }
+#edition-alternate:checked ~ #v-colr-ttf:checked ~ .page .glyph { font-family: CT2, sans-serif; }
+</style>
+</head>
+<body>
+<input class="variant-input" type="radio" name="edition" id="edition-current" checked>
+<input class="variant-input" type="radio" name="edition" id="edition-alternate">
+<input class="variant-input" type="radio" name="variant" id="v-bitmap-woff2" checked>
+<input class="variant-input" type="radio" name="variant" id="v-bitmap-ttf">
+<input class="variant-input" type="radio" name="variant" id="v-colr-woff2">
+<input class="variant-input" type="radio" name="variant" id="v-colr-ttf">
+<main class="page">
+<header class="hero">
+<p class="eyebrow">Flag Template Emoji · Full Specimen</p>
+<h1>全部旗帜预览</h1>
+<p class="summary"><strong>365</strong> 个旗帜条目：<strong>259</strong> 个国家/地区旗帜 + <strong>3</strong> 个构成国旗帜 + <strong>34</strong> 个中国省级行政区旗帜 + <strong>50</strong> 个美国州旗 + <strong>1</strong> 个美国联邦特区 + <strong>6</strong> 个美国海外领地 + <strong>12</strong> 个历史/弃用地区代码。切换字体版本可检查同一组图标在不同格式下的效果。</p>
+<div class="variants" aria-label="字体版本" style="margin-bottom:8px"><label for="edition-current">标准版</label><label for="edition-alternate">替换版</label></div>
+<div class="variants" aria-label="字体版本">
+<label for="v-bitmap-woff2">Bitmap · WOFF2 <small>推荐</small></label>
+<label for="v-bitmap-ttf">Bitmap · TTF</label>
+<label for="v-colr-woff2">COLR · WOFF2</label>
+<label for="v-colr-ttf">COLR · TTF</label>
+</div>
+</header>
+<section class="fallback-panel" aria-labelledby="fallback-title">
+<h2 id="fallback-title">非法区域指示符组合缺省 <span class="count">→ 五色旗</span></h2>
+<p>两个区域指示符若没有对应的旗帜条目，字体通过 GSUB 回退显示五色旗；全部 405 个未收录组合均按此规则处理，271 个已收录组合不受影响。</p>
+<div class="fallback-demo">
+<div class="demo-card"><div class="glyph" aria-label="未收录 → 五色旗">🇦🇦</div><div class="demo-label"><strong>AA</strong><span>未收录 → 五色旗</span></div></div>
+<div class="demo-card"><div class="glyph" aria-label="未收录 → 五色旗">🇶🇴</div><div class="demo-label"><strong>QO</strong><span>未收录 → 五色旗</span></div></div>
+<div class="demo-card"><div class="glyph" aria-label="未收录 → 五色旗">🇿🇿</div><div class="demo-label"><strong>ZZ</strong><span>未收录 → 五色旗</span></div></div>
+<div class="demo-card"><div class="glyph" aria-label="已收录 → 原旗帜保留">🇨🇳</div><div class="demo-label"><strong>CN</strong><span>已收录 → 中国国旗</span></div></div>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-country-flag">
+<h2 id="cat-country-flag">国家 / 地区旗帜 <span class="count">259</span></h2>
+<p class="category-note">country-flag · 两位区域指示符合字</p>
+<div class="grid">
+<figure class="flag-card" title="AC · 阿森松岛 · Ascension Island"><div class="glyph" aria-label="阿森松岛">🇦🇨</div><figcaption><span class="code">AC</span><span class="name">阿森松岛</span></figcaption></figure>
+<figure class="flag-card" title="AD · 安道尔 · Andorra"><div class="glyph" aria-label="安道尔">🇦🇩</div><figcaption><span class="code">AD</span><span class="name">安道尔</span></figcaption></figure>
+<figure class="flag-card" title="AE · 阿拉伯联合酋长国 · United Arab Emirates"><div class="glyph" aria-label="阿拉伯联合酋长国">🇦🇪</div><figcaption><span class="code">AE</span><span class="name">阿拉伯联合酋长国</span></figcaption></figure>
+<figure class="flag-card" title="AF · 阿富汗 · Afghanistan"><div class="glyph" aria-label="阿富汗">🇦🇫</div><figcaption><span class="code">AF</span><span class="name">阿富汗</span></figcaption></figure>
+<figure class="flag-card" title="AG · 安提瓜和巴布达 · Antigua &amp; Barbuda"><div class="glyph" aria-label="安提瓜和巴布达">🇦🇬</div><figcaption><span class="code">AG</span><span class="name">安提瓜和巴布达</span></figcaption></figure>
+<figure class="flag-card" title="AI · 安圭拉 · Anguilla"><div class="glyph" aria-label="安圭拉">🇦🇮</div><figcaption><span class="code">AI</span><span class="name">安圭拉</span></figcaption></figure>
+<figure class="flag-card" title="AL · 阿尔巴尼亚 · Albania"><div class="glyph" aria-label="阿尔巴尼亚">🇦🇱</div><figcaption><span class="code">AL</span><span class="name">阿尔巴尼亚</span></figcaption></figure>
+<figure class="flag-card" title="AM · 亚美尼亚 · Armenia"><div class="glyph" aria-label="亚美尼亚">🇦🇲</div><figcaption><span class="code">AM</span><span class="name">亚美尼亚</span></figcaption></figure>
+<figure class="flag-card" title="AO · 安哥拉 · Angola"><div class="glyph" aria-label="安哥拉">🇦🇴</div><figcaption><span class="code">AO</span><span class="name">安哥拉</span></figcaption></figure>
+<figure class="flag-card" title="AQ · 南极洲 · Antarctica"><div class="glyph" aria-label="南极洲">🇦🇶</div><figcaption><span class="code">AQ</span><span class="name">南极洲</span></figcaption></figure>
+<figure class="flag-card" title="AR · 阿根廷 · Argentina"><div class="glyph" aria-label="阿根廷">🇦🇷</div><figcaption><span class="code">AR</span><span class="name">阿根廷</span></figcaption></figure>
+<figure class="flag-card" title="AS · 美属萨摩亚 · American Samoa"><div class="glyph" aria-label="美属萨摩亚">🇦🇸</div><figcaption><span class="code">AS</span><span class="name">美属萨摩亚</span></figcaption></figure>
+<figure class="flag-card" title="AT · 奥地利 · Austria"><div class="glyph" aria-label="奥地利">🇦🇹</div><figcaption><span class="code">AT</span><span class="name">奥地利</span></figcaption></figure>
+<figure class="flag-card" title="AU · 澳大利亚 · Australia"><div class="glyph" aria-label="澳大利亚">🇦🇺</div><figcaption><span class="code">AU</span><span class="name">澳大利亚</span></figcaption></figure>
+<figure class="flag-card" title="AW · 阿鲁巴 · Aruba"><div class="glyph" aria-label="阿鲁巴">🇦🇼</div><figcaption><span class="code">AW</span><span class="name">阿鲁巴</span></figcaption></figure>
+<figure class="flag-card" title="AX · 奥兰群岛 · Åland Islands"><div class="glyph" aria-label="奥兰群岛">🇦🇽</div><figcaption><span class="code">AX</span><span class="name">奥兰群岛</span></figcaption></figure>
+<figure class="flag-card" title="AZ · 阿塞拜疆 · Azerbaijan"><div class="glyph" aria-label="阿塞拜疆">🇦🇿</div><figcaption><span class="code">AZ</span><span class="name">阿塞拜疆</span></figcaption></figure>
+<figure class="flag-card" title="BA · 波斯尼亚和黑塞哥维那 · Bosnia &amp; Herzegovina"><div class="glyph" aria-label="波斯尼亚和黑塞哥维那">🇧🇦</div><figcaption><span class="code">BA</span><span class="name">波斯尼亚和黑塞哥维那</span></figcaption></figure>
+<figure class="flag-card" title="BB · 巴巴多斯 · Barbados"><div class="glyph" aria-label="巴巴多斯">🇧🇧</div><figcaption><span class="code">BB</span><span class="name">巴巴多斯</span></figcaption></figure>
+<figure class="flag-card" title="BD · 孟加拉国 · Bangladesh"><div class="glyph" aria-label="孟加拉国">🇧🇩</div><figcaption><span class="code">BD</span><span class="name">孟加拉国</span></figcaption></figure>
+<figure class="flag-card" title="BE · 比利时 · Belgium"><div class="glyph" aria-label="比利时">🇧🇪</div><figcaption><span class="code">BE</span><span class="name">比利时</span></figcaption></figure>
+<figure class="flag-card" title="BF · 布基纳法索 · Burkina Faso"><div class="glyph" aria-label="布基纳法索">🇧🇫</div><figcaption><span class="code">BF</span><span class="name">布基纳法索</span></figcaption></figure>
+<figure class="flag-card" title="BG · 保加利亚 · Bulgaria"><div class="glyph" aria-label="保加利亚">🇧🇬</div><figcaption><span class="code">BG</span><span class="name">保加利亚</span></figcaption></figure>
+<figure class="flag-card" title="BH · 巴林 · Bahrain"><div class="glyph" aria-label="巴林">🇧🇭</div><figcaption><span class="code">BH</span><span class="name">巴林</span></figcaption></figure>
+<figure class="flag-card" title="BI · 布隆迪 · Burundi"><div class="glyph" aria-label="布隆迪">🇧🇮</div><figcaption><span class="code">BI</span><span class="name">布隆迪</span></figcaption></figure>
+<figure class="flag-card" title="BJ · 贝宁 · Benin"><div class="glyph" aria-label="贝宁">🇧🇯</div><figcaption><span class="code">BJ</span><span class="name">贝宁</span></figcaption></figure>
+<figure class="flag-card" title="BL · 圣巴泰勒米 · St. Barthélemy"><div class="glyph" aria-label="圣巴泰勒米">🇧🇱</div><figcaption><span class="code">BL</span><span class="name">圣巴泰勒米</span></figcaption></figure>
+<figure class="flag-card" title="BM · 百慕大 · Bermuda"><div class="glyph" aria-label="百慕大">🇧🇲</div><figcaption><span class="code">BM</span><span class="name">百慕大</span></figcaption></figure>
+<figure class="flag-card" title="BN · 文莱 · Brunei"><div class="glyph" aria-label="文莱">🇧🇳</div><figcaption><span class="code">BN</span><span class="name">文莱</span></figcaption></figure>
+<figure class="flag-card" title="BO · 玻利维亚 · Bolivia"><div class="glyph" aria-label="玻利维亚">🇧🇴</div><figcaption><span class="code">BO</span><span class="name">玻利维亚</span></figcaption></figure>
+<figure class="flag-card" title="BQ · 荷属加勒比区 · Caribbean Netherlands"><div class="glyph" aria-label="荷属加勒比区">🇧🇶</div><figcaption><span class="code">BQ</span><span class="name">荷属加勒比区</span></figcaption></figure>
+<figure class="flag-card" title="BR · 巴西 · Brazil"><div class="glyph" aria-label="巴西">🇧🇷</div><figcaption><span class="code">BR</span><span class="name">巴西</span></figcaption></figure>
+<figure class="flag-card" title="BS · 巴哈马 · Bahamas"><div class="glyph" aria-label="巴哈马">🇧🇸</div><figcaption><span class="code">BS</span><span class="name">巴哈马</span></figcaption></figure>
+<figure class="flag-card" title="BT · 不丹 · Bhutan"><div class="glyph" aria-label="不丹">🇧🇹</div><figcaption><span class="code">BT</span><span class="name">不丹</span></figcaption></figure>
+<figure class="flag-card" title="BV · 布韦岛 · Bouvet Island"><div class="glyph" aria-label="布韦岛">🇧🇻</div><figcaption><span class="code">BV</span><span class="name">布韦岛</span></figcaption></figure>
+<figure class="flag-card" title="BW · 博茨瓦纳 · Botswana"><div class="glyph" aria-label="博茨瓦纳">🇧🇼</div><figcaption><span class="code">BW</span><span class="name">博茨瓦纳</span></figcaption></figure>
+<figure class="flag-card" title="BY · 白俄罗斯 · Belarus"><div class="glyph" aria-label="白俄罗斯">🇧🇾</div><figcaption><span class="code">BY</span><span class="name">白俄罗斯</span></figcaption></figure>
+<figure class="flag-card" title="BZ · 伯利兹 · Belize"><div class="glyph" aria-label="伯利兹">🇧🇿</div><figcaption><span class="code">BZ</span><span class="name">伯利兹</span></figcaption></figure>
+<figure class="flag-card" title="CA · 加拿大 · Canada"><div class="glyph" aria-label="加拿大">🇨🇦</div><figcaption><span class="code">CA</span><span class="name">加拿大</span></figcaption></figure>
+<figure class="flag-card" title="CC · 科科斯（基林）群岛 · Cocos (Keeling) Islands"><div class="glyph" aria-label="科科斯（基林）群岛">🇨🇨</div><figcaption><span class="code">CC</span><span class="name">科科斯（基林）群岛</span></figcaption></figure>
+<figure class="flag-card" title="CD · 刚果（金） · Congo - Kinshasa"><div class="glyph" aria-label="刚果（金）">🇨🇩</div><figcaption><span class="code">CD</span><span class="name">刚果（金）</span></figcaption></figure>
+<figure class="flag-card" title="CF · 中非共和国 · Central African Republic"><div class="glyph" aria-label="中非共和国">🇨🇫</div><figcaption><span class="code">CF</span><span class="name">中非共和国</span></figcaption></figure>
+<figure class="flag-card" title="CG · 刚果（布） · Congo - Brazzaville"><div class="glyph" aria-label="刚果（布）">🇨🇬</div><figcaption><span class="code">CG</span><span class="name">刚果（布）</span></figcaption></figure>
+<figure class="flag-card" title="CH · 瑞士 · Switzerland"><div class="glyph" aria-label="瑞士">🇨🇭</div><figcaption><span class="code">CH</span><span class="name">瑞士</span></figcaption></figure>
+<figure class="flag-card" title="CI · 科特迪瓦 · Côte d’Ivoire"><div class="glyph" aria-label="科特迪瓦">🇨🇮</div><figcaption><span class="code">CI</span><span class="name">科特迪瓦</span></figcaption></figure>
+<figure class="flag-card" title="CK · 库克群岛 · Cook Islands"><div class="glyph" aria-label="库克群岛">🇨🇰</div><figcaption><span class="code">CK</span><span class="name">库克群岛</span></figcaption></figure>
+<figure class="flag-card" title="CL · 智利 · Chile"><div class="glyph" aria-label="智利">🇨🇱</div><figcaption><span class="code">CL</span><span class="name">智利</span></figcaption></figure>
+<figure class="flag-card" title="CM · 喀麦隆 · Cameroon"><div class="glyph" aria-label="喀麦隆">🇨🇲</div><figcaption><span class="code">CM</span><span class="name">喀麦隆</span></figcaption></figure>
+<figure class="flag-card" title="CN · 中国 · China"><div class="glyph" aria-label="中国">🇨🇳</div><figcaption><span class="code">CN</span><span class="name">中国</span></figcaption></figure>
+<figure class="flag-card" title="CO · 哥伦比亚 · Colombia"><div class="glyph" aria-label="哥伦比亚">🇨🇴</div><figcaption><span class="code">CO</span><span class="name">哥伦比亚</span></figcaption></figure>
+<figure class="flag-card" title="CP · 克利珀顿岛 · Clipperton Island"><div class="glyph" aria-label="克利珀顿岛">🇨🇵</div><figcaption><span class="code">CP</span><span class="name">克利珀顿岛</span></figcaption></figure>
+<figure class="flag-card" title="CQ · 萨克岛 · Sark"><div class="glyph" aria-label="萨克岛">🇨🇶</div><figcaption><span class="code">CQ</span><span class="name">萨克岛</span></figcaption></figure>
+<figure class="flag-card" title="CR · 哥斯达黎加 · Costa Rica"><div class="glyph" aria-label="哥斯达黎加">🇨🇷</div><figcaption><span class="code">CR</span><span class="name">哥斯达黎加</span></figcaption></figure>
+<figure class="flag-card" title="CU · 古巴 · Cuba"><div class="glyph" aria-label="古巴">🇨🇺</div><figcaption><span class="code">CU</span><span class="name">古巴</span></figcaption></figure>
+<figure class="flag-card" title="CV · 佛得角 · Cape Verde"><div class="glyph" aria-label="佛得角">🇨🇻</div><figcaption><span class="code">CV</span><span class="name">佛得角</span></figcaption></figure>
+<figure class="flag-card" title="CW · 库拉索 · Curaçao"><div class="glyph" aria-label="库拉索">🇨🇼</div><figcaption><span class="code">CW</span><span class="name">库拉索</span></figcaption></figure>
+<figure class="flag-card" title="CX · 圣诞岛 · Christmas Island"><div class="glyph" aria-label="圣诞岛">🇨🇽</div><figcaption><span class="code">CX</span><span class="name">圣诞岛</span></figcaption></figure>
+<figure class="flag-card" title="CY · 塞浦路斯 · Cyprus"><div class="glyph" aria-label="塞浦路斯">🇨🇾</div><figcaption><span class="code">CY</span><span class="name">塞浦路斯</span></figcaption></figure>
+<figure class="flag-card" title="CZ · 捷克 · Czechia"><div class="glyph" aria-label="捷克">🇨🇿</div><figcaption><span class="code">CZ</span><span class="name">捷克</span></figcaption></figure>
+<figure class="flag-card" title="DE · 德国 · Germany"><div class="glyph" aria-label="德国">🇩🇪</div><figcaption><span class="code">DE</span><span class="name">德国</span></figcaption></figure>
+<figure class="flag-card" title="DG · 迪戈加西亚岛 · Diego Garcia"><div class="glyph" aria-label="迪戈加西亚岛">🇩🇬</div><figcaption><span class="code">DG</span><span class="name">迪戈加西亚岛</span></figcaption></figure>
+<figure class="flag-card" title="DJ · 吉布提 · Djibouti"><div class="glyph" aria-label="吉布提">🇩🇯</div><figcaption><span class="code">DJ</span><span class="name">吉布提</span></figcaption></figure>
+<figure class="flag-card" title="DK · 丹麦 · Denmark"><div class="glyph" aria-label="丹麦">🇩🇰</div><figcaption><span class="code">DK</span><span class="name">丹麦</span></figcaption></figure>
+<figure class="flag-card" title="DM · 多米尼克 · Dominica"><div class="glyph" aria-label="多米尼克">🇩🇲</div><figcaption><span class="code">DM</span><span class="name">多米尼克</span></figcaption></figure>
+<figure class="flag-card" title="DO · 多米尼加共和国 · Dominican Republic"><div class="glyph" aria-label="多米尼加共和国">🇩🇴</div><figcaption><span class="code">DO</span><span class="name">多米尼加共和国</span></figcaption></figure>
+<figure class="flag-card" title="DZ · 阿尔及利亚 · Algeria"><div class="glyph" aria-label="阿尔及利亚">🇩🇿</div><figcaption><span class="code">DZ</span><span class="name">阿尔及利亚</span></figcaption></figure>
+<figure class="flag-card" title="EA · 休达及梅利利亚 · Ceuta &amp; Melilla"><div class="glyph" aria-label="休达及梅利利亚">🇪🇦</div><figcaption><span class="code">EA</span><span class="name">休达及梅利利亚</span></figcaption></figure>
+<figure class="flag-card" title="EC · 厄瓜多尔 · Ecuador"><div class="glyph" aria-label="厄瓜多尔">🇪🇨</div><figcaption><span class="code">EC</span><span class="name">厄瓜多尔</span></figcaption></figure>
+<figure class="flag-card" title="EE · 爱沙尼亚 · Estonia"><div class="glyph" aria-label="爱沙尼亚">🇪🇪</div><figcaption><span class="code">EE</span><span class="name">爱沙尼亚</span></figcaption></figure>
+<figure class="flag-card" title="EG · 埃及 · Egypt"><div class="glyph" aria-label="埃及">🇪🇬</div><figcaption><span class="code">EG</span><span class="name">埃及</span></figcaption></figure>
+<figure class="flag-card" title="EH · 西撒哈拉 · Western Sahara"><div class="glyph" aria-label="西撒哈拉">🇪🇭</div><figcaption><span class="code">EH</span><span class="name">西撒哈拉</span></figcaption></figure>
+<figure class="flag-card" title="ER · 厄立特里亚 · Eritrea"><div class="glyph" aria-label="厄立特里亚">🇪🇷</div><figcaption><span class="code">ER</span><span class="name">厄立特里亚</span></figcaption></figure>
+<figure class="flag-card" title="ES · 西班牙 · Spain"><div class="glyph" aria-label="西班牙">🇪🇸</div><figcaption><span class="code">ES</span><span class="name">西班牙</span></figcaption></figure>
+<figure class="flag-card" title="ET · 埃塞俄比亚 · Ethiopia"><div class="glyph" aria-label="埃塞俄比亚">🇪🇹</div><figcaption><span class="code">ET</span><span class="name">埃塞俄比亚</span></figcaption></figure>
+<figure class="flag-card" title="EU · 欧盟 · European Union"><div class="glyph" aria-label="欧盟">🇪🇺</div><figcaption><span class="code">EU</span><span class="name">欧盟</span></figcaption></figure>
+<figure class="flag-card" title="FI · 芬兰 · Finland"><div class="glyph" aria-label="芬兰">🇫🇮</div><figcaption><span class="code">FI</span><span class="name">芬兰</span></figcaption></figure>
+<figure class="flag-card" title="FJ · 斐济 · Fiji"><div class="glyph" aria-label="斐济">🇫🇯</div><figcaption><span class="code">FJ</span><span class="name">斐济</span></figcaption></figure>
+<figure class="flag-card" title="FK · 福克兰群岛 · Falkland Islands"><div class="glyph" aria-label="福克兰群岛">🇫🇰</div><figcaption><span class="code">FK</span><span class="name">福克兰群岛</span></figcaption></figure>
+<figure class="flag-card" title="FM · 密克罗尼西亚 · Micronesia"><div class="glyph" aria-label="密克罗尼西亚">🇫🇲</div><figcaption><span class="code">FM</span><span class="name">密克罗尼西亚</span></figcaption></figure>
+<figure class="flag-card" title="FO · 法罗群岛 · Faroe Islands"><div class="glyph" aria-label="法罗群岛">🇫🇴</div><figcaption><span class="code">FO</span><span class="name">法罗群岛</span></figcaption></figure>
+<figure class="flag-card" title="FR · 法国 · France"><div class="glyph" aria-label="法国">🇫🇷</div><figcaption><span class="code">FR</span><span class="name">法国</span></figcaption></figure>
+<figure class="flag-card" title="GA · 加蓬 · Gabon"><div class="glyph" aria-label="加蓬">🇬🇦</div><figcaption><span class="code">GA</span><span class="name">加蓬</span></figcaption></figure>
+<figure class="flag-card" title="GB · 英国 · United Kingdom"><div class="glyph" aria-label="英国">🇬🇧</div><figcaption><span class="code">GB</span><span class="name">英国</span></figcaption></figure>
+<figure class="flag-card" title="GD · 格林纳达 · Grenada"><div class="glyph" aria-label="格林纳达">🇬🇩</div><figcaption><span class="code">GD</span><span class="name">格林纳达</span></figcaption></figure>
+<figure class="flag-card" title="GE · 格鲁吉亚 · Georgia"><div class="glyph" aria-label="格鲁吉亚">🇬🇪</div><figcaption><span class="code">GE</span><span class="name">格鲁吉亚</span></figcaption></figure>
+<figure class="flag-card" title="GF · 法属圭亚那 · French Guiana"><div class="glyph" aria-label="法属圭亚那">🇬🇫</div><figcaption><span class="code">GF</span><span class="name">法属圭亚那</span></figcaption></figure>
+<figure class="flag-card" title="GG · 根西岛 · Guernsey"><div class="glyph" aria-label="根西岛">🇬🇬</div><figcaption><span class="code">GG</span><span class="name">根西岛</span></figcaption></figure>
+<figure class="flag-card" title="GH · 加纳 · Ghana"><div class="glyph" aria-label="加纳">🇬🇭</div><figcaption><span class="code">GH</span><span class="name">加纳</span></figcaption></figure>
+<figure class="flag-card" title="GI · 直布罗陀 · Gibraltar"><div class="glyph" aria-label="直布罗陀">🇬🇮</div><figcaption><span class="code">GI</span><span class="name">直布罗陀</span></figcaption></figure>
+<figure class="flag-card" title="GL · 格陵兰 · Greenland"><div class="glyph" aria-label="格陵兰">🇬🇱</div><figcaption><span class="code">GL</span><span class="name">格陵兰</span></figcaption></figure>
+<figure class="flag-card" title="GM · 冈比亚 · Gambia"><div class="glyph" aria-label="冈比亚">🇬🇲</div><figcaption><span class="code">GM</span><span class="name">冈比亚</span></figcaption></figure>
+<figure class="flag-card" title="GN · 几内亚 · Guinea"><div class="glyph" aria-label="几内亚">🇬🇳</div><figcaption><span class="code">GN</span><span class="name">几内亚</span></figcaption></figure>
+<figure class="flag-card" title="GP · 瓜德罗普 · Guadeloupe"><div class="glyph" aria-label="瓜德罗普">🇬🇵</div><figcaption><span class="code">GP</span><span class="name">瓜德罗普</span></figcaption></figure>
+<figure class="flag-card" title="GQ · 赤道几内亚 · Equatorial Guinea"><div class="glyph" aria-label="赤道几内亚">🇬🇶</div><figcaption><span class="code">GQ</span><span class="name">赤道几内亚</span></figcaption></figure>
+<figure class="flag-card" title="GR · 希腊 · Greece"><div class="glyph" aria-label="希腊">🇬🇷</div><figcaption><span class="code">GR</span><span class="name">希腊</span></figcaption></figure>
+<figure class="flag-card" title="GS · 南乔治亚和南桑威奇群岛 · South Georgia &amp; South Sandwich Islands"><div class="glyph" aria-label="南乔治亚和南桑威奇群岛">🇬🇸</div><figcaption><span class="code">GS</span><span class="name">南乔治亚和南桑威奇群岛</span></figcaption></figure>
+<figure class="flag-card" title="GT · 危地马拉 · Guatemala"><div class="glyph" aria-label="危地马拉">🇬🇹</div><figcaption><span class="code">GT</span><span class="name">危地马拉</span></figcaption></figure>
+<figure class="flag-card" title="GU · 关岛 · Guam"><div class="glyph" aria-label="关岛">🇬🇺</div><figcaption><span class="code">GU</span><span class="name">关岛</span></figcaption></figure>
+<figure class="flag-card" title="GW · 几内亚比绍 · Guinea-Bissau"><div class="glyph" aria-label="几内亚比绍">🇬🇼</div><figcaption><span class="code">GW</span><span class="name">几内亚比绍</span></figcaption></figure>
+<figure class="flag-card" title="GY · 圭亚那 · Guyana"><div class="glyph" aria-label="圭亚那">🇬🇾</div><figcaption><span class="code">GY</span><span class="name">圭亚那</span></figcaption></figure>
+<figure class="flag-card" title="HK · 香港特别行政区 · Hong Kong SAR"><div class="glyph" aria-label="香港特别行政区">🇭🇰</div><figcaption><span class="code">HK</span><span class="name">香港特别行政区</span></figcaption></figure>
+<figure class="flag-card" title="HM · 赫德岛和麦克唐纳群岛 · Heard Island &amp; McDonald Islands"><div class="glyph" aria-label="赫德岛和麦克唐纳群岛">🇭🇲</div><figcaption><span class="code">HM</span><span class="name">赫德岛和麦克唐纳群岛</span></figcaption></figure>
+<figure class="flag-card" title="HN · 洪都拉斯 · Honduras"><div class="glyph" aria-label="洪都拉斯">🇭🇳</div><figcaption><span class="code">HN</span><span class="name">洪都拉斯</span></figcaption></figure>
+<figure class="flag-card" title="HR · 克罗地亚 · Croatia"><div class="glyph" aria-label="克罗地亚">🇭🇷</div><figcaption><span class="code">HR</span><span class="name">克罗地亚</span></figcaption></figure>
+<figure class="flag-card" title="HT · 海地 · Haiti"><div class="glyph" aria-label="海地">🇭🇹</div><figcaption><span class="code">HT</span><span class="name">海地</span></figcaption></figure>
+<figure class="flag-card" title="HU · 匈牙利 · Hungary"><div class="glyph" aria-label="匈牙利">🇭🇺</div><figcaption><span class="code">HU</span><span class="name">匈牙利</span></figcaption></figure>
+<figure class="flag-card" title="IC · 加纳利群岛 · Canary Islands"><div class="glyph" aria-label="加纳利群岛">🇮🇨</div><figcaption><span class="code">IC</span><span class="name">加纳利群岛</span></figcaption></figure>
+<figure class="flag-card" title="ID · 印度尼西亚 · Indonesia"><div class="glyph" aria-label="印度尼西亚">🇮🇩</div><figcaption><span class="code">ID</span><span class="name">印度尼西亚</span></figcaption></figure>
+<figure class="flag-card" title="IE · 爱尔兰 · Ireland"><div class="glyph" aria-label="爱尔兰">🇮🇪</div><figcaption><span class="code">IE</span><span class="name">爱尔兰</span></figcaption></figure>
+<figure class="flag-card" title="IL · 以色列 · Israel"><div class="glyph" aria-label="以色列">🇮🇱</div><figcaption><span class="code">IL</span><span class="name">以色列</span></figcaption></figure>
+<figure class="flag-card" title="IM · 马恩岛 · Isle of Man"><div class="glyph" aria-label="马恩岛">🇮🇲</div><figcaption><span class="code">IM</span><span class="name">马恩岛</span></figcaption></figure>
+<figure class="flag-card" title="IN · 印度 · India"><div class="glyph" aria-label="印度">🇮🇳</div><figcaption><span class="code">IN</span><span class="name">印度</span></figcaption></figure>
+<figure class="flag-card" title="IO · 英属印度洋领地 · British Indian Ocean Territory"><div class="glyph" aria-label="英属印度洋领地">🇮🇴</div><figcaption><span class="code">IO</span><span class="name">英属印度洋领地</span></figcaption></figure>
+<figure class="flag-card" title="IQ · 伊拉克 · Iraq"><div class="glyph" aria-label="伊拉克">🇮🇶</div><figcaption><span class="code">IQ</span><span class="name">伊拉克</span></figcaption></figure>
+<figure class="flag-card" title="IR · 伊朗 · Iran"><div class="glyph" aria-label="伊朗">🇮🇷</div><figcaption><span class="code">IR</span><span class="name">伊朗</span></figcaption></figure>
+<figure class="flag-card" title="IS · 冰岛 · Iceland"><div class="glyph" aria-label="冰岛">🇮🇸</div><figcaption><span class="code">IS</span><span class="name">冰岛</span></figcaption></figure>
+<figure class="flag-card" title="IT · 意大利 · Italy"><div class="glyph" aria-label="意大利">🇮🇹</div><figcaption><span class="code">IT</span><span class="name">意大利</span></figcaption></figure>
+<figure class="flag-card" title="JE · 泽西岛 · Jersey"><div class="glyph" aria-label="泽西岛">🇯🇪</div><figcaption><span class="code">JE</span><span class="name">泽西岛</span></figcaption></figure>
+<figure class="flag-card" title="JM · 牙买加 · Jamaica"><div class="glyph" aria-label="牙买加">🇯🇲</div><figcaption><span class="code">JM</span><span class="name">牙买加</span></figcaption></figure>
+<figure class="flag-card" title="JO · 约旦 · Jordan"><div class="glyph" aria-label="约旦">🇯🇴</div><figcaption><span class="code">JO</span><span class="name">约旦</span></figcaption></figure>
+<figure class="flag-card" title="JP · 日本 · Japan"><div class="glyph" aria-label="日本">🇯🇵</div><figcaption><span class="code">JP</span><span class="name">日本</span></figcaption></figure>
+<figure class="flag-card" title="KE · 肯尼亚 · Kenya"><div class="glyph" aria-label="肯尼亚">🇰🇪</div><figcaption><span class="code">KE</span><span class="name">肯尼亚</span></figcaption></figure>
+<figure class="flag-card" title="KG · 吉尔吉斯斯坦 · Kyrgyzstan"><div class="glyph" aria-label="吉尔吉斯斯坦">🇰🇬</div><figcaption><span class="code">KG</span><span class="name">吉尔吉斯斯坦</span></figcaption></figure>
+<figure class="flag-card" title="KH · 柬埔寨 · Cambodia"><div class="glyph" aria-label="柬埔寨">🇰🇭</div><figcaption><span class="code">KH</span><span class="name">柬埔寨</span></figcaption></figure>
+<figure class="flag-card" title="KI · 基里巴斯 · Kiribati"><div class="glyph" aria-label="基里巴斯">🇰🇮</div><figcaption><span class="code">KI</span><span class="name">基里巴斯</span></figcaption></figure>
+<figure class="flag-card" title="KM · 科摩罗 · Comoros"><div class="glyph" aria-label="科摩罗">🇰🇲</div><figcaption><span class="code">KM</span><span class="name">科摩罗</span></figcaption></figure>
+<figure class="flag-card" title="KN · 圣基茨和尼维斯 · St. Kitts &amp; Nevis"><div class="glyph" aria-label="圣基茨和尼维斯">🇰🇳</div><figcaption><span class="code">KN</span><span class="name">圣基茨和尼维斯</span></figcaption></figure>
+<figure class="flag-card" title="KP · 朝鲜 · North Korea"><div class="glyph" aria-label="朝鲜">🇰🇵</div><figcaption><span class="code">KP</span><span class="name">朝鲜</span></figcaption></figure>
+<figure class="flag-card" title="KR · 韩国 · South Korea"><div class="glyph" aria-label="韩国">🇰🇷</div><figcaption><span class="code">KR</span><span class="name">韩国</span></figcaption></figure>
+<figure class="flag-card" title="KW · 科威特 · Kuwait"><div class="glyph" aria-label="科威特">🇰🇼</div><figcaption><span class="code">KW</span><span class="name">科威特</span></figcaption></figure>
+<figure class="flag-card" title="KY · 开曼群岛 · Cayman Islands"><div class="glyph" aria-label="开曼群岛">🇰🇾</div><figcaption><span class="code">KY</span><span class="name">开曼群岛</span></figcaption></figure>
+<figure class="flag-card" title="KZ · 哈萨克斯坦 · Kazakhstan"><div class="glyph" aria-label="哈萨克斯坦">🇰🇿</div><figcaption><span class="code">KZ</span><span class="name">哈萨克斯坦</span></figcaption></figure>
+<figure class="flag-card" title="LA · 老挝 · Laos"><div class="glyph" aria-label="老挝">🇱🇦</div><figcaption><span class="code">LA</span><span class="name">老挝</span></figcaption></figure>
+<figure class="flag-card" title="LB · 黎巴嫩 · Lebanon"><div class="glyph" aria-label="黎巴嫩">🇱🇧</div><figcaption><span class="code">LB</span><span class="name">黎巴嫩</span></figcaption></figure>
+<figure class="flag-card" title="LC · 圣卢西亚 · St. Lucia"><div class="glyph" aria-label="圣卢西亚">🇱🇨</div><figcaption><span class="code">LC</span><span class="name">圣卢西亚</span></figcaption></figure>
+<figure class="flag-card" title="LI · 列支敦士登 · Liechtenstein"><div class="glyph" aria-label="列支敦士登">🇱🇮</div><figcaption><span class="code">LI</span><span class="name">列支敦士登</span></figcaption></figure>
+<figure class="flag-card" title="LK · 斯里兰卡 · Sri Lanka"><div class="glyph" aria-label="斯里兰卡">🇱🇰</div><figcaption><span class="code">LK</span><span class="name">斯里兰卡</span></figcaption></figure>
+<figure class="flag-card" title="LR · 利比里亚 · Liberia"><div class="glyph" aria-label="利比里亚">🇱🇷</div><figcaption><span class="code">LR</span><span class="name">利比里亚</span></figcaption></figure>
+<figure class="flag-card" title="LS · 莱索托 · Lesotho"><div class="glyph" aria-label="莱索托">🇱🇸</div><figcaption><span class="code">LS</span><span class="name">莱索托</span></figcaption></figure>
+<figure class="flag-card" title="LT · 立陶宛 · Lithuania"><div class="glyph" aria-label="立陶宛">🇱🇹</div><figcaption><span class="code">LT</span><span class="name">立陶宛</span></figcaption></figure>
+<figure class="flag-card" title="LU · 卢森堡 · Luxembourg"><div class="glyph" aria-label="卢森堡">🇱🇺</div><figcaption><span class="code">LU</span><span class="name">卢森堡</span></figcaption></figure>
+<figure class="flag-card" title="LV · 拉脱维亚 · Latvia"><div class="glyph" aria-label="拉脱维亚">🇱🇻</div><figcaption><span class="code">LV</span><span class="name">拉脱维亚</span></figcaption></figure>
+<figure class="flag-card" title="LY · 利比亚 · Libya"><div class="glyph" aria-label="利比亚">🇱🇾</div><figcaption><span class="code">LY</span><span class="name">利比亚</span></figcaption></figure>
+<figure class="flag-card" title="MA · 摩洛哥 · Morocco"><div class="glyph" aria-label="摩洛哥">🇲🇦</div><figcaption><span class="code">MA</span><span class="name">摩洛哥</span></figcaption></figure>
+<figure class="flag-card" title="MC · 摩纳哥 · Monaco"><div class="glyph" aria-label="摩纳哥">🇲🇨</div><figcaption><span class="code">MC</span><span class="name">摩纳哥</span></figcaption></figure>
+<figure class="flag-card" title="MD · 摩尔多瓦 · Moldova"><div class="glyph" aria-label="摩尔多瓦">🇲🇩</div><figcaption><span class="code">MD</span><span class="name">摩尔多瓦</span></figcaption></figure>
+<figure class="flag-card" title="ME · 黑山 · Montenegro"><div class="glyph" aria-label="黑山">🇲🇪</div><figcaption><span class="code">ME</span><span class="name">黑山</span></figcaption></figure>
+<figure class="flag-card" title="MF · 法属圣马丁 · St. Martin"><div class="glyph" aria-label="法属圣马丁">🇲🇫</div><figcaption><span class="code">MF</span><span class="name">法属圣马丁</span></figcaption></figure>
+<figure class="flag-card" title="MG · 马达加斯加 · Madagascar"><div class="glyph" aria-label="马达加斯加">🇲🇬</div><figcaption><span class="code">MG</span><span class="name">马达加斯加</span></figcaption></figure>
+<figure class="flag-card" title="MH · 马绍尔群岛 · Marshall Islands"><div class="glyph" aria-label="马绍尔群岛">🇲🇭</div><figcaption><span class="code">MH</span><span class="name">马绍尔群岛</span></figcaption></figure>
+<figure class="flag-card" title="MK · 北马其顿 · North Macedonia"><div class="glyph" aria-label="北马其顿">🇲🇰</div><figcaption><span class="code">MK</span><span class="name">北马其顿</span></figcaption></figure>
+<figure class="flag-card" title="ML · 马里 · Mali"><div class="glyph" aria-label="马里">🇲🇱</div><figcaption><span class="code">ML</span><span class="name">马里</span></figcaption></figure>
+<figure class="flag-card" title="MM · 缅甸 · Myanmar (Burma)"><div class="glyph" aria-label="缅甸">🇲🇲</div><figcaption><span class="code">MM</span><span class="name">缅甸</span></figcaption></figure>
+<figure class="flag-card" title="MN · 蒙古 · Mongolia"><div class="glyph" aria-label="蒙古">🇲🇳</div><figcaption><span class="code">MN</span><span class="name">蒙古</span></figcaption></figure>
+<figure class="flag-card" title="MO · 澳门特别行政区 · Macao SAR"><div class="glyph" aria-label="澳门特别行政区">🇲🇴</div><figcaption><span class="code">MO</span><span class="name">澳门特别行政区</span></figcaption></figure>
+<figure class="flag-card" title="MP · 北马里亚纳群岛 · Northern Mariana Islands"><div class="glyph" aria-label="北马里亚纳群岛">🇲🇵</div><figcaption><span class="code">MP</span><span class="name">北马里亚纳群岛</span></figcaption></figure>
+<figure class="flag-card" title="MQ · 马提尼克 · Martinique"><div class="glyph" aria-label="马提尼克">🇲🇶</div><figcaption><span class="code">MQ</span><span class="name">马提尼克</span></figcaption></figure>
+<figure class="flag-card" title="MR · 毛里塔尼亚 · Mauritania"><div class="glyph" aria-label="毛里塔尼亚">🇲🇷</div><figcaption><span class="code">MR</span><span class="name">毛里塔尼亚</span></figcaption></figure>
+<figure class="flag-card" title="MS · 蒙特塞拉特 · Montserrat"><div class="glyph" aria-label="蒙特塞拉特">🇲🇸</div><figcaption><span class="code">MS</span><span class="name">蒙特塞拉特</span></figcaption></figure>
+<figure class="flag-card" title="MT · 马耳他 · Malta"><div class="glyph" aria-label="马耳他">🇲🇹</div><figcaption><span class="code">MT</span><span class="name">马耳他</span></figcaption></figure>
+<figure class="flag-card" title="MU · 毛里求斯 · Mauritius"><div class="glyph" aria-label="毛里求斯">🇲🇺</div><figcaption><span class="code">MU</span><span class="name">毛里求斯</span></figcaption></figure>
+<figure class="flag-card" title="MV · 马尔代夫 · Maldives"><div class="glyph" aria-label="马尔代夫">🇲🇻</div><figcaption><span class="code">MV</span><span class="name">马尔代夫</span></figcaption></figure>
+<figure class="flag-card" title="MW · 马拉维 · Malawi"><div class="glyph" aria-label="马拉维">🇲🇼</div><figcaption><span class="code">MW</span><span class="name">马拉维</span></figcaption></figure>
+<figure class="flag-card" title="MX · 墨西哥 · Mexico"><div class="glyph" aria-label="墨西哥">🇲🇽</div><figcaption><span class="code">MX</span><span class="name">墨西哥</span></figcaption></figure>
+<figure class="flag-card" title="MY · 马来西亚 · Malaysia"><div class="glyph" aria-label="马来西亚">🇲🇾</div><figcaption><span class="code">MY</span><span class="name">马来西亚</span></figcaption></figure>
+<figure class="flag-card" title="MZ · 莫桑比克 · Mozambique"><div class="glyph" aria-label="莫桑比克">🇲🇿</div><figcaption><span class="code">MZ</span><span class="name">莫桑比克</span></figcaption></figure>
+<figure class="flag-card" title="NA · 纳米比亚 · Namibia"><div class="glyph" aria-label="纳米比亚">🇳🇦</div><figcaption><span class="code">NA</span><span class="name">纳米比亚</span></figcaption></figure>
+<figure class="flag-card" title="NC · 新喀里多尼亚 · New Caledonia"><div class="glyph" aria-label="新喀里多尼亚">🇳🇨</div><figcaption><span class="code">NC</span><span class="name">新喀里多尼亚</span></figcaption></figure>
+<figure class="flag-card" title="NE · 尼日尔 · Niger"><div class="glyph" aria-label="尼日尔">🇳🇪</div><figcaption><span class="code">NE</span><span class="name">尼日尔</span></figcaption></figure>
+<figure class="flag-card" title="NF · 诺福克岛 · Norfolk Island"><div class="glyph" aria-label="诺福克岛">🇳🇫</div><figcaption><span class="code">NF</span><span class="name">诺福克岛</span></figcaption></figure>
+<figure class="flag-card" title="NG · 尼日利亚 · Nigeria"><div class="glyph" aria-label="尼日利亚">🇳🇬</div><figcaption><span class="code">NG</span><span class="name">尼日利亚</span></figcaption></figure>
+<figure class="flag-card" title="NI · 尼加拉瓜 · Nicaragua"><div class="glyph" aria-label="尼加拉瓜">🇳🇮</div><figcaption><span class="code">NI</span><span class="name">尼加拉瓜</span></figcaption></figure>
+<figure class="flag-card" title="NL · 荷兰 · Netherlands"><div class="glyph" aria-label="荷兰">🇳🇱</div><figcaption><span class="code">NL</span><span class="name">荷兰</span></figcaption></figure>
+<figure class="flag-card" title="NO · 挪威 · Norway"><div class="glyph" aria-label="挪威">🇳🇴</div><figcaption><span class="code">NO</span><span class="name">挪威</span></figcaption></figure>
+<figure class="flag-card" title="NP · 尼泊尔 · Nepal"><div class="glyph" aria-label="尼泊尔">🇳🇵</div><figcaption><span class="code">NP</span><span class="name">尼泊尔</span></figcaption></figure>
+<figure class="flag-card" title="NR · 瑙鲁 · Nauru"><div class="glyph" aria-label="瑙鲁">🇳🇷</div><figcaption><span class="code">NR</span><span class="name">瑙鲁</span></figcaption></figure>
+<figure class="flag-card" title="NU · 纽埃 · Niue"><div class="glyph" aria-label="纽埃">🇳🇺</div><figcaption><span class="code">NU</span><span class="name">纽埃</span></figcaption></figure>
+<figure class="flag-card" title="NZ · 新西兰 · New Zealand"><div class="glyph" aria-label="新西兰">🇳🇿</div><figcaption><span class="code">NZ</span><span class="name">新西兰</span></figcaption></figure>
+<figure class="flag-card" title="OM · 阿曼 · Oman"><div class="glyph" aria-label="阿曼">🇴🇲</div><figcaption><span class="code">OM</span><span class="name">阿曼</span></figcaption></figure>
+<figure class="flag-card" title="PA · 巴拿马 · Panama"><div class="glyph" aria-label="巴拿马">🇵🇦</div><figcaption><span class="code">PA</span><span class="name">巴拿马</span></figcaption></figure>
+<figure class="flag-card" title="PE · 秘鲁 · Peru"><div class="glyph" aria-label="秘鲁">🇵🇪</div><figcaption><span class="code">PE</span><span class="name">秘鲁</span></figcaption></figure>
+<figure class="flag-card" title="PF · 法属波利尼西亚 · French Polynesia"><div class="glyph" aria-label="法属波利尼西亚">🇵🇫</div><figcaption><span class="code">PF</span><span class="name">法属波利尼西亚</span></figcaption></figure>
+<figure class="flag-card" title="PG · 巴布亚新几内亚 · Papua New Guinea"><div class="glyph" aria-label="巴布亚新几内亚">🇵🇬</div><figcaption><span class="code">PG</span><span class="name">巴布亚新几内亚</span></figcaption></figure>
+<figure class="flag-card" title="PH · 菲律宾 · Philippines"><div class="glyph" aria-label="菲律宾">🇵🇭</div><figcaption><span class="code">PH</span><span class="name">菲律宾</span></figcaption></figure>
+<figure class="flag-card" title="PK · 巴基斯坦 · Pakistan"><div class="glyph" aria-label="巴基斯坦">🇵🇰</div><figcaption><span class="code">PK</span><span class="name">巴基斯坦</span></figcaption></figure>
+<figure class="flag-card" title="PL · 波兰 · Poland"><div class="glyph" aria-label="波兰">🇵🇱</div><figcaption><span class="code">PL</span><span class="name">波兰</span></figcaption></figure>
+<figure class="flag-card" title="PM · 圣皮埃尔和密克隆群岛 · St. Pierre &amp; Miquelon"><div class="glyph" aria-label="圣皮埃尔和密克隆群岛">🇵🇲</div><figcaption><span class="code">PM</span><span class="name">圣皮埃尔和密克隆群岛</span></figcaption></figure>
+<figure class="flag-card" title="PN · 皮特凯恩群岛 · Pitcairn Islands"><div class="glyph" aria-label="皮特凯恩群岛">🇵🇳</div><figcaption><span class="code">PN</span><span class="name">皮特凯恩群岛</span></figcaption></figure>
+<figure class="flag-card" title="PR · 波多黎各 · Puerto Rico"><div class="glyph" aria-label="波多黎各">🇵🇷</div><figcaption><span class="code">PR</span><span class="name">波多黎各</span></figcaption></figure>
+<figure class="flag-card" title="PS · 巴勒斯坦领土 · Palestinian Territories"><div class="glyph" aria-label="巴勒斯坦领土">🇵🇸</div><figcaption><span class="code">PS</span><span class="name">巴勒斯坦领土</span></figcaption></figure>
+<figure class="flag-card" title="PT · 葡萄牙 · Portugal"><div class="glyph" aria-label="葡萄牙">🇵🇹</div><figcaption><span class="code">PT</span><span class="name">葡萄牙</span></figcaption></figure>
+<figure class="flag-card" title="PW · 帕劳 · Palau"><div class="glyph" aria-label="帕劳">🇵🇼</div><figcaption><span class="code">PW</span><span class="name">帕劳</span></figcaption></figure>
+<figure class="flag-card" title="PY · 巴拉圭 · Paraguay"><div class="glyph" aria-label="巴拉圭">🇵🇾</div><figcaption><span class="code">PY</span><span class="name">巴拉圭</span></figcaption></figure>
+<figure class="flag-card" title="QA · 卡塔尔 · Qatar"><div class="glyph" aria-label="卡塔尔">🇶🇦</div><figcaption><span class="code">QA</span><span class="name">卡塔尔</span></figcaption></figure>
+<figure class="flag-card" title="RE · 留尼汪 · Réunion"><div class="glyph" aria-label="留尼汪">🇷🇪</div><figcaption><span class="code">RE</span><span class="name">留尼汪</span></figcaption></figure>
+<figure class="flag-card" title="RO · 罗马尼亚 · Romania"><div class="glyph" aria-label="罗马尼亚">🇷🇴</div><figcaption><span class="code">RO</span><span class="name">罗马尼亚</span></figcaption></figure>
+<figure class="flag-card" title="RS · 塞尔维亚 · Serbia"><div class="glyph" aria-label="塞尔维亚">🇷🇸</div><figcaption><span class="code">RS</span><span class="name">塞尔维亚</span></figcaption></figure>
+<figure class="flag-card" title="RU · 俄罗斯 · Russia"><div class="glyph" aria-label="俄罗斯">🇷🇺</div><figcaption><span class="code">RU</span><span class="name">俄罗斯</span></figcaption></figure>
+<figure class="flag-card" title="RW · 卢旺达 · Rwanda"><div class="glyph" aria-label="卢旺达">🇷🇼</div><figcaption><span class="code">RW</span><span class="name">卢旺达</span></figcaption></figure>
+<figure class="flag-card" title="SA · 沙特阿拉伯 · Saudi Arabia"><div class="glyph" aria-label="沙特阿拉伯">🇸🇦</div><figcaption><span class="code">SA</span><span class="name">沙特阿拉伯</span></figcaption></figure>
+<figure class="flag-card" title="SB · 所罗门群岛 · Solomon Islands"><div class="glyph" aria-label="所罗门群岛">🇸🇧</div><figcaption><span class="code">SB</span><span class="name">所罗门群岛</span></figcaption></figure>
+<figure class="flag-card" title="SC · 塞舌尔 · Seychelles"><div class="glyph" aria-label="塞舌尔">🇸🇨</div><figcaption><span class="code">SC</span><span class="name">塞舌尔</span></figcaption></figure>
+<figure class="flag-card" title="SD · 苏丹 · Sudan"><div class="glyph" aria-label="苏丹">🇸🇩</div><figcaption><span class="code">SD</span><span class="name">苏丹</span></figcaption></figure>
+<figure class="flag-card" title="SE · 瑞典 · Sweden"><div class="glyph" aria-label="瑞典">🇸🇪</div><figcaption><span class="code">SE</span><span class="name">瑞典</span></figcaption></figure>
+<figure class="flag-card" title="SG · 新加坡 · Singapore"><div class="glyph" aria-label="新加坡">🇸🇬</div><figcaption><span class="code">SG</span><span class="name">新加坡</span></figcaption></figure>
+<figure class="flag-card" title="SH · 圣赫勒拿 · St. Helena, Ascension &amp; Tristan da Cunha"><div class="glyph" aria-label="圣赫勒拿">🇸🇭</div><figcaption><span class="code">SH</span><span class="name">圣赫勒拿</span></figcaption></figure>
+<figure class="flag-card" title="SI · 斯洛文尼亚 · Slovenia"><div class="glyph" aria-label="斯洛文尼亚">🇸🇮</div><figcaption><span class="code">SI</span><span class="name">斯洛文尼亚</span></figcaption></figure>
+<figure class="flag-card" title="SJ · 斯瓦尔巴和扬马延 · Svalbard &amp; Jan Mayen"><div class="glyph" aria-label="斯瓦尔巴和扬马延">🇸🇯</div><figcaption><span class="code">SJ</span><span class="name">斯瓦尔巴和扬马延</span></figcaption></figure>
+<figure class="flag-card" title="SK · 斯洛伐克 · Slovakia"><div class="glyph" aria-label="斯洛伐克">🇸🇰</div><figcaption><span class="code">SK</span><span class="name">斯洛伐克</span></figcaption></figure>
+<figure class="flag-card" title="SL · 塞拉利昂 · Sierra Leone"><div class="glyph" aria-label="塞拉利昂">🇸🇱</div><figcaption><span class="code">SL</span><span class="name">塞拉利昂</span></figcaption></figure>
+<figure class="flag-card" title="SM · 圣马力诺 · San Marino"><div class="glyph" aria-label="圣马力诺">🇸🇲</div><figcaption><span class="code">SM</span><span class="name">圣马力诺</span></figcaption></figure>
+<figure class="flag-card" title="SN · 塞内加尔 · Senegal"><div class="glyph" aria-label="塞内加尔">🇸🇳</div><figcaption><span class="code">SN</span><span class="name">塞内加尔</span></figcaption></figure>
+<figure class="flag-card" title="SO · 索马里 · Somalia"><div class="glyph" aria-label="索马里">🇸🇴</div><figcaption><span class="code">SO</span><span class="name">索马里</span></figcaption></figure>
+<figure class="flag-card" title="SR · 苏里南 · Suriname"><div class="glyph" aria-label="苏里南">🇸🇷</div><figcaption><span class="code">SR</span><span class="name">苏里南</span></figcaption></figure>
+<figure class="flag-card" title="SS · 南苏丹 · South Sudan"><div class="glyph" aria-label="南苏丹">🇸🇸</div><figcaption><span class="code">SS</span><span class="name">南苏丹</span></figcaption></figure>
+<figure class="flag-card" title="ST · 圣多美和普林西比 · São Tomé &amp; Príncipe"><div class="glyph" aria-label="圣多美和普林西比">🇸🇹</div><figcaption><span class="code">ST</span><span class="name">圣多美和普林西比</span></figcaption></figure>
+<figure class="flag-card" title="SV · 萨尔瓦多 · El Salvador"><div class="glyph" aria-label="萨尔瓦多">🇸🇻</div><figcaption><span class="code">SV</span><span class="name">萨尔瓦多</span></figcaption></figure>
+<figure class="flag-card" title="SX · 荷属圣马丁 · Sint Maarten"><div class="glyph" aria-label="荷属圣马丁">🇸🇽</div><figcaption><span class="code">SX</span><span class="name">荷属圣马丁</span></figcaption></figure>
+<figure class="flag-card" title="SY · 叙利亚 · Syria"><div class="glyph" aria-label="叙利亚">🇸🇾</div><figcaption><span class="code">SY</span><span class="name">叙利亚</span></figcaption></figure>
+<figure class="flag-card" title="SZ · 斯威士兰 · Eswatini"><div class="glyph" aria-label="斯威士兰">🇸🇿</div><figcaption><span class="code">SZ</span><span class="name">斯威士兰</span></figcaption></figure>
+<figure class="flag-card" title="TA · 特里斯坦-达库尼亚群岛 · Tristan da Cunha"><div class="glyph" aria-label="特里斯坦-达库尼亚群岛">🇹🇦</div><figcaption><span class="code">TA</span><span class="name">特里斯坦-达库尼亚群岛</span></figcaption></figure>
+<figure class="flag-card" title="TC · 特克斯和凯科斯群岛 · Turks &amp; Caicos Islands"><div class="glyph" aria-label="特克斯和凯科斯群岛">🇹🇨</div><figcaption><span class="code">TC</span><span class="name">特克斯和凯科斯群岛</span></figcaption></figure>
+<figure class="flag-card" title="TD · 乍得 · Chad"><div class="glyph" aria-label="乍得">🇹🇩</div><figcaption><span class="code">TD</span><span class="name">乍得</span></figcaption></figure>
+<figure class="flag-card" title="TF · 法属南部领地 · French Southern and Antarctic Lands"><div class="glyph" aria-label="法属南部领地">🇹🇫</div><figcaption><span class="code">TF</span><span class="name">法属南部领地</span></figcaption></figure>
+<figure class="flag-card" title="TG · 多哥 · Togo"><div class="glyph" aria-label="多哥">🇹🇬</div><figcaption><span class="code">TG</span><span class="name">多哥</span></figcaption></figure>
+<figure class="flag-card" title="TH · 泰国 · Thailand"><div class="glyph" aria-label="泰国">🇹🇭</div><figcaption><span class="code">TH</span><span class="name">泰国</span></figcaption></figure>
+<figure class="flag-card" title="TJ · 塔吉克斯坦 · Tajikistan"><div class="glyph" aria-label="塔吉克斯坦">🇹🇯</div><figcaption><span class="code">TJ</span><span class="name">塔吉克斯坦</span></figcaption></figure>
+<figure class="flag-card" title="TK · 托克劳 · Tokelau"><div class="glyph" aria-label="托克劳">🇹🇰</div><figcaption><span class="code">TK</span><span class="name">托克劳</span></figcaption></figure>
+<figure class="flag-card" title="TL · 东帝汶 · Timor-Leste"><div class="glyph" aria-label="东帝汶">🇹🇱</div><figcaption><span class="code">TL</span><span class="name">东帝汶</span></figcaption></figure>
+<figure class="flag-card" title="TM · 土库曼斯坦 · Turkmenistan"><div class="glyph" aria-label="土库曼斯坦">🇹🇲</div><figcaption><span class="code">TM</span><span class="name">土库曼斯坦</span></figcaption></figure>
+<figure class="flag-card" title="TN · 突尼斯 · Tunisia"><div class="glyph" aria-label="突尼斯">🇹🇳</div><figcaption><span class="code">TN</span><span class="name">突尼斯</span></figcaption></figure>
+<figure class="flag-card" title="TO · 汤加 · Tonga"><div class="glyph" aria-label="汤加">🇹🇴</div><figcaption><span class="code">TO</span><span class="name">汤加</span></figcaption></figure>
+<figure class="flag-card" title="TR · 土耳其 · Türkiye"><div class="glyph" aria-label="土耳其">🇹🇷</div><figcaption><span class="code">TR</span><span class="name">土耳其</span></figcaption></figure>
+<figure class="flag-card" title="TT · 特立尼达和多巴哥 · Trinidad &amp; Tobago"><div class="glyph" aria-label="特立尼达和多巴哥">🇹🇹</div><figcaption><span class="code">TT</span><span class="name">特立尼达和多巴哥</span></figcaption></figure>
+<figure class="flag-card" title="TV · 图瓦卢 · Tuvalu"><div class="glyph" aria-label="图瓦卢">🇹🇻</div><figcaption><span class="code">TV</span><span class="name">图瓦卢</span></figcaption></figure>
+<figure class="flag-card" title="TW · 台湾地区 · Taiwan"><div class="glyph" aria-label="台湾地区">🇹🇼</div><figcaption><span class="code">TW</span><span class="name">台湾地区</span></figcaption></figure>
+<figure class="flag-card" title="TZ · 坦桑尼亚 · Tanzania"><div class="glyph" aria-label="坦桑尼亚">🇹🇿</div><figcaption><span class="code">TZ</span><span class="name">坦桑尼亚</span></figcaption></figure>
+<figure class="flag-card" title="UA · 乌克兰 · Ukraine"><div class="glyph" aria-label="乌克兰">🇺🇦</div><figcaption><span class="code">UA</span><span class="name">乌克兰</span></figcaption></figure>
+<figure class="flag-card" title="UG · 乌干达 · Uganda"><div class="glyph" aria-label="乌干达">🇺🇬</div><figcaption><span class="code">UG</span><span class="name">乌干达</span></figcaption></figure>
+<figure class="flag-card" title="UM · 美国本土外小岛屿 · U.S. Outlying Islands"><div class="glyph" aria-label="美国本土外小岛屿">🇺🇲</div><figcaption><span class="code">UM</span><span class="name">美国本土外小岛屿</span></figcaption></figure>
+<figure class="flag-card" title="UN · 联合国 · United Nations"><div class="glyph" aria-label="联合国">🇺🇳</div><figcaption><span class="code">UN</span><span class="name">联合国</span></figcaption></figure>
+<figure class="flag-card" title="US · 美国 · United States"><div class="glyph" aria-label="美国">🇺🇸</div><figcaption><span class="code">US</span><span class="name">美国</span></figcaption></figure>
+<figure class="flag-card" title="UY · 乌拉圭 · Uruguay"><div class="glyph" aria-label="乌拉圭">🇺🇾</div><figcaption><span class="code">UY</span><span class="name">乌拉圭</span></figcaption></figure>
+<figure class="flag-card" title="UZ · 乌兹别克斯坦 · Uzbekistan"><div class="glyph" aria-label="乌兹别克斯坦">🇺🇿</div><figcaption><span class="code">UZ</span><span class="name">乌兹别克斯坦</span></figcaption></figure>
+<figure class="flag-card" title="VA · 梵蒂冈 · Vatican City"><div class="glyph" aria-label="梵蒂冈">🇻🇦</div><figcaption><span class="code">VA</span><span class="name">梵蒂冈</span></figcaption></figure>
+<figure class="flag-card" title="VC · 圣文森特和格林纳丁斯 · St. Vincent &amp; Grenadines"><div class="glyph" aria-label="圣文森特和格林纳丁斯">🇻🇨</div><figcaption><span class="code">VC</span><span class="name">圣文森特和格林纳丁斯</span></figcaption></figure>
+<figure class="flag-card" title="VE · 委内瑞拉 · Venezuela"><div class="glyph" aria-label="委内瑞拉">🇻🇪</div><figcaption><span class="code">VE</span><span class="name">委内瑞拉</span></figcaption></figure>
+<figure class="flag-card" title="VG · 英属维尔京群岛 · British Virgin Islands"><div class="glyph" aria-label="英属维尔京群岛">🇻🇬</div><figcaption><span class="code">VG</span><span class="name">英属维尔京群岛</span></figcaption></figure>
+<figure class="flag-card" title="VI · 美属维尔京群岛 · U.S. Virgin Islands"><div class="glyph" aria-label="美属维尔京群岛">🇻🇮</div><figcaption><span class="code">VI</span><span class="name">美属维尔京群岛</span></figcaption></figure>
+<figure class="flag-card" title="VN · 越南 · Vietnam"><div class="glyph" aria-label="越南">🇻🇳</div><figcaption><span class="code">VN</span><span class="name">越南</span></figcaption></figure>
+<figure class="flag-card" title="VU · 瓦努阿图 · Vanuatu"><div class="glyph" aria-label="瓦努阿图">🇻🇺</div><figcaption><span class="code">VU</span><span class="name">瓦努阿图</span></figcaption></figure>
+<figure class="flag-card" title="WF · 瓦利斯和富图纳 · Wallis &amp; Futuna"><div class="glyph" aria-label="瓦利斯和富图纳">🇼🇫</div><figcaption><span class="code">WF</span><span class="name">瓦利斯和富图纳</span></figcaption></figure>
+<figure class="flag-card" title="WS · 萨摩亚 · Samoa"><div class="glyph" aria-label="萨摩亚">🇼🇸</div><figcaption><span class="code">WS</span><span class="name">萨摩亚</span></figcaption></figure>
+<figure class="flag-card" title="XK · 科索沃 · Kosovo"><div class="glyph" aria-label="科索沃">🇽🇰</div><figcaption><span class="code">XK</span><span class="name">科索沃</span></figcaption></figure>
+<figure class="flag-card" title="YE · 也门 · Yemen"><div class="glyph" aria-label="也门">🇾🇪</div><figcaption><span class="code">YE</span><span class="name">也门</span></figcaption></figure>
+<figure class="flag-card" title="YT · 马约特 · Mayotte"><div class="glyph" aria-label="马约特">🇾🇹</div><figcaption><span class="code">YT</span><span class="name">马约特</span></figcaption></figure>
+<figure class="flag-card" title="ZA · 南非 · South Africa"><div class="glyph" aria-label="南非">🇿🇦</div><figcaption><span class="code">ZA</span><span class="name">南非</span></figcaption></figure>
+<figure class="flag-card" title="ZM · 赞比亚 · Zambia"><div class="glyph" aria-label="赞比亚">🇿🇲</div><figcaption><span class="code">ZM</span><span class="name">赞比亚</span></figcaption></figure>
+<figure class="flag-card" title="ZW · 津巴布韦 · Zimbabwe"><div class="glyph" aria-label="津巴布韦">🇿🇼</div><figcaption><span class="code">ZW</span><span class="name">津巴布韦</span></figcaption></figure>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-subdivision-flag">
+<h2 id="cat-subdivision-flag">构成国旗帜 <span class="count">3</span></h2>
+<p class="category-note">subdivision-flag · 英格兰 / 苏格兰 / 威尔士</p>
+<div class="grid">
+<figure class="flag-card" title="GB-ENG · 英格兰 · England"><div class="glyph" aria-label="英格兰">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div><figcaption><span class="code">GB-ENG</span><span class="name">英格兰</span></figcaption></figure>
+<figure class="flag-card" title="GB-SCT · 苏格兰 · Scotland"><div class="glyph" aria-label="苏格兰">🏴󠁧󠁢󠁳󠁣󠁴󠁿</div><figcaption><span class="code">GB-SCT</span><span class="name">苏格兰</span></figcaption></figure>
+<figure class="flag-card" title="GB-WLS · 威尔士 · Wales"><div class="glyph" aria-label="威尔士">🏴󠁧󠁢󠁷󠁬󠁳󠁿</div><figcaption><span class="code">GB-WLS</span><span class="name">威尔士</span></figcaption></figure>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-province-flag">
+<h2 id="cat-province-flag">中国省级行政区旗帜 <span class="count">34</span></h2>
+<p class="category-note">province-flag · ISO 3166-2:CN tag 序列</p>
+<div class="grid">
+<figure class="flag-card" title="CN-AH · 安徽省 · Anhui"><div class="glyph" aria-label="安徽">🏴󠁣󠁮󠁡󠁨󠁿</div><figcaption><span class="code">CN-AH</span><span class="name">安徽</span></figcaption></figure>
+<figure class="flag-card" title="CN-BJ · 北京市 · Beijing"><div class="glyph" aria-label="北京">🏴󠁣󠁮󠁢󠁪󠁿</div><figcaption><span class="code">CN-BJ</span><span class="name">北京</span></figcaption></figure>
+<figure class="flag-card" title="CN-CQ · 重庆市 · Chongqing"><div class="glyph" aria-label="重庆">🏴󠁣󠁮󠁣󠁱󠁿</div><figcaption><span class="code">CN-CQ</span><span class="name">重庆</span></figcaption></figure>
+<figure class="flag-card" title="CN-FJ · 福建省 · Fujian"><div class="glyph" aria-label="福建">🏴󠁣󠁮󠁦󠁪󠁿</div><figcaption><span class="code">CN-FJ</span><span class="name">福建</span></figcaption></figure>
+<figure class="flag-card" title="CN-GD · 广东省 · Guangdong"><div class="glyph" aria-label="广东">🏴󠁣󠁮󠁧󠁤󠁿</div><figcaption><span class="code">CN-GD</span><span class="name">广东</span></figcaption></figure>
+<figure class="flag-card" title="CN-GS · 甘肃省 · Gansu"><div class="glyph" aria-label="甘肃">🏴󠁣󠁮󠁧󠁳󠁿</div><figcaption><span class="code">CN-GS</span><span class="name">甘肃</span></figcaption></figure>
+<figure class="flag-card" title="CN-GX · 广西壮族自治区 · Guangxi"><div class="glyph" aria-label="广西">🏴󠁣󠁮󠁧󠁸󠁿</div><figcaption><span class="code">CN-GX</span><span class="name">广西</span></figcaption></figure>
+<figure class="flag-card" title="CN-GZ · 贵州省 · Guizhou"><div class="glyph" aria-label="贵州">🏴󠁣󠁮󠁧󠁺󠁿</div><figcaption><span class="code">CN-GZ</span><span class="name">贵州</span></figcaption></figure>
+<figure class="flag-card" title="CN-HA · 河南省 · Henan"><div class="glyph" aria-label="河南">🏴󠁣󠁮󠁨󠁡󠁿</div><figcaption><span class="code">CN-HA</span><span class="name">河南</span></figcaption></figure>
+<figure class="flag-card" title="CN-HB · 湖北省 · Hubei"><div class="glyph" aria-label="湖北">🏴󠁣󠁮󠁨󠁢󠁿</div><figcaption><span class="code">CN-HB</span><span class="name">湖北</span></figcaption></figure>
+<figure class="flag-card" title="CN-HE · 河北省 · Hebei"><div class="glyph" aria-label="河北">🏴󠁣󠁮󠁨󠁥󠁿</div><figcaption><span class="code">CN-HE</span><span class="name">河北</span></figcaption></figure>
+<figure class="flag-card" title="CN-HI · 海南省 · Hainan"><div class="glyph" aria-label="海南">🏴󠁣󠁮󠁨󠁩󠁿</div><figcaption><span class="code">CN-HI</span><span class="name">海南</span></figcaption></figure>
+<figure class="flag-card" title="CN-HK · 香港特别行政区 · Hong Kong"><div class="glyph" aria-label="香港">🏴󠁣󠁮󠁨󠁫󠁿</div><figcaption><span class="code">CN-HK</span><span class="name">香港</span></figcaption></figure>
+<figure class="flag-card" title="CN-HL · 黑龙江省 · Heilongjiang"><div class="glyph" aria-label="黑龙江">🏴󠁣󠁮󠁨󠁬󠁿</div><figcaption><span class="code">CN-HL</span><span class="name">黑龙江</span></figcaption></figure>
+<figure class="flag-card" title="CN-HN · 湖南省 · Hunan"><div class="glyph" aria-label="湖南">🏴󠁣󠁮󠁨󠁮󠁿</div><figcaption><span class="code">CN-HN</span><span class="name">湖南</span></figcaption></figure>
+<figure class="flag-card" title="CN-JL · 吉林省 · Jilin"><div class="glyph" aria-label="吉林">🏴󠁣󠁮󠁪󠁬󠁿</div><figcaption><span class="code">CN-JL</span><span class="name">吉林</span></figcaption></figure>
+<figure class="flag-card" title="CN-JS · 江苏省 · Jiangsu"><div class="glyph" aria-label="江苏">🏴󠁣󠁮󠁪󠁳󠁿</div><figcaption><span class="code">CN-JS</span><span class="name">江苏</span></figcaption></figure>
+<figure class="flag-card" title="CN-JX · 江西省 · Jiangxi"><div class="glyph" aria-label="江西">🏴󠁣󠁮󠁪󠁸󠁿</div><figcaption><span class="code">CN-JX</span><span class="name">江西</span></figcaption></figure>
+<figure class="flag-card" title="CN-LN · 辽宁省 · Liaoning"><div class="glyph" aria-label="辽宁">🏴󠁣󠁮󠁬󠁮󠁿</div><figcaption><span class="code">CN-LN</span><span class="name">辽宁</span></figcaption></figure>
+<figure class="flag-card" title="CN-MO · 澳门特别行政区 · Macao"><div class="glyph" aria-label="澳门">🏴󠁣󠁮󠁭󠁯󠁿</div><figcaption><span class="code">CN-MO</span><span class="name">澳门</span></figcaption></figure>
+<figure class="flag-card" title="CN-NM · 内蒙古自治区 · Inner Mongolia"><div class="glyph" aria-label="内蒙古">🏴󠁣󠁮󠁮󠁭󠁿</div><figcaption><span class="code">CN-NM</span><span class="name">内蒙古</span></figcaption></figure>
+<figure class="flag-card" title="CN-NX · 宁夏回族自治区 · Ningxia"><div class="glyph" aria-label="宁夏">🏴󠁣󠁮󠁮󠁸󠁿</div><figcaption><span class="code">CN-NX</span><span class="name">宁夏</span></figcaption></figure>
+<figure class="flag-card" title="CN-QH · 青海省 · Qinghai"><div class="glyph" aria-label="青海">🏴󠁣󠁮󠁱󠁨󠁿</div><figcaption><span class="code">CN-QH</span><span class="name">青海</span></figcaption></figure>
+<figure class="flag-card" title="CN-SC · 四川省 · Sichuan"><div class="glyph" aria-label="四川">🏴󠁣󠁮󠁳󠁣󠁿</div><figcaption><span class="code">CN-SC</span><span class="name">四川</span></figcaption></figure>
+<figure class="flag-card" title="CN-SD · 山东省 · Shandong"><div class="glyph" aria-label="山东">🏴󠁣󠁮󠁳󠁤󠁿</div><figcaption><span class="code">CN-SD</span><span class="name">山东</span></figcaption></figure>
+<figure class="flag-card" title="CN-SH · 上海市 · Shanghai"><div class="glyph" aria-label="上海">🏴󠁣󠁮󠁳󠁨󠁿</div><figcaption><span class="code">CN-SH</span><span class="name">上海</span></figcaption></figure>
+<figure class="flag-card" title="CN-SN · 陕西省 · Shaanxi"><div class="glyph" aria-label="陕西">🏴󠁣󠁮󠁳󠁮󠁿</div><figcaption><span class="code">CN-SN</span><span class="name">陕西</span></figcaption></figure>
+<figure class="flag-card" title="CN-SX · 山西省 · Shanxi"><div class="glyph" aria-label="山西">🏴󠁣󠁮󠁳󠁸󠁿</div><figcaption><span class="code">CN-SX</span><span class="name">山西</span></figcaption></figure>
+<figure class="flag-card" title="CN-TJ · 天津市 · Tianjin"><div class="glyph" aria-label="天津">🏴󠁣󠁮󠁴󠁪󠁿</div><figcaption><span class="code">CN-TJ</span><span class="name">天津</span></figcaption></figure>
+<figure class="flag-card" title="CN-TW · 台湾省 · Taiwan"><div class="glyph" aria-label="台湾">🏴󠁣󠁮󠁴󠁷󠁿</div><figcaption><span class="code">CN-TW</span><span class="name">台湾</span></figcaption></figure>
+<figure class="flag-card" title="CN-XJ · 新疆维吾尔自治区 · Xinjiang"><div class="glyph" aria-label="新疆">🏴󠁣󠁮󠁸󠁪󠁿</div><figcaption><span class="code">CN-XJ</span><span class="name">新疆</span></figcaption></figure>
+<figure class="flag-card" title="CN-XZ · 西藏自治区 · Tibet"><div class="glyph" aria-label="西藏">🏴󠁣󠁮󠁸󠁺󠁿</div><figcaption><span class="code">CN-XZ</span><span class="name">西藏</span></figcaption></figure>
+<figure class="flag-card" title="CN-YN · 云南省 · Yunnan"><div class="glyph" aria-label="云南">🏴󠁣󠁮󠁹󠁮󠁿</div><figcaption><span class="code">CN-YN</span><span class="name">云南</span></figcaption></figure>
+<figure class="flag-card" title="CN-ZJ · 浙江省 · Zhejiang"><div class="glyph" aria-label="浙江">🏴󠁣󠁮󠁺󠁪󠁿</div><figcaption><span class="code">CN-ZJ</span><span class="name">浙江</span></figcaption></figure>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-state-flag">
+<h2 id="cat-state-flag">美国州旗 <span class="count">50</span></h2>
+<p class="category-note">state-flag · ISO 3166-2:US tag 序列</p>
+<div class="grid">
+<figure class="flag-card" title="US-AL · 亚拉巴马州 · Alabama"><div class="glyph" aria-label="亚拉巴马州">🏴󠁵󠁳󠁡󠁬󠁿</div><figcaption><span class="code">US-AL</span><span class="name">亚拉巴马州</span></figcaption></figure>
+<figure class="flag-card" title="US-AK · 阿拉斯加州 · Alaska"><div class="glyph" aria-label="阿拉斯加州">🏴󠁵󠁳󠁡󠁫󠁿</div><figcaption><span class="code">US-AK</span><span class="name">阿拉斯加州</span></figcaption></figure>
+<figure class="flag-card" title="US-AZ · 亚利桑那州 · Arizona"><div class="glyph" aria-label="亚利桑那州">🏴󠁵󠁳󠁡󠁺󠁿</div><figcaption><span class="code">US-AZ</span><span class="name">亚利桑那州</span></figcaption></figure>
+<figure class="flag-card" title="US-AR · 阿肯色州 · Arkansas"><div class="glyph" aria-label="阿肯色州">🏴󠁵󠁳󠁡󠁲󠁿</div><figcaption><span class="code">US-AR</span><span class="name">阿肯色州</span></figcaption></figure>
+<figure class="flag-card" title="US-CA · 加利福尼亚州 · California"><div class="glyph" aria-label="加利福尼亚州">🏴󠁵󠁳󠁣󠁡󠁿</div><figcaption><span class="code">US-CA</span><span class="name">加利福尼亚州</span></figcaption></figure>
+<figure class="flag-card" title="US-CO · 科罗拉多州 · Colorado"><div class="glyph" aria-label="科罗拉多州">🏴󠁵󠁳󠁣󠁯󠁿</div><figcaption><span class="code">US-CO</span><span class="name">科罗拉多州</span></figcaption></figure>
+<figure class="flag-card" title="US-CT · 康涅狄格州 · Connecticut"><div class="glyph" aria-label="康涅狄格州">🏴󠁵󠁳󠁣󠁴󠁿</div><figcaption><span class="code">US-CT</span><span class="name">康涅狄格州</span></figcaption></figure>
+<figure class="flag-card" title="US-DE · 特拉华州 · Delaware"><div class="glyph" aria-label="特拉华州">🏴󠁵󠁳󠁤󠁥󠁿</div><figcaption><span class="code">US-DE</span><span class="name">特拉华州</span></figcaption></figure>
+<figure class="flag-card" title="US-FL · 佛罗里达州 · Florida"><div class="glyph" aria-label="佛罗里达州">🏴󠁵󠁳󠁦󠁬󠁿</div><figcaption><span class="code">US-FL</span><span class="name">佛罗里达州</span></figcaption></figure>
+<figure class="flag-card" title="US-GA · 佐治亚州 · Georgia"><div class="glyph" aria-label="佐治亚州">🏴󠁵󠁳󠁧󠁡󠁿</div><figcaption><span class="code">US-GA</span><span class="name">佐治亚州</span></figcaption></figure>
+<figure class="flag-card" title="US-HI · 夏威夷州 · Hawaii"><div class="glyph" aria-label="夏威夷州">🏴󠁵󠁳󠁨󠁩󠁿</div><figcaption><span class="code">US-HI</span><span class="name">夏威夷州</span></figcaption></figure>
+<figure class="flag-card" title="US-ID · 爱达荷州 · Idaho"><div class="glyph" aria-label="爱达荷州">🏴󠁵󠁳󠁩󠁤󠁿</div><figcaption><span class="code">US-ID</span><span class="name">爱达荷州</span></figcaption></figure>
+<figure class="flag-card" title="US-IL · 伊利诺伊州 · Illinois"><div class="glyph" aria-label="伊利诺伊州">🏴󠁵󠁳󠁩󠁬󠁿</div><figcaption><span class="code">US-IL</span><span class="name">伊利诺伊州</span></figcaption></figure>
+<figure class="flag-card" title="US-IN · 印第安纳州 · Indiana"><div class="glyph" aria-label="印第安纳州">🏴󠁵󠁳󠁩󠁮󠁿</div><figcaption><span class="code">US-IN</span><span class="name">印第安纳州</span></figcaption></figure>
+<figure class="flag-card" title="US-IA · 艾奥瓦州 · Iowa"><div class="glyph" aria-label="艾奥瓦州">🏴󠁵󠁳󠁩󠁡󠁿</div><figcaption><span class="code">US-IA</span><span class="name">艾奥瓦州</span></figcaption></figure>
+<figure class="flag-card" title="US-KS · 堪萨斯州 · Kansas"><div class="glyph" aria-label="堪萨斯州">🏴󠁵󠁳󠁫󠁳󠁿</div><figcaption><span class="code">US-KS</span><span class="name">堪萨斯州</span></figcaption></figure>
+<figure class="flag-card" title="US-KY · 肯塔基州 · Kentucky"><div class="glyph" aria-label="肯塔基州">🏴󠁵󠁳󠁫󠁹󠁿</div><figcaption><span class="code">US-KY</span><span class="name">肯塔基州</span></figcaption></figure>
+<figure class="flag-card" title="US-LA · 路易斯安那州 · Louisiana"><div class="glyph" aria-label="路易斯安那州">🏴󠁵󠁳󠁬󠁡󠁿</div><figcaption><span class="code">US-LA</span><span class="name">路易斯安那州</span></figcaption></figure>
+<figure class="flag-card" title="US-ME · 缅因州 · Maine"><div class="glyph" aria-label="缅因州">🏴󠁵󠁳󠁭󠁥󠁿</div><figcaption><span class="code">US-ME</span><span class="name">缅因州</span></figcaption></figure>
+<figure class="flag-card" title="US-MD · 马里兰州 · Maryland"><div class="glyph" aria-label="马里兰州">🏴󠁵󠁳󠁭󠁤󠁿</div><figcaption><span class="code">US-MD</span><span class="name">马里兰州</span></figcaption></figure>
+<figure class="flag-card" title="US-MA · 马萨诸塞州 · Massachusetts"><div class="glyph" aria-label="马萨诸塞州">🏴󠁵󠁳󠁭󠁡󠁿</div><figcaption><span class="code">US-MA</span><span class="name">马萨诸塞州</span></figcaption></figure>
+<figure class="flag-card" title="US-MI · 密歇根州 · Michigan"><div class="glyph" aria-label="密歇根州">🏴󠁵󠁳󠁭󠁩󠁿</div><figcaption><span class="code">US-MI</span><span class="name">密歇根州</span></figcaption></figure>
+<figure class="flag-card" title="US-MN · 明尼苏达州 · Minnesota"><div class="glyph" aria-label="明尼苏达州">🏴󠁵󠁳󠁭󠁮󠁿</div><figcaption><span class="code">US-MN</span><span class="name">明尼苏达州</span></figcaption></figure>
+<figure class="flag-card" title="US-MS · 密西西比州 · Mississippi"><div class="glyph" aria-label="密西西比州">🏴󠁵󠁳󠁭󠁳󠁿</div><figcaption><span class="code">US-MS</span><span class="name">密西西比州</span></figcaption></figure>
+<figure class="flag-card" title="US-MO · 密苏里州 · Missouri"><div class="glyph" aria-label="密苏里州">🏴󠁵󠁳󠁭󠁯󠁿</div><figcaption><span class="code">US-MO</span><span class="name">密苏里州</span></figcaption></figure>
+<figure class="flag-card" title="US-MT · 蒙大拿州 · Montana"><div class="glyph" aria-label="蒙大拿州">🏴󠁵󠁳󠁭󠁴󠁿</div><figcaption><span class="code">US-MT</span><span class="name">蒙大拿州</span></figcaption></figure>
+<figure class="flag-card" title="US-NE · 内布拉斯加州 · Nebraska"><div class="glyph" aria-label="内布拉斯加州">🏴󠁵󠁳󠁮󠁥󠁿</div><figcaption><span class="code">US-NE</span><span class="name">内布拉斯加州</span></figcaption></figure>
+<figure class="flag-card" title="US-NV · 内华达州 · Nevada"><div class="glyph" aria-label="内华达州">🏴󠁵󠁳󠁮󠁶󠁿</div><figcaption><span class="code">US-NV</span><span class="name">内华达州</span></figcaption></figure>
+<figure class="flag-card" title="US-NH · 新罕布什尔州 · New Hampshire"><div class="glyph" aria-label="新罕布什尔州">🏴󠁵󠁳󠁮󠁨󠁿</div><figcaption><span class="code">US-NH</span><span class="name">新罕布什尔州</span></figcaption></figure>
+<figure class="flag-card" title="US-NJ · 新泽西州 · New Jersey"><div class="glyph" aria-label="新泽西州">🏴󠁵󠁳󠁮󠁪󠁿</div><figcaption><span class="code">US-NJ</span><span class="name">新泽西州</span></figcaption></figure>
+<figure class="flag-card" title="US-NM · 新墨西哥州 · New Mexico"><div class="glyph" aria-label="新墨西哥州">🏴󠁵󠁳󠁮󠁭󠁿</div><figcaption><span class="code">US-NM</span><span class="name">新墨西哥州</span></figcaption></figure>
+<figure class="flag-card" title="US-NY · 纽约州 · New York"><div class="glyph" aria-label="纽约州">🏴󠁵󠁳󠁮󠁹󠁿</div><figcaption><span class="code">US-NY</span><span class="name">纽约州</span></figcaption></figure>
+<figure class="flag-card" title="US-NC · 北卡罗来纳州 · North Carolina"><div class="glyph" aria-label="北卡罗来纳州">🏴󠁵󠁳󠁮󠁣󠁿</div><figcaption><span class="code">US-NC</span><span class="name">北卡罗来纳州</span></figcaption></figure>
+<figure class="flag-card" title="US-ND · 北达科他州 · North Dakota"><div class="glyph" aria-label="北达科他州">🏴󠁵󠁳󠁮󠁤󠁿</div><figcaption><span class="code">US-ND</span><span class="name">北达科他州</span></figcaption></figure>
+<figure class="flag-card" title="US-OH · 俄亥俄州 · Ohio"><div class="glyph" aria-label="俄亥俄州">🏴󠁵󠁳󠁯󠁨󠁿</div><figcaption><span class="code">US-OH</span><span class="name">俄亥俄州</span></figcaption></figure>
+<figure class="flag-card" title="US-OK · 俄克拉何马州 · Oklahoma"><div class="glyph" aria-label="俄克拉何马州">🏴󠁵󠁳󠁯󠁫󠁿</div><figcaption><span class="code">US-OK</span><span class="name">俄克拉何马州</span></figcaption></figure>
+<figure class="flag-card" title="US-OR · 俄勒冈州 · Oregon"><div class="glyph" aria-label="俄勒冈州">🏴󠁵󠁳󠁯󠁲󠁿</div><figcaption><span class="code">US-OR</span><span class="name">俄勒冈州</span></figcaption></figure>
+<figure class="flag-card" title="US-PA · 宾夕法尼亚州 · Pennsylvania"><div class="glyph" aria-label="宾夕法尼亚州">🏴󠁵󠁳󠁰󠁡󠁿</div><figcaption><span class="code">US-PA</span><span class="name">宾夕法尼亚州</span></figcaption></figure>
+<figure class="flag-card" title="US-RI · 罗得岛州 · Rhode Island"><div class="glyph" aria-label="罗得岛州">🏴󠁵󠁳󠁲󠁩󠁿</div><figcaption><span class="code">US-RI</span><span class="name">罗得岛州</span></figcaption></figure>
+<figure class="flag-card" title="US-SC · 南卡罗来纳州 · South Carolina"><div class="glyph" aria-label="南卡罗来纳州">🏴󠁵󠁳󠁳󠁣󠁿</div><figcaption><span class="code">US-SC</span><span class="name">南卡罗来纳州</span></figcaption></figure>
+<figure class="flag-card" title="US-SD · 南达科他州 · South Dakota"><div class="glyph" aria-label="南达科他州">🏴󠁵󠁳󠁳󠁤󠁿</div><figcaption><span class="code">US-SD</span><span class="name">南达科他州</span></figcaption></figure>
+<figure class="flag-card" title="US-TN · 田纳西州 · Tennessee"><div class="glyph" aria-label="田纳西州">🏴󠁵󠁳󠁴󠁮󠁿</div><figcaption><span class="code">US-TN</span><span class="name">田纳西州</span></figcaption></figure>
+<figure class="flag-card" title="US-TX · 得克萨斯州 · Texas"><div class="glyph" aria-label="得克萨斯州">🏴󠁵󠁳󠁴󠁸󠁿</div><figcaption><span class="code">US-TX</span><span class="name">得克萨斯州</span></figcaption></figure>
+<figure class="flag-card" title="US-UT · 犹他州 · Utah"><div class="glyph" aria-label="犹他州">🏴󠁵󠁳󠁵󠁴󠁿</div><figcaption><span class="code">US-UT</span><span class="name">犹他州</span></figcaption></figure>
+<figure class="flag-card" title="US-VT · 佛蒙特州 · Vermont"><div class="glyph" aria-label="佛蒙特州">🏴󠁵󠁳󠁶󠁴󠁿</div><figcaption><span class="code">US-VT</span><span class="name">佛蒙特州</span></figcaption></figure>
+<figure class="flag-card" title="US-VA · 弗吉尼亚州 · Virginia"><div class="glyph" aria-label="弗吉尼亚州">🏴󠁵󠁳󠁶󠁡󠁿</div><figcaption><span class="code">US-VA</span><span class="name">弗吉尼亚州</span></figcaption></figure>
+<figure class="flag-card" title="US-WA · 华盛顿州 · Washington"><div class="glyph" aria-label="华盛顿州">🏴󠁵󠁳󠁷󠁡󠁿</div><figcaption><span class="code">US-WA</span><span class="name">华盛顿州</span></figcaption></figure>
+<figure class="flag-card" title="US-WV · 西弗吉尼亚州 · West Virginia"><div class="glyph" aria-label="西弗吉尼亚州">🏴󠁵󠁳󠁷󠁶󠁿</div><figcaption><span class="code">US-WV</span><span class="name">西弗吉尼亚州</span></figcaption></figure>
+<figure class="flag-card" title="US-WI · 威斯康星州 · Wisconsin"><div class="glyph" aria-label="威斯康星州">🏴󠁵󠁳󠁷󠁩󠁿</div><figcaption><span class="code">US-WI</span><span class="name">威斯康星州</span></figcaption></figure>
+<figure class="flag-card" title="US-WY · 怀俄明州 · Wyoming"><div class="glyph" aria-label="怀俄明州">🏴󠁵󠁳󠁷󠁹󠁿</div><figcaption><span class="code">US-WY</span><span class="name">怀俄明州</span></figcaption></figure>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-district-flag">
+<h2 id="cat-district-flag">美国联邦特区 <span class="count">1</span></h2>
+<p class="category-note">district-flag · US-DC tag 序列</p>
+<div class="grid">
+<figure class="flag-card" title="US-DC · 华盛顿哥伦比亚特区 · District of Columbia"><div class="glyph" aria-label="华盛顿哥伦比亚特区">🏴󠁵󠁳󠁤󠁣󠁿</div><figcaption><span class="code">US-DC</span><span class="name">华盛顿哥伦比亚特区</span></figcaption></figure>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-territory-flag">
+<h2 id="cat-territory-flag">美国海外领地 <span class="count">6</span></h2>
+<p class="category-note">territory-flag · ISO 3166-2:US tag 序列</p>
+<div class="grid">
+<figure class="flag-card" title="US-AS · 美属萨摩亚 · American Samoa"><div class="glyph" aria-label="美属萨摩亚">🏴󠁵󠁳󠁡󠁳󠁿</div><figcaption><span class="code">US-AS</span><span class="name">美属萨摩亚</span></figcaption></figure>
+<figure class="flag-card" title="US-GU · 关岛 · Guam"><div class="glyph" aria-label="关岛">🏴󠁵󠁳󠁧󠁵󠁿</div><figcaption><span class="code">US-GU</span><span class="name">关岛</span></figcaption></figure>
+<figure class="flag-card" title="US-MP · 北马里亚纳群岛 · Northern Mariana Islands"><div class="glyph" aria-label="北马里亚纳群岛">🏴󠁵󠁳󠁭󠁰󠁿</div><figcaption><span class="code">US-MP</span><span class="name">北马里亚纳群岛</span></figcaption></figure>
+<figure class="flag-card" title="US-PR · 波多黎各 · Puerto Rico"><div class="glyph" aria-label="波多黎各">🏴󠁵󠁳󠁰󠁲󠁿</div><figcaption><span class="code">US-PR</span><span class="name">波多黎各</span></figcaption></figure>
+<figure class="flag-card" title="US-UM · 美国本土外小岛屿 · United States Minor Outlying Islands"><div class="glyph" aria-label="美国本土外小岛屿">🏴󠁵󠁳󠁵󠁭󠁿</div><figcaption><span class="code">US-UM</span><span class="name">美国本土外小岛屿</span></figcaption></figure>
+<figure class="flag-card" title="US-VI · 美属维尔京群岛 · U.S. Virgin Islands"><div class="glyph" aria-label="美属维尔京群岛">🏴󠁵󠁳󠁶󠁩󠁿</div><figcaption><span class="code">US-VI</span><span class="name">美属维尔京群岛</span></figcaption></figure>
+</div>
+</section>
+<section class="category" aria-labelledby="cat-deprecated-region">
+<h2 id="cat-deprecated-region">历史 / 弃用地区代码 <span class="count">12</span></h2>
+<p class="category-note">deprecated-region · 自定义合字支持</p>
+<div class="grid">
+<figure class="flag-card" title="AN · 荷属安的列斯 · Netherlands Antilles"><div class="glyph" aria-label="荷属安的列斯">🇦🇳</div><figcaption><span class="code">AN</span><span class="name">荷属安的列斯</span></figcaption></figure>
+<figure class="flag-card" title="BU · 缅甸 · Burma"><div class="glyph" aria-label="缅甸">🇧🇺</div><figcaption><span class="code">BU</span><span class="name">缅甸</span></figcaption></figure>
+<figure class="flag-card" title="CS · 塞尔维亚和黑山 · Serbia and Montenegro"><div class="glyph" aria-label="塞尔维亚和黑山">🇨🇸</div><figcaption><span class="code">CS</span><span class="name">塞尔维亚和黑山</span></figcaption></figure>
+<figure class="flag-card" title="DD · 东德 · East Germany"><div class="glyph" aria-label="东德">🇩🇩</div><figcaption><span class="code">DD</span><span class="name">东德</span></figcaption></figure>
+<figure class="flag-card" title="FX · 法国本土 · Metropolitan France"><div class="glyph" aria-label="法国本土">🇫🇽</div><figcaption><span class="code">FX</span><span class="name">法国本土</span></figcaption></figure>
+<figure class="flag-card" title="NT · 沙特阿拉伯—伊拉克中立区 · Saudi–Iraqi Neutral Zone"><div class="glyph" aria-label="沙特阿拉伯—伊拉克中立区">🇳🇹</div><figcaption><span class="code">NT</span><span class="name">沙特阿拉伯—伊拉克中立区</span></figcaption></figure>
+<figure class="flag-card" title="QU · 欧盟 · European Union"><div class="glyph" aria-label="欧盟">🇶🇺</div><figcaption><span class="code">QU</span><span class="name">欧盟</span></figcaption></figure>
+<figure class="flag-card" title="SU · 苏联 · Soviet Union"><div class="glyph" aria-label="苏联">🇸🇺</div><figcaption><span class="code">SU</span><span class="name">苏联</span></figcaption></figure>
+<figure class="flag-card" title="TP · 东帝汶 · East Timor"><div class="glyph" aria-label="东帝汶">🇹🇵</div><figcaption><span class="code">TP</span><span class="name">东帝汶</span></figcaption></figure>
+<figure class="flag-card" title="YD · 民主也门 · South Yemen"><div class="glyph" aria-label="民主也门">🇾🇩</div><figcaption><span class="code">YD</span><span class="name">民主也门</span></figcaption></figure>
+<figure class="flag-card" title="YU · 南斯拉夫 · Yugoslavia"><div class="glyph" aria-label="南斯拉夫">🇾🇺</div><figcaption><span class="code">YU</span><span class="name">南斯拉夫</span></figcaption></figure>
+<figure class="flag-card" title="ZR · 扎伊尔 · Zaire"><div class="glyph" aria-label="扎伊尔">🇿🇷</div><figcaption><span class="code">ZR</span><span class="name">扎伊尔</span></figcaption></figure>
+</div>
+</section>
+<footer class="footer">数据来自工作区 <code>code.txt</code>（365 条）；province-flag、state-flag、district-flag 与 territory-flag 是自定义的 subdivision tag 序列，不属于 Unicode RGI Emoji。上方还可以切换标准版与 TW 替换版（仅 TW 图案不同）。切换字体版本可对比 Bitmap TTF、Bitmap WOFF2、COLR TTF、COLR WOFF2 四个最终字体文件；未收录的区域指示符对会回退为五色旗。</footer>
+</main>
+</body>
+</html>

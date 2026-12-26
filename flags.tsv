@@ -1,0 +1,390 @@
+# 可用 Emoji 表示的国家、地区及行政区及其编号（含历史弃用代码、中国省级行政区与美国州、特区、海外领地）
+# 范围
+#   现行 country-flag 259 条：Unicode Flags / country-flag 的全部 RGI Emoji 国旗序列。
+#   现行 subdivision-flag 3 条：Flags / subdivision-flag 中仅有的三个构成国旗帜，使用 ISO 3166-2 细分代码。
+#   历史/弃用地区代码 12 条（序号 263–274，类别 deprecated-region）：不属于 RGI_Emoji_Flag_Sequence，仅为区域指示符可组成的弃用旗帜序列，不应用于新数据。
+#   中国省级行政区 34 条（序号 275–308，类别 province-flag）：23 省、5 自治区、4 直辖市、2 特别行政区；地区代码为 ISO 3166-2:CN 代码。
+#   美国州旗 50 条（序号 309–358，类别 state-flag）：美国 50 个州，地区代码为 ISO 3166-2:US 代码。
+#   美国联邦特区 1 条（序号 359，类别 district-flag）：Washington, D.C.，US-DC。
+#   美国海外领地 6 条（序号 360–365，类别 territory-flag）：US-AS 美属萨摩亚、US-GU 关岛、US-MP 北马里亚纳群岛、US-PR 波多黎各、US-UM 美国本土外小岛屿、US-VI 美属维尔京群岛。
+#   province-flag / state-flag / district-flag / territory-flag 不属于 Unicode RGI Emoji；按英格兰旗帜的 tag 序列写法自行扩展：U+1F3F4 + 地区代码小写字母的 tag 字符（去掉连字符）+ U+E007F。
+#   字体缺省：两个区域指示符组成未收录的非法组合时，GSUB 回退为五色旗；缺省旗不是 code.txt 的地区条目。
+#   按地区代码去重；若历史代码与现行代码相同，只保留现行条目（本次没有这种冲突）。
+#   Unicode 的 country-flag 还包含属地、地区以及欧盟、联合国等非主权国家条目；此为 Emoji 数据的收录范围，不代表政治地位判断。使用时请遵守所在地的相关法律法规。
+#   不含彩虹旗、海盗旗等非国家/地区旗帜。
+#
+# 历史代码 → 后继/现行代码：AN→BQ,CW,SX；BU→MM；CS→RS,ME；DD→DE；FX→FR；NT→IQ,SA；QU→EU；SU→AM,AZ,BY,EE,GE,KZ,KG,LV,LT,MD,RU,TJ,TM,UA,UZ；TP→TL；YD→YE；YU→RS,ME；ZR→CD。
+# 历史代码的中文及英文名称为通用名称；它们已不在现行 CLDR 地区名称表中。
+#
+# 字段（数据行以 TAB 制表符分隔）
+#   类别：country-flag / subdivision-flag 为 Unicode Flags 分组值；deprecated-region 为历史/弃用代码；province-flag / state-flag / district-flag / territory-flag 为自行扩展的行政区 tag 旗帜。
+#   地区代码：CLDR 地区代码；两位字母条目绝大多数同时也是 ISO 3166-1 alpha-2。GB-ENG / GB-SCT / GB-WLS、CN-xx、US-xx 为 ISO 3166-2 细分代码。
+#   Unicode编号：组成该 Emoji 的全部 Unicode 码点，空格分隔。
+#   数字代码：CLDR codeMappings 提供的三位数字代码（通常即 UN M49 / ISO 3166-1 numeric）。空白表示 CLDR 未提供。EU 的 967 和 XK 的 983 是 CLDR 代码，并非正式 ISO 3166-1 numeric 代码。
+#
+# 序号	类别	Emoji	地区代码	中文名称	英文名称	Unicode编号	数字代码
+1	country-flag	🇦🇨	AC	阿森松岛	Ascension Island	U+1F1E6 U+1F1E8	
+2	country-flag	🇦🇩	AD	安道尔	Andorra	U+1F1E6 U+1F1E9	020
+3	country-flag	🇦🇪	AE	阿拉伯联合酋长国	United Arab Emirates	U+1F1E6 U+1F1EA	784
+4	country-flag	🇦🇫	AF	阿富汗	Afghanistan	U+1F1E6 U+1F1EB	004
+5	country-flag	🇦🇬	AG	安提瓜和巴布达	Antigua & Barbuda	U+1F1E6 U+1F1EC	028
+6	country-flag	🇦🇮	AI	安圭拉	Anguilla	U+1F1E6 U+1F1EE	660
+7	country-flag	🇦🇱	AL	阿尔巴尼亚	Albania	U+1F1E6 U+1F1F1	008
+8	country-flag	🇦🇲	AM	亚美尼亚	Armenia	U+1F1E6 U+1F1F2	051
+9	country-flag	🇦🇴	AO	安哥拉	Angola	U+1F1E6 U+1F1F4	024
+10	country-flag	🇦🇶	AQ	南极洲	Antarctica	U+1F1E6 U+1F1F6	010
+11	country-flag	🇦🇷	AR	阿根廷	Argentina	U+1F1E6 U+1F1F7	032
+12	country-flag	🇦🇸	AS	美属萨摩亚	American Samoa	U+1F1E6 U+1F1F8	016
+13	country-flag	🇦🇹	AT	奥地利	Austria	U+1F1E6 U+1F1F9	040
+14	country-flag	🇦🇺	AU	澳大利亚	Australia	U+1F1E6 U+1F1FA	036
+15	country-flag	🇦🇼	AW	阿鲁巴	Aruba	U+1F1E6 U+1F1FC	533
+16	country-flag	🇦🇽	AX	奥兰群岛	Åland Islands	U+1F1E6 U+1F1FD	248
+17	country-flag	🇦🇿	AZ	阿塞拜疆	Azerbaijan	U+1F1E6 U+1F1FF	031
+18	country-flag	🇧🇦	BA	波斯尼亚和黑塞哥维那	Bosnia & Herzegovina	U+1F1E7 U+1F1E6	070
+19	country-flag	🇧🇧	BB	巴巴多斯	Barbados	U+1F1E7 U+1F1E7	052
+20	country-flag	🇧🇩	BD	孟加拉国	Bangladesh	U+1F1E7 U+1F1E9	050
+21	country-flag	🇧🇪	BE	比利时	Belgium	U+1F1E7 U+1F1EA	056
+22	country-flag	🇧🇫	BF	布基纳法索	Burkina Faso	U+1F1E7 U+1F1EB	854
+23	country-flag	🇧🇬	BG	保加利亚	Bulgaria	U+1F1E7 U+1F1EC	100
+24	country-flag	🇧🇭	BH	巴林	Bahrain	U+1F1E7 U+1F1ED	048
+25	country-flag	🇧🇮	BI	布隆迪	Burundi	U+1F1E7 U+1F1EE	108
+26	country-flag	🇧🇯	BJ	贝宁	Benin	U+1F1E7 U+1F1EF	204
+27	country-flag	🇧🇱	BL	圣巴泰勒米	St. Barthélemy	U+1F1E7 U+1F1F1	652
+28	country-flag	🇧🇲	BM	百慕大	Bermuda	U+1F1E7 U+1F1F2	060
+29	country-flag	🇧🇳	BN	文莱	Brunei	U+1F1E7 U+1F1F3	096
+30	country-flag	🇧🇴	BO	玻利维亚	Bolivia	U+1F1E7 U+1F1F4	068
+31	country-flag	🇧🇶	BQ	荷属加勒比区	Caribbean Netherlands	U+1F1E7 U+1F1F6	535
+32	country-flag	🇧🇷	BR	巴西	Brazil	U+1F1E7 U+1F1F7	076
+33	country-flag	🇧🇸	BS	巴哈马	Bahamas	U+1F1E7 U+1F1F8	044
+34	country-flag	🇧🇹	BT	不丹	Bhutan	U+1F1E7 U+1F1F9	064
+35	country-flag	🇧🇻	BV	布韦岛	Bouvet Island	U+1F1E7 U+1F1FB	074
+36	country-flag	🇧🇼	BW	博茨瓦纳	Botswana	U+1F1E7 U+1F1FC	072
+37	country-flag	🇧🇾	BY	白俄罗斯	Belarus	U+1F1E7 U+1F1FE	112
+38	country-flag	🇧🇿	BZ	伯利兹	Belize	U+1F1E7 U+1F1FF	084
+39	country-flag	🇨🇦	CA	加拿大	Canada	U+1F1E8 U+1F1E6	124
+40	country-flag	🇨🇨	CC	科科斯（基林）群岛	Cocos (Keeling) Islands	U+1F1E8 U+1F1E8	166
+41	country-flag	🇨🇩	CD	刚果（金）	Congo - Kinshasa	U+1F1E8 U+1F1E9	180
+42	country-flag	🇨🇫	CF	中非共和国	Central African Republic	U+1F1E8 U+1F1EB	140
+43	country-flag	🇨🇬	CG	刚果（布）	Congo - Brazzaville	U+1F1E8 U+1F1EC	178
+44	country-flag	🇨🇭	CH	瑞士	Switzerland	U+1F1E8 U+1F1ED	756
+45	country-flag	🇨🇮	CI	科特迪瓦	Côte d’Ivoire	U+1F1E8 U+1F1EE	384
+46	country-flag	🇨🇰	CK	库克群岛	Cook Islands	U+1F1E8 U+1F1F0	184
+47	country-flag	🇨🇱	CL	智利	Chile	U+1F1E8 U+1F1F1	152
+48	country-flag	🇨🇲	CM	喀麦隆	Cameroon	U+1F1E8 U+1F1F2	120
+49	country-flag	🇨🇳	CN	中国	China	U+1F1E8 U+1F1F3	156
+50	country-flag	🇨🇴	CO	哥伦比亚	Colombia	U+1F1E8 U+1F1F4	170
+51	country-flag	🇨🇵	CP	克利珀顿岛	Clipperton Island	U+1F1E8 U+1F1F5	
+52	country-flag	🇨🇶	CQ	萨克岛	Sark	U+1F1E8 U+1F1F6	
+53	country-flag	🇨🇷	CR	哥斯达黎加	Costa Rica	U+1F1E8 U+1F1F7	188
+54	country-flag	🇨🇺	CU	古巴	Cuba	U+1F1E8 U+1F1FA	192
+55	country-flag	🇨🇻	CV	佛得角	Cape Verde	U+1F1E8 U+1F1FB	132
+56	country-flag	🇨🇼	CW	库拉索	Curaçao	U+1F1E8 U+1F1FC	531
+57	country-flag	🇨🇽	CX	圣诞岛	Christmas Island	U+1F1E8 U+1F1FD	162
+58	country-flag	🇨🇾	CY	塞浦路斯	Cyprus	U+1F1E8 U+1F1FE	196
+59	country-flag	🇨🇿	CZ	捷克	Czechia	U+1F1E8 U+1F1FF	203
+60	country-flag	🇩🇪	DE	德国	Germany	U+1F1E9 U+1F1EA	276
+61	country-flag	🇩🇬	DG	迪戈加西亚岛	Diego Garcia	U+1F1E9 U+1F1EC	
+62	country-flag	🇩🇯	DJ	吉布提	Djibouti	U+1F1E9 U+1F1EF	262
+63	country-flag	🇩🇰	DK	丹麦	Denmark	U+1F1E9 U+1F1F0	208
+64	country-flag	🇩🇲	DM	多米尼克	Dominica	U+1F1E9 U+1F1F2	212
+65	country-flag	🇩🇴	DO	多米尼加共和国	Dominican Republic	U+1F1E9 U+1F1F4	214
+66	country-flag	🇩🇿	DZ	阿尔及利亚	Algeria	U+1F1E9 U+1F1FF	012
+67	country-flag	🇪🇦	EA	休达及梅利利亚	Ceuta & Melilla	U+1F1EA U+1F1E6	
+68	country-flag	🇪🇨	EC	厄瓜多尔	Ecuador	U+1F1EA U+1F1E8	218
+69	country-flag	🇪🇪	EE	爱沙尼亚	Estonia	U+1F1EA U+1F1EA	233
+70	country-flag	🇪🇬	EG	埃及	Egypt	U+1F1EA U+1F1EC	818
+71	country-flag	🇪🇭	EH	西撒哈拉	Western Sahara	U+1F1EA U+1F1ED	732
+72	country-flag	🇪🇷	ER	厄立特里亚	Eritrea	U+1F1EA U+1F1F7	232
+73	country-flag	🇪🇸	ES	西班牙	Spain	U+1F1EA U+1F1F8	724
+74	country-flag	🇪🇹	ET	埃塞俄比亚	Ethiopia	U+1F1EA U+1F1F9	231
+75	country-flag	🇪🇺	EU	欧盟	European Union	U+1F1EA U+1F1FA	967
+76	country-flag	🇫🇮	FI	芬兰	Finland	U+1F1EB U+1F1EE	246
+77	country-flag	🇫🇯	FJ	斐济	Fiji	U+1F1EB U+1F1EF	242
+78	country-flag	🇫🇰	FK	福克兰群岛	Falkland Islands	U+1F1EB U+1F1F0	238
+79	country-flag	🇫🇲	FM	密克罗尼西亚	Micronesia	U+1F1EB U+1F1F2	583
+80	country-flag	🇫🇴	FO	法罗群岛	Faroe Islands	U+1F1EB U+1F1F4	234
+81	country-flag	🇫🇷	FR	法国	France	U+1F1EB U+1F1F7	250
+82	country-flag	🇬🇦	GA	加蓬	Gabon	U+1F1EC U+1F1E6	266
+83	country-flag	🇬🇧	GB	英国	United Kingdom	U+1F1EC U+1F1E7	826
+84	country-flag	🇬🇩	GD	格林纳达	Grenada	U+1F1EC U+1F1E9	308
+85	country-flag	🇬🇪	GE	格鲁吉亚	Georgia	U+1F1EC U+1F1EA	268
+86	country-flag	🇬🇫	GF	法属圭亚那	French Guiana	U+1F1EC U+1F1EB	254
+87	country-flag	🇬🇬	GG	根西岛	Guernsey	U+1F1EC U+1F1EC	831
+88	country-flag	🇬🇭	GH	加纳	Ghana	U+1F1EC U+1F1ED	288
+89	country-flag	🇬🇮	GI	直布罗陀	Gibraltar	U+1F1EC U+1F1EE	292
+90	country-flag	🇬🇱	GL	格陵兰	Greenland	U+1F1EC U+1F1F1	304
+91	country-flag	🇬🇲	GM	冈比亚	Gambia	U+1F1EC U+1F1F2	270
+92	country-flag	🇬🇳	GN	几内亚	Guinea	U+1F1EC U+1F1F3	324
+93	country-flag	🇬🇵	GP	瓜德罗普	Guadeloupe	U+1F1EC U+1F1F5	312
+94	country-flag	🇬🇶	GQ	赤道几内亚	Equatorial Guinea	U+1F1EC U+1F1F6	226
+95	country-flag	🇬🇷	GR	希腊	Greece	U+1F1EC U+1F1F7	300
+96	country-flag	🇬🇸	GS	南乔治亚和南桑威奇群岛	South Georgia & South Sandwich Islands	U+1F1EC U+1F1F8	239
+97	country-flag	🇬🇹	GT	危地马拉	Guatemala	U+1F1EC U+1F1F9	320
+98	country-flag	🇬🇺	GU	关岛	Guam	U+1F1EC U+1F1FA	316
+99	country-flag	🇬🇼	GW	几内亚比绍	Guinea-Bissau	U+1F1EC U+1F1FC	624
+100	country-flag	🇬🇾	GY	圭亚那	Guyana	U+1F1EC U+1F1FE	328
+101	country-flag	🇭🇰	HK	香港特别行政区	Hong Kong SAR	U+1F1ED U+1F1F0	344
+102	country-flag	🇭🇲	HM	赫德岛和麦克唐纳群岛	Heard Island & McDonald Islands	U+1F1ED U+1F1F2	334
+103	country-flag	🇭🇳	HN	洪都拉斯	Honduras	U+1F1ED U+1F1F3	340
+104	country-flag	🇭🇷	HR	克罗地亚	Croatia	U+1F1ED U+1F1F7	191
+105	country-flag	🇭🇹	HT	海地	Haiti	U+1F1ED U+1F1F9	332
+106	country-flag	🇭🇺	HU	匈牙利	Hungary	U+1F1ED U+1F1FA	348
+107	country-flag	🇮🇨	IC	加纳利群岛	Canary Islands	U+1F1EE U+1F1E8	
+108	country-flag	🇮🇩	ID	印度尼西亚	Indonesia	U+1F1EE U+1F1E9	360
+109	country-flag	🇮🇪	IE	爱尔兰	Ireland	U+1F1EE U+1F1EA	372
+110	country-flag	🇮🇱	IL	以色列	Israel	U+1F1EE U+1F1F1	376
+111	country-flag	🇮🇲	IM	马恩岛	Isle of Man	U+1F1EE U+1F1F2	833
+112	country-flag	🇮🇳	IN	印度	India	U+1F1EE U+1F1F3	356
+113	country-flag	🇮🇴	IO	英属印度洋领地	British Indian Ocean Territory	U+1F1EE U+1F1F4	086
+114	country-flag	🇮🇶	IQ	伊拉克	Iraq	U+1F1EE U+1F1F6	368
+115	country-flag	🇮🇷	IR	伊朗	Iran	U+1F1EE U+1F1F7	364
+116	country-flag	🇮🇸	IS	冰岛	Iceland	U+1F1EE U+1F1F8	352
+117	country-flag	🇮🇹	IT	意大利	Italy	U+1F1EE U+1F1F9	380
+118	country-flag	🇯🇪	JE	泽西岛	Jersey	U+1F1EF U+1F1EA	832
+119	country-flag	🇯🇲	JM	牙买加	Jamaica	U+1F1EF U+1F1F2	388
+120	country-flag	🇯🇴	JO	约旦	Jordan	U+1F1EF U+1F1F4	400
+121	country-flag	🇯🇵	JP	日本	Japan	U+1F1EF U+1F1F5	392
+122	country-flag	🇰🇪	KE	肯尼亚	Kenya	U+1F1F0 U+1F1EA	404
+123	country-flag	🇰🇬	KG	吉尔吉斯斯坦	Kyrgyzstan	U+1F1F0 U+1F1EC	417
+124	country-flag	🇰🇭	KH	柬埔寨	Cambodia	U+1F1F0 U+1F1ED	116
+125	country-flag	🇰🇮	KI	基里巴斯	Kiribati	U+1F1F0 U+1F1EE	296
+126	country-flag	🇰🇲	KM	科摩罗	Comoros	U+1F1F0 U+1F1F2	174
+127	country-flag	🇰🇳	KN	圣基茨和尼维斯	St. Kitts & Nevis	U+1F1F0 U+1F1F3	659
+128	country-flag	🇰🇵	KP	朝鲜	North Korea	U+1F1F0 U+1F1F5	408
+129	country-flag	🇰🇷	KR	韩国	South Korea	U+1F1F0 U+1F1F7	410
+130	country-flag	🇰🇼	KW	科威特	Kuwait	U+1F1F0 U+1F1FC	414
+131	country-flag	🇰🇾	KY	开曼群岛	Cayman Islands	U+1F1F0 U+1F1FE	136
+132	country-flag	🇰🇿	KZ	哈萨克斯坦	Kazakhstan	U+1F1F0 U+1F1FF	398
+133	country-flag	🇱🇦	LA	老挝	Laos	U+1F1F1 U+1F1E6	418
+134	country-flag	🇱🇧	LB	黎巴嫩	Lebanon	U+1F1F1 U+1F1E7	422
+135	country-flag	🇱🇨	LC	圣卢西亚	St. Lucia	U+1F1F1 U+1F1E8	662
+136	country-flag	🇱🇮	LI	列支敦士登	Liechtenstein	U+1F1F1 U+1F1EE	438
+137	country-flag	🇱🇰	LK	斯里兰卡	Sri Lanka	U+1F1F1 U+1F1F0	144
+138	country-flag	🇱🇷	LR	利比里亚	Liberia	U+1F1F1 U+1F1F7	430
+139	country-flag	🇱🇸	LS	莱索托	Lesotho	U+1F1F1 U+1F1F8	426
+140	country-flag	🇱🇹	LT	立陶宛	Lithuania	U+1F1F1 U+1F1F9	440
+141	country-flag	🇱🇺	LU	卢森堡	Luxembourg	U+1F1F1 U+1F1FA	442
+142	country-flag	🇱🇻	LV	拉脱维亚	Latvia	U+1F1F1 U+1F1FB	428
+143	country-flag	🇱🇾	LY	利比亚	Libya	U+1F1F1 U+1F1FE	434
+144	country-flag	🇲🇦	MA	摩洛哥	Morocco	U+1F1F2 U+1F1E6	504
+145	country-flag	🇲🇨	MC	摩纳哥	Monaco	U+1F1F2 U+1F1E8	492
+146	country-flag	🇲🇩	MD	摩尔多瓦	Moldova	U+1F1F2 U+1F1E9	498
+147	country-flag	🇲🇪	ME	黑山	Montenegro	U+1F1F2 U+1F1EA	499
+148	country-flag	🇲🇫	MF	法属圣马丁	St. Martin	U+1F1F2 U+1F1EB	663
+149	country-flag	🇲🇬	MG	马达加斯加	Madagascar	U+1F1F2 U+1F1EC	450
+150	country-flag	🇲🇭	MH	马绍尔群岛	Marshall Islands	U+1F1F2 U+1F1ED	584
+151	country-flag	🇲🇰	MK	北马其顿	North Macedonia	U+1F1F2 U+1F1F0	807
+152	country-flag	🇲🇱	ML	马里	Mali	U+1F1F2 U+1F1F1	466
+153	country-flag	🇲🇲	MM	缅甸	Myanmar (Burma)	U+1F1F2 U+1F1F2	104
+154	country-flag	🇲🇳	MN	蒙古	Mongolia	U+1F1F2 U+1F1F3	496
+155	country-flag	🇲🇴	MO	澳门特别行政区	Macao SAR	U+1F1F2 U+1F1F4	446
+156	country-flag	🇲🇵	MP	北马里亚纳群岛	Northern Mariana Islands	U+1F1F2 U+1F1F5	580
+157	country-flag	🇲🇶	MQ	马提尼克	Martinique	U+1F1F2 U+1F1F6	474
+158	country-flag	🇲🇷	MR	毛里塔尼亚	Mauritania	U+1F1F2 U+1F1F7	478
+159	country-flag	🇲🇸	MS	蒙特塞拉特	Montserrat	U+1F1F2 U+1F1F8	500
+160	country-flag	🇲🇹	MT	马耳他	Malta	U+1F1F2 U+1F1F9	470
+161	country-flag	🇲🇺	MU	毛里求斯	Mauritius	U+1F1F2 U+1F1FA	480
+162	country-flag	🇲🇻	MV	马尔代夫	Maldives	U+1F1F2 U+1F1FB	462
+163	country-flag	🇲🇼	MW	马拉维	Malawi	U+1F1F2 U+1F1FC	454
+164	country-flag	🇲🇽	MX	墨西哥	Mexico	U+1F1F2 U+1F1FD	484
+165	country-flag	🇲🇾	MY	马来西亚	Malaysia	U+1F1F2 U+1F1FE	458
+166	country-flag	🇲🇿	MZ	莫桑比克	Mozambique	U+1F1F2 U+1F1FF	508
+167	country-flag	🇳🇦	NA	纳米比亚	Namibia	U+1F1F3 U+1F1E6	516
+168	country-flag	🇳🇨	NC	新喀里多尼亚	New Caledonia	U+1F1F3 U+1F1E8	540
+169	country-flag	🇳🇪	NE	尼日尔	Niger	U+1F1F3 U+1F1EA	562
+170	country-flag	🇳🇫	NF	诺福克岛	Norfolk Island	U+1F1F3 U+1F1EB	574
+171	country-flag	🇳🇬	NG	尼日利亚	Nigeria	U+1F1F3 U+1F1EC	566
+172	country-flag	🇳🇮	NI	尼加拉瓜	Nicaragua	U+1F1F3 U+1F1EE	558
+173	country-flag	🇳🇱	NL	荷兰	Netherlands	U+1F1F3 U+1F1F1	528
+174	country-flag	🇳🇴	NO	挪威	Norway	U+1F1F3 U+1F1F4	578
+175	country-flag	🇳🇵	NP	尼泊尔	Nepal	U+1F1F3 U+1F1F5	524
+176	country-flag	🇳🇷	NR	瑙鲁	Nauru	U+1F1F3 U+1F1F7	520
+177	country-flag	🇳🇺	NU	纽埃	Niue	U+1F1F3 U+1F1FA	570
+178	country-flag	🇳🇿	NZ	新西兰	New Zealand	U+1F1F3 U+1F1FF	554
+179	country-flag	🇴🇲	OM	阿曼	Oman	U+1F1F4 U+1F1F2	512
+180	country-flag	🇵🇦	PA	巴拿马	Panama	U+1F1F5 U+1F1E6	591
+181	country-flag	🇵🇪	PE	秘鲁	Peru	U+1F1F5 U+1F1EA	604
+182	country-flag	🇵🇫	PF	法属波利尼西亚	French Polynesia	U+1F1F5 U+1F1EB	258
+183	country-flag	🇵🇬	PG	巴布亚新几内亚	Papua New Guinea	U+1F1F5 U+1F1EC	598
+184	country-flag	🇵🇭	PH	菲律宾	Philippines	U+1F1F5 U+1F1ED	608
+185	country-flag	🇵🇰	PK	巴基斯坦	Pakistan	U+1F1F5 U+1F1F0	586
+186	country-flag	🇵🇱	PL	波兰	Poland	U+1F1F5 U+1F1F1	616
+187	country-flag	🇵🇲	PM	圣皮埃尔和密克隆群岛	St. Pierre & Miquelon	U+1F1F5 U+1F1F2	666
+188	country-flag	🇵🇳	PN	皮特凯恩群岛	Pitcairn Islands	U+1F1F5 U+1F1F3	612
+189	country-flag	🇵🇷	PR	波多黎各	Puerto Rico	U+1F1F5 U+1F1F7	630
+190	country-flag	🇵🇸	PS	巴勒斯坦领土	Palestinian Territories	U+1F1F5 U+1F1F8	275
+191	country-flag	🇵🇹	PT	葡萄牙	Portugal	U+1F1F5 U+1F1F9	620
+192	country-flag	🇵🇼	PW	帕劳	Palau	U+1F1F5 U+1F1FC	585
+193	country-flag	🇵🇾	PY	巴拉圭	Paraguay	U+1F1F5 U+1F1FE	600
+194	country-flag	🇶🇦	QA	卡塔尔	Qatar	U+1F1F6 U+1F1E6	634
+195	country-flag	🇷🇪	RE	留尼汪	Réunion	U+1F1F7 U+1F1EA	638
+196	country-flag	🇷🇴	RO	罗马尼亚	Romania	U+1F1F7 U+1F1F4	642
+197	country-flag	🇷🇸	RS	塞尔维亚	Serbia	U+1F1F7 U+1F1F8	688
+198	country-flag	🇷🇺	RU	俄罗斯	Russia	U+1F1F7 U+1F1FA	643
+199	country-flag	🇷🇼	RW	卢旺达	Rwanda	U+1F1F7 U+1F1FC	646
+200	country-flag	🇸🇦	SA	沙特阿拉伯	Saudi Arabia	U+1F1F8 U+1F1E6	682
+201	country-flag	🇸🇧	SB	所罗门群岛	Solomon Islands	U+1F1F8 U+1F1E7	090
+202	country-flag	🇸🇨	SC	塞舌尔	Seychelles	U+1F1F8 U+1F1E8	690
+203	country-flag	🇸🇩	SD	苏丹	Sudan	U+1F1F8 U+1F1E9	729
+204	country-flag	🇸🇪	SE	瑞典	Sweden	U+1F1F8 U+1F1EA	752
+205	country-flag	🇸🇬	SG	新加坡	Singapore	U+1F1F8 U+1F1EC	702
+206	country-flag	🇸🇭	SH	圣赫勒拿	St. Helena, Ascension & Tristan da Cunha	U+1F1F8 U+1F1ED	654
+207	country-flag	🇸🇮	SI	斯洛文尼亚	Slovenia	U+1F1F8 U+1F1EE	705
+208	country-flag	🇸🇯	SJ	斯瓦尔巴和扬马延	Svalbard & Jan Mayen	U+1F1F8 U+1F1EF	744
+209	country-flag	🇸🇰	SK	斯洛伐克	Slovakia	U+1F1F8 U+1F1F0	703
+210	country-flag	🇸🇱	SL	塞拉利昂	Sierra Leone	U+1F1F8 U+1F1F1	694
+211	country-flag	🇸🇲	SM	圣马力诺	San Marino	U+1F1F8 U+1F1F2	674
+212	country-flag	🇸🇳	SN	塞内加尔	Senegal	U+1F1F8 U+1F1F3	686
+213	country-flag	🇸🇴	SO	索马里	Somalia	U+1F1F8 U+1F1F4	706
+214	country-flag	🇸🇷	SR	苏里南	Suriname	U+1F1F8 U+1F1F7	740
+215	country-flag	🇸🇸	SS	南苏丹	South Sudan	U+1F1F8 U+1F1F8	728
+216	country-flag	🇸🇹	ST	圣多美和普林西比	São Tomé & Príncipe	U+1F1F8 U+1F1F9	678
+217	country-flag	🇸🇻	SV	萨尔瓦多	El Salvador	U+1F1F8 U+1F1FB	222
+218	country-flag	🇸🇽	SX	荷属圣马丁	Sint Maarten	U+1F1F8 U+1F1FD	534
+219	country-flag	🇸🇾	SY	叙利亚	Syria	U+1F1F8 U+1F1FE	760
+220	country-flag	🇸🇿	SZ	斯威士兰	Eswatini	U+1F1F8 U+1F1FF	748
+221	country-flag	🇹🇦	TA	特里斯坦-达库尼亚群岛	Tristan da Cunha	U+1F1F9 U+1F1E6	
+222	country-flag	🇹🇨	TC	特克斯和凯科斯群岛	Turks & Caicos Islands	U+1F1F9 U+1F1E8	796
+223	country-flag	🇹🇩	TD	乍得	Chad	U+1F1F9 U+1F1E9	148
+224	country-flag	🇹🇫	TF	法属南部领地	French Southern and Antarctic Lands	U+1F1F9 U+1F1EB	260
+225	country-flag	🇹🇬	TG	多哥	Togo	U+1F1F9 U+1F1EC	768
+226	country-flag	🇹🇭	TH	泰国	Thailand	U+1F1F9 U+1F1ED	764
+227	country-flag	🇹🇯	TJ	塔吉克斯坦	Tajikistan	U+1F1F9 U+1F1EF	762
+228	country-flag	🇹🇰	TK	托克劳	Tokelau	U+1F1F9 U+1F1F0	772
+229	country-flag	🇹🇱	TL	东帝汶	Timor-Leste	U+1F1F9 U+1F1F1	626
+230	country-flag	🇹🇲	TM	土库曼斯坦	Turkmenistan	U+1F1F9 U+1F1F2	795
+231	country-flag	🇹🇳	TN	突尼斯	Tunisia	U+1F1F9 U+1F1F3	788
+232	country-flag	🇹🇴	TO	汤加	Tonga	U+1F1F9 U+1F1F4	776
+233	country-flag	🇹🇷	TR	土耳其	Türkiye	U+1F1F9 U+1F1F7	792
+234	country-flag	🇹🇹	TT	特立尼达和多巴哥	Trinidad & Tobago	U+1F1F9 U+1F1F9	780
+235	country-flag	🇹🇻	TV	图瓦卢	Tuvalu	U+1F1F9 U+1F1FB	798
+236	country-flag	🇹🇼	TW	台湾地区	Taiwan	U+1F1F9 U+1F1FC	158
+237	country-flag	🇹🇿	TZ	坦桑尼亚	Tanzania	U+1F1F9 U+1F1FF	834
+238	country-flag	🇺🇦	UA	乌克兰	Ukraine	U+1F1FA U+1F1E6	804
+239	country-flag	🇺🇬	UG	乌干达	Uganda	U+1F1FA U+1F1EC	800
+240	country-flag	🇺🇲	UM	美国本土外小岛屿	U.S. Outlying Islands	U+1F1FA U+1F1F2	581
+241	country-flag	🇺🇳	UN	联合国	United Nations	U+1F1FA U+1F1F3	
+242	country-flag	🇺🇸	US	美国	United States	U+1F1FA U+1F1F8	840
+243	country-flag	🇺🇾	UY	乌拉圭	Uruguay	U+1F1FA U+1F1FE	858
+244	country-flag	🇺🇿	UZ	乌兹别克斯坦	Uzbekistan	U+1F1FA U+1F1FF	860
+245	country-flag	🇻🇦	VA	梵蒂冈	Vatican City	U+1F1FB U+1F1E6	336
+246	country-flag	🇻🇨	VC	圣文森特和格林纳丁斯	St. Vincent & Grenadines	U+1F1FB U+1F1E8	670
+247	country-flag	🇻🇪	VE	委内瑞拉	Venezuela	U+1F1FB U+1F1EA	862
+248	country-flag	🇻🇬	VG	英属维尔京群岛	British Virgin Islands	U+1F1FB U+1F1EC	092
+249	country-flag	🇻🇮	VI	美属维尔京群岛	U.S. Virgin Islands	U+1F1FB U+1F1EE	850
+250	country-flag	🇻🇳	VN	越南	Vietnam	U+1F1FB U+1F1F3	704
+251	country-flag	🇻🇺	VU	瓦努阿图	Vanuatu	U+1F1FB U+1F1FA	548
+252	country-flag	🇼🇫	WF	瓦利斯和富图纳	Wallis & Futuna	U+1F1FC U+1F1EB	876
+253	country-flag	🇼🇸	WS	萨摩亚	Samoa	U+1F1FC U+1F1F8	882
+254	country-flag	🇽🇰	XK	科索沃	Kosovo	U+1F1FD U+1F1F0	983
+255	country-flag	🇾🇪	YE	也门	Yemen	U+1F1FE U+1F1EA	887
+256	country-flag	🇾🇹	YT	马约特	Mayotte	U+1F1FE U+1F1F9	175
+257	country-flag	🇿🇦	ZA	南非	South Africa	U+1F1FF U+1F1E6	710
+258	country-flag	🇿🇲	ZM	赞比亚	Zambia	U+1F1FF U+1F1F2	894
+259	country-flag	🇿🇼	ZW	津巴布韦	Zimbabwe	U+1F1FF U+1F1FC	716
+260	subdivision-flag	🏴󠁧󠁢󠁥󠁮󠁧󠁿	GB-ENG	英格兰	England	U+1F3F4 U+E0067 U+E0062 U+E0065 U+E006E U+E0067 U+E007F	
+261	subdivision-flag	🏴󠁧󠁢󠁳󠁣󠁴󠁿	GB-SCT	苏格兰	Scotland	U+1F3F4 U+E0067 U+E0062 U+E0073 U+E0063 U+E0074 U+E007F	
+262	subdivision-flag	🏴󠁧󠁢󠁷󠁬󠁳󠁿	GB-WLS	威尔士	Wales	U+1F3F4 U+E0067 U+E0062 U+E0077 U+E006C U+E0073 U+E007F	
+263	deprecated-region	🇦🇳	AN	荷属安的列斯	Netherlands Antilles	U+1F1E6 U+1F1F3	
+264	deprecated-region	🇧🇺	BU	缅甸	Burma	U+1F1E7 U+1F1FA	
+265	deprecated-region	🇨🇸	CS	塞尔维亚和黑山	Serbia and Montenegro	U+1F1E8 U+1F1F8	
+266	deprecated-region	🇩🇩	DD	东德	East Germany	U+1F1E9 U+1F1E9	
+267	deprecated-region	🇫🇽	FX	法国本土	Metropolitan France	U+1F1EB U+1F1FD	
+268	deprecated-region	🇳🇹	NT	沙特阿拉伯—伊拉克中立区	Saudi–Iraqi Neutral Zone	U+1F1F3 U+1F1F9	
+269	deprecated-region	🇶🇺	QU	欧盟	European Union	U+1F1F6 U+1F1FA	
+270	deprecated-region	🇸🇺	SU	苏联	Soviet Union	U+1F1F8 U+1F1FA	
+271	deprecated-region	🇹🇵	TP	东帝汶	East Timor	U+1F1F9 U+1F1F5	
+272	deprecated-region	🇾🇩	YD	民主也门	South Yemen	U+1F1FE U+1F1E9	
+273	deprecated-region	🇾🇺	YU	南斯拉夫	Yugoslavia	U+1F1FE U+1F1FA	
+274	deprecated-region	🇿🇷	ZR	扎伊尔	Zaire	U+1F1FF U+1F1F7	
+275	province-flag	🏴󠁣󠁮󠁡󠁨󠁿	CN-AH	安徽省	Anhui	U+1F3F4 U+E0063 U+E006E U+E0061 U+E0068 U+E007F	
+276	province-flag	🏴󠁣󠁮󠁢󠁪󠁿	CN-BJ	北京市	Beijing	U+1F3F4 U+E0063 U+E006E U+E0062 U+E006A U+E007F	
+277	province-flag	🏴󠁣󠁮󠁣󠁱󠁿	CN-CQ	重庆市	Chongqing	U+1F3F4 U+E0063 U+E006E U+E0063 U+E0071 U+E007F	
+278	province-flag	🏴󠁣󠁮󠁦󠁪󠁿	CN-FJ	福建省	Fujian	U+1F3F4 U+E0063 U+E006E U+E0066 U+E006A U+E007F	
+279	province-flag	🏴󠁣󠁮󠁧󠁤󠁿	CN-GD	广东省	Guangdong	U+1F3F4 U+E0063 U+E006E U+E0067 U+E0064 U+E007F	
+280	province-flag	🏴󠁣󠁮󠁧󠁳󠁿	CN-GS	甘肃省	Gansu	U+1F3F4 U+E0063 U+E006E U+E0067 U+E0073 U+E007F	
+281	province-flag	🏴󠁣󠁮󠁧󠁸󠁿	CN-GX	广西壮族自治区	Guangxi	U+1F3F4 U+E0063 U+E006E U+E0067 U+E0078 U+E007F	
+282	province-flag	🏴󠁣󠁮󠁧󠁺󠁿	CN-GZ	贵州省	Guizhou	U+1F3F4 U+E0063 U+E006E U+E0067 U+E007A U+E007F	
+283	province-flag	🏴󠁣󠁮󠁨󠁡󠁿	CN-HA	河南省	Henan	U+1F3F4 U+E0063 U+E006E U+E0068 U+E0061 U+E007F	
+284	province-flag	🏴󠁣󠁮󠁨󠁢󠁿	CN-HB	湖北省	Hubei	U+1F3F4 U+E0063 U+E006E U+E0068 U+E0062 U+E007F	
+285	province-flag	🏴󠁣󠁮󠁨󠁥󠁿	CN-HE	河北省	Hebei	U+1F3F4 U+E0063 U+E006E U+E0068 U+E0065 U+E007F	
+286	province-flag	🏴󠁣󠁮󠁨󠁩󠁿	CN-HI	海南省	Hainan	U+1F3F4 U+E0063 U+E006E U+E0068 U+E0069 U+E007F	
+287	province-flag	🏴󠁣󠁮󠁨󠁫󠁿	CN-HK	香港特别行政区	Hong Kong	U+1F3F4 U+E0063 U+E006E U+E0068 U+E006B U+E007F	
+288	province-flag	🏴󠁣󠁮󠁨󠁬󠁿	CN-HL	黑龙江省	Heilongjiang	U+1F3F4 U+E0063 U+E006E U+E0068 U+E006C U+E007F	
+289	province-flag	🏴󠁣󠁮󠁨󠁮󠁿	CN-HN	湖南省	Hunan	U+1F3F4 U+E0063 U+E006E U+E0068 U+E006E U+E007F	
+290	province-flag	🏴󠁣󠁮󠁪󠁬󠁿	CN-JL	吉林省	Jilin	U+1F3F4 U+E0063 U+E006E U+E006A U+E006C U+E007F	
+291	province-flag	🏴󠁣󠁮󠁪󠁳󠁿	CN-JS	江苏省	Jiangsu	U+1F3F4 U+E0063 U+E006E U+E006A U+E0073 U+E007F	
+292	province-flag	🏴󠁣󠁮󠁪󠁸󠁿	CN-JX	江西省	Jiangxi	U+1F3F4 U+E0063 U+E006E U+E006A U+E0078 U+E007F	
+293	province-flag	🏴󠁣󠁮󠁬󠁮󠁿	CN-LN	辽宁省	Liaoning	U+1F3F4 U+E0063 U+E006E U+E006C U+E006E U+E007F	
+294	province-flag	🏴󠁣󠁮󠁭󠁯󠁿	CN-MO	澳门特别行政区	Macao	U+1F3F4 U+E0063 U+E006E U+E006D U+E006F U+E007F	
+295	province-flag	🏴󠁣󠁮󠁮󠁭󠁿	CN-NM	内蒙古自治区	Inner Mongolia	U+1F3F4 U+E0063 U+E006E U+E006E U+E006D U+E007F	
+296	province-flag	🏴󠁣󠁮󠁮󠁸󠁿	CN-NX	宁夏回族自治区	Ningxia	U+1F3F4 U+E0063 U+E006E U+E006E U+E0078 U+E007F	
+297	province-flag	🏴󠁣󠁮󠁱󠁨󠁿	CN-QH	青海省	Qinghai	U+1F3F4 U+E0063 U+E006E U+E0071 U+E0068 U+E007F	
+298	province-flag	🏴󠁣󠁮󠁳󠁣󠁿	CN-SC	四川省	Sichuan	U+1F3F4 U+E0063 U+E006E U+E0073 U+E0063 U+E007F	
+299	province-flag	🏴󠁣󠁮󠁳󠁤󠁿	CN-SD	山东省	Shandong	U+1F3F4 U+E0063 U+E006E U+E0073 U+E0064 U+E007F	
+300	province-flag	🏴󠁣󠁮󠁳󠁨󠁿	CN-SH	上海市	Shanghai	U+1F3F4 U+E0063 U+E006E U+E0073 U+E0068 U+E007F	
+301	province-flag	🏴󠁣󠁮󠁳󠁮󠁿	CN-SN	陕西省	Shaanxi	U+1F3F4 U+E0063 U+E006E U+E0073 U+E006E U+E007F	
+302	province-flag	🏴󠁣󠁮󠁳󠁸󠁿	CN-SX	山西省	Shanxi	U+1F3F4 U+E0063 U+E006E U+E0073 U+E0078 U+E007F	
+303	province-flag	🏴󠁣󠁮󠁴󠁪󠁿	CN-TJ	天津市	Tianjin	U+1F3F4 U+E0063 U+E006E U+E0074 U+E006A U+E007F	
+304	province-flag	🏴󠁣󠁮󠁴󠁷󠁿	CN-TW	台湾省	Taiwan	U+1F3F4 U+E0063 U+E006E U+E0074 U+E0077 U+E007F	
+305	province-flag	🏴󠁣󠁮󠁸󠁪󠁿	CN-XJ	新疆维吾尔自治区	Xinjiang	U+1F3F4 U+E0063 U+E006E U+E0078 U+E006A U+E007F	
+306	province-flag	🏴󠁣󠁮󠁸󠁺󠁿	CN-XZ	西藏自治区	Tibet	U+1F3F4 U+E0063 U+E006E U+E0078 U+E007A U+E007F	
+307	province-flag	🏴󠁣󠁮󠁹󠁮󠁿	CN-YN	云南省	Yunnan	U+1F3F4 U+E0063 U+E006E U+E0079 U+E006E U+E007F	
+308	province-flag	🏴󠁣󠁮󠁺󠁪󠁿	CN-ZJ	浙江省	Zhejiang	U+1F3F4 U+E0063 U+E006E U+E007A U+E006A U+E007F	
+309	state-flag	🏴󠁵󠁳󠁡󠁬󠁿	US-AL	亚拉巴马州	Alabama	U+1F3F4 U+E0075 U+E0073 U+E0061 U+E006C U+E007F	
+310	state-flag	🏴󠁵󠁳󠁡󠁫󠁿	US-AK	阿拉斯加州	Alaska	U+1F3F4 U+E0075 U+E0073 U+E0061 U+E006B U+E007F	
+311	state-flag	🏴󠁵󠁳󠁡󠁺󠁿	US-AZ	亚利桑那州	Arizona	U+1F3F4 U+E0075 U+E0073 U+E0061 U+E007A U+E007F	
+312	state-flag	🏴󠁵󠁳󠁡󠁲󠁿	US-AR	阿肯色州	Arkansas	U+1F3F4 U+E0075 U+E0073 U+E0061 U+E0072 U+E007F	
+313	state-flag	🏴󠁵󠁳󠁣󠁡󠁿	US-CA	加利福尼亚州	California	U+1F3F4 U+E0075 U+E0073 U+E0063 U+E0061 U+E007F	
+314	state-flag	🏴󠁵󠁳󠁣󠁯󠁿	US-CO	科罗拉多州	Colorado	U+1F3F4 U+E0075 U+E0073 U+E0063 U+E006F U+E007F	
+315	state-flag	🏴󠁵󠁳󠁣󠁴󠁿	US-CT	康涅狄格州	Connecticut	U+1F3F4 U+E0075 U+E0073 U+E0063 U+E0074 U+E007F	
+316	state-flag	🏴󠁵󠁳󠁤󠁥󠁿	US-DE	特拉华州	Delaware	U+1F3F4 U+E0075 U+E0073 U+E0064 U+E0065 U+E007F	
+317	state-flag	🏴󠁵󠁳󠁦󠁬󠁿	US-FL	佛罗里达州	Florida	U+1F3F4 U+E0075 U+E0073 U+E0066 U+E006C U+E007F	
+318	state-flag	🏴󠁵󠁳󠁧󠁡󠁿	US-GA	佐治亚州	Georgia	U+1F3F4 U+E0075 U+E0073 U+E0067 U+E0061 U+E007F	
+319	state-flag	🏴󠁵󠁳󠁨󠁩󠁿	US-HI	夏威夷州	Hawaii	U+1F3F4 U+E0075 U+E0073 U+E0068 U+E0069 U+E007F	
+320	state-flag	🏴󠁵󠁳󠁩󠁤󠁿	US-ID	爱达荷州	Idaho	U+1F3F4 U+E0075 U+E0073 U+E0069 U+E0064 U+E007F	
+321	state-flag	🏴󠁵󠁳󠁩󠁬󠁿	US-IL	伊利诺伊州	Illinois	U+1F3F4 U+E0075 U+E0073 U+E0069 U+E006C U+E007F	
+322	state-flag	🏴󠁵󠁳󠁩󠁮󠁿	US-IN	印第安纳州	Indiana	U+1F3F4 U+E0075 U+E0073 U+E0069 U+E006E U+E007F	
+323	state-flag	🏴󠁵󠁳󠁩󠁡󠁿	US-IA	艾奥瓦州	Iowa	U+1F3F4 U+E0075 U+E0073 U+E0069 U+E0061 U+E007F	
+324	state-flag	🏴󠁵󠁳󠁫󠁳󠁿	US-KS	堪萨斯州	Kansas	U+1F3F4 U+E0075 U+E0073 U+E006B U+E0073 U+E007F	
+325	state-flag	🏴󠁵󠁳󠁫󠁹󠁿	US-KY	肯塔基州	Kentucky	U+1F3F4 U+E0075 U+E0073 U+E006B U+E0079 U+E007F	
+326	state-flag	🏴󠁵󠁳󠁬󠁡󠁿	US-LA	路易斯安那州	Louisiana	U+1F3F4 U+E0075 U+E0073 U+E006C U+E0061 U+E007F	
+327	state-flag	🏴󠁵󠁳󠁭󠁥󠁿	US-ME	缅因州	Maine	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0065 U+E007F	
+328	state-flag	🏴󠁵󠁳󠁭󠁤󠁿	US-MD	马里兰州	Maryland	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0064 U+E007F	
+329	state-flag	🏴󠁵󠁳󠁭󠁡󠁿	US-MA	马萨诸塞州	Massachusetts	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0061 U+E007F	
+330	state-flag	🏴󠁵󠁳󠁭󠁩󠁿	US-MI	密歇根州	Michigan	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0069 U+E007F	
+331	state-flag	🏴󠁵󠁳󠁭󠁮󠁿	US-MN	明尼苏达州	Minnesota	U+1F3F4 U+E0075 U+E0073 U+E006D U+E006E U+E007F	
+332	state-flag	🏴󠁵󠁳󠁭󠁳󠁿	US-MS	密西西比州	Mississippi	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0073 U+E007F	
+333	state-flag	🏴󠁵󠁳󠁭󠁯󠁿	US-MO	密苏里州	Missouri	U+1F3F4 U+E0075 U+E0073 U+E006D U+E006F U+E007F	
+334	state-flag	🏴󠁵󠁳󠁭󠁴󠁿	US-MT	蒙大拿州	Montana	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0074 U+E007F	
+335	state-flag	🏴󠁵󠁳󠁮󠁥󠁿	US-NE	内布拉斯加州	Nebraska	U+1F3F4 U+E0075 U+E0073 U+E006E U+E0065 U+E007F	
+336	state-flag	🏴󠁵󠁳󠁮󠁶󠁿	US-NV	内华达州	Nevada	U+1F3F4 U+E0075 U+E0073 U+E006E U+E0076 U+E007F	
+337	state-flag	🏴󠁵󠁳󠁮󠁨󠁿	US-NH	新罕布什尔州	New Hampshire	U+1F3F4 U+E0075 U+E0073 U+E006E U+E0068 U+E007F	
+338	state-flag	🏴󠁵󠁳󠁮󠁪󠁿	US-NJ	新泽西州	New Jersey	U+1F3F4 U+E0075 U+E0073 U+E006E U+E006A U+E007F	
+339	state-flag	🏴󠁵󠁳󠁮󠁭󠁿	US-NM	新墨西哥州	New Mexico	U+1F3F4 U+E0075 U+E0073 U+E006E U+E006D U+E007F	
+340	state-flag	🏴󠁵󠁳󠁮󠁹󠁿	US-NY	纽约州	New York	U+1F3F4 U+E0075 U+E0073 U+E006E U+E0079 U+E007F	
+341	state-flag	🏴󠁵󠁳󠁮󠁣󠁿	US-NC	北卡罗来纳州	North Carolina	U+1F3F4 U+E0075 U+E0073 U+E006E U+E0063 U+E007F	
+342	state-flag	🏴󠁵󠁳󠁮󠁤󠁿	US-ND	北达科他州	North Dakota	U+1F3F4 U+E0075 U+E0073 U+E006E U+E0064 U+E007F	
+343	state-flag	🏴󠁵󠁳󠁯󠁨󠁿	US-OH	俄亥俄州	Ohio	U+1F3F4 U+E0075 U+E0073 U+E006F U+E0068 U+E007F	
+344	state-flag	🏴󠁵󠁳󠁯󠁫󠁿	US-OK	俄克拉何马州	Oklahoma	U+1F3F4 U+E0075 U+E0073 U+E006F U+E006B U+E007F	
+345	state-flag	🏴󠁵󠁳󠁯󠁲󠁿	US-OR	俄勒冈州	Oregon	U+1F3F4 U+E0075 U+E0073 U+E006F U+E0072 U+E007F	
+346	state-flag	🏴󠁵󠁳󠁰󠁡󠁿	US-PA	宾夕法尼亚州	Pennsylvania	U+1F3F4 U+E0075 U+E0073 U+E0070 U+E0061 U+E007F	
+347	state-flag	🏴󠁵󠁳󠁲󠁩󠁿	US-RI	罗得岛州	Rhode Island	U+1F3F4 U+E0075 U+E0073 U+E0072 U+E0069 U+E007F	
+348	state-flag	🏴󠁵󠁳󠁳󠁣󠁿	US-SC	南卡罗来纳州	South Carolina	U+1F3F4 U+E0075 U+E0073 U+E0073 U+E0063 U+E007F	
+349	state-flag	🏴󠁵󠁳󠁳󠁤󠁿	US-SD	南达科他州	South Dakota	U+1F3F4 U+E0075 U+E0073 U+E0073 U+E0064 U+E007F	
+350	state-flag	🏴󠁵󠁳󠁴󠁮󠁿	US-TN	田纳西州	Tennessee	U+1F3F4 U+E0075 U+E0073 U+E0074 U+E006E U+E007F	
+351	state-flag	🏴󠁵󠁳󠁴󠁸󠁿	US-TX	得克萨斯州	Texas	U+1F3F4 U+E0075 U+E0073 U+E0074 U+E0078 U+E007F	
+352	state-flag	🏴󠁵󠁳󠁵󠁴󠁿	US-UT	犹他州	Utah	U+1F3F4 U+E0075 U+E0073 U+E0075 U+E0074 U+E007F	
+353	state-flag	🏴󠁵󠁳󠁶󠁴󠁿	US-VT	佛蒙特州	Vermont	U+1F3F4 U+E0075 U+E0073 U+E0076 U+E0074 U+E007F	
+354	state-flag	🏴󠁵󠁳󠁶󠁡󠁿	US-VA	弗吉尼亚州	Virginia	U+1F3F4 U+E0075 U+E0073 U+E0076 U+E0061 U+E007F	
+355	state-flag	🏴󠁵󠁳󠁷󠁡󠁿	US-WA	华盛顿州	Washington	U+1F3F4 U+E0075 U+E0073 U+E0077 U+E0061 U+E007F	
+356	state-flag	🏴󠁵󠁳󠁷󠁶󠁿	US-WV	西弗吉尼亚州	West Virginia	U+1F3F4 U+E0075 U+E0073 U+E0077 U+E0076 U+E007F	
+357	state-flag	🏴󠁵󠁳󠁷󠁩󠁿	US-WI	威斯康星州	Wisconsin	U+1F3F4 U+E0075 U+E0073 U+E0077 U+E0069 U+E007F	
+358	state-flag	🏴󠁵󠁳󠁷󠁹󠁿	US-WY	怀俄明州	Wyoming	U+1F3F4 U+E0075 U+E0073 U+E0077 U+E0079 U+E007F	
+359	district-flag	🏴󠁵󠁳󠁤󠁣󠁿	US-DC	华盛顿哥伦比亚特区	District of Columbia	U+1F3F4 U+E0075 U+E0073 U+E0064 U+E0063 U+E007F	
+360	territory-flag	🏴󠁵󠁳󠁡󠁳󠁿	US-AS	美属萨摩亚	American Samoa	U+1F3F4 U+E0075 U+E0073 U+E0061 U+E0073 U+E007F	
+361	territory-flag	🏴󠁵󠁳󠁧󠁵󠁿	US-GU	关岛	Guam	U+1F3F4 U+E0075 U+E0073 U+E0067 U+E0075 U+E007F	
+362	territory-flag	🏴󠁵󠁳󠁭󠁰󠁿	US-MP	北马里亚纳群岛	Northern Mariana Islands	U+1F3F4 U+E0075 U+E0073 U+E006D U+E0070 U+E007F	
+363	territory-flag	🏴󠁵󠁳󠁰󠁲󠁿	US-PR	波多黎各	Puerto Rico	U+1F3F4 U+E0075 U+E0073 U+E0070 U+E0072 U+E007F	
+364	territory-flag	🏴󠁵󠁳󠁵󠁭󠁿	US-UM	美国本土外小岛屿	United States Minor Outlying Islands	U+1F3F4 U+E0075 U+E0073 U+E0075 U+E006D U+E007F	
+365	territory-flag	🏴󠁵󠁳󠁶󠁩󠁿	US-VI	美属维尔京群岛	U.S. Virgin Islands	U+1F3F4 U+E0075 U+E0073 U+E0076 U+E0069 U+E007F	
