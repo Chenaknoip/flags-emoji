@@ -2,6 +2,7 @@
 
 基于 `template.png` 波纹旗形制作的 OpenType 彩色旗帜字体。把旗帜代码、区域指示符或 subdivision tag 序列当作 Emoji/图标字符输入，即可在支持彩色字体的浏览器中显示与其它旗帜同尺寸、同轮廓的波纹旗帜。
 
+Visit here to have a view: [Link](https://chenaknoip.github.io/flags-emoji/)
 ![969 个旗帜条目的预览页](preview.png)
 
 ## 内容
