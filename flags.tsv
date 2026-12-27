@@ -7,7 +7,8 @@
 #   美国州旗 50 条（序号 309–358，类别 state-flag）：美国 50 个州，地区代码为 ISO 3166-2:US 代码。
 #   美国联邦特区 1 条（序号 359，类别 district-flag）：Washington, D.C.，US-DC。
 #   美国海外领地 6 条（序号 360–365，类别 territory-flag）：US-AS 美属萨摩亚、US-GU 关岛、US-MP 北马里亚纳群岛、US-PR 波多黎各、US-UM 美国本土外小岛屿、US-VI 美属维尔京群岛。
-#   province-flag / state-flag / district-flag / territory-flag 不属于 Unicode RGI Emoji；按英格兰旗帜的 tag 序列写法自行扩展：U+1F3F4 + 地区代码小写字母的 tag 字符（去掉连字符）+ U+E007F。
+#   其他国家一级行政区 604 条（序号 366-969，类别 iso3166-2-flag）：巴西、白俄罗斯、加拿大、瑞士、智利、德国、匈牙利、意大利、俄罗斯、乌克兰等 37 个国家的部分一级行政区旗帜。
+#   province-flag / state-flag / district-flag / territory-flag / iso3166-2-flag 不属于 Unicode RGI Emoji；按英格兰旗帜的 tag 序列写法自行扩展：U+1F3F4 + 地区代码小写字母的 tag 字符（去掉连字符）+ U+E007F。
 #   字体缺省：两个区域指示符组成未收录的非法组合时，GSUB 回退为五色旗；缺省旗不是 code.txt 的地区条目。
 #   按地区代码去重；若历史代码与现行代码相同，只保留现行条目（本次没有这种冲突）。
 #   Unicode 的 country-flag 还包含属地、地区以及欧盟、联合国等非主权国家条目；此为 Emoji 数据的收录范围，不代表政治地位判断。使用时请遵守所在地的相关法律法规。
@@ -388,3 +389,607 @@
 363	territory-flag	🏴󠁵󠁳󠁰󠁲󠁿	US-PR	波多黎各	Puerto Rico	U+1F3F4 U+E0075 U+E0073 U+E0070 U+E0072 U+E007F	
 364	territory-flag	🏴󠁵󠁳󠁵󠁭󠁿	US-UM	美国本土外小岛屿	United States Minor Outlying Islands	U+1F3F4 U+E0075 U+E0073 U+E0075 U+E006D U+E007F	
 365	territory-flag	🏴󠁵󠁳󠁶󠁩󠁿	US-VI	美属维尔京群岛	U.S. Virgin Islands	U+1F3F4 U+E0075 U+E0073 U+E0076 U+E0069 U+E007F	
+366	iso3166-2-flag	🏴󠁡󠁥󠁡󠁪󠁿	AE-AJ	‘Ajmān	‘Ajmān	U+1F3F4 U+E0061 U+E0065 U+E0061 U+E006A U+E007F	
+367	iso3166-2-flag	🏴󠁡󠁥󠁡󠁺󠁿	AE-AZ	Abū Z̧aby	Abū Z̧aby	U+1F3F4 U+E0061 U+E0065 U+E0061 U+E007A U+E007F	
+368	iso3166-2-flag	🏴󠁡󠁥󠁤󠁵󠁿	AE-DU	Dubayy	Dubayy	U+1F3F4 U+E0061 U+E0065 U+E0064 U+E0075 U+E007F	
+369	iso3166-2-flag	🏴󠁡󠁥󠁦󠁵󠁿	AE-FU	Al Fujayrah	Al Fujayrah	U+1F3F4 U+E0061 U+E0065 U+E0066 U+E0075 U+E007F	
+370	iso3166-2-flag	🏴󠁡󠁥󠁲󠁫󠁿	AE-RK	Ra’s al Khaymah	Ra’s al Khaymah	U+1F3F4 U+E0061 U+E0065 U+E0072 U+E006B U+E007F	
+371	iso3166-2-flag	🏴󠁡󠁥󠁳󠁨󠁿	AE-SH	Ash Shāriqah	Ash Shāriqah	U+1F3F4 U+E0061 U+E0065 U+E0073 U+E0068 U+E007F	
+372	iso3166-2-flag	🏴󠁡󠁥󠁵󠁱󠁿	AE-UQ	Umm al Qaywayn	Umm al Qaywayn	U+1F3F4 U+E0061 U+E0065 U+E0075 U+E0071 U+E007F	
+373	iso3166-2-flag	🏴󠁡󠁲󠁡󠁿	AR-A	Salta	Salta	U+1F3F4 U+E0061 U+E0072 U+E0061 U+E007F	
+374	iso3166-2-flag	🏴󠁡󠁲󠁢󠁿	AR-B	Buenos Aires	Buenos Aires	U+1F3F4 U+E0061 U+E0072 U+E0062 U+E007F	
+375	iso3166-2-flag	🏴󠁡󠁲󠁣󠁿	AR-C	Ciudad Autónoma de Buenos Aires	Ciudad Autónoma de Buenos Aires	U+1F3F4 U+E0061 U+E0072 U+E0063 U+E007F	
+376	iso3166-2-flag	🏴󠁡󠁲󠁤󠁿	AR-D	San Luis	San Luis	U+1F3F4 U+E0061 U+E0072 U+E0064 U+E007F	
+377	iso3166-2-flag	🏴󠁡󠁲󠁥󠁿	AR-E	Entre Ríos	Entre Ríos	U+1F3F4 U+E0061 U+E0072 U+E0065 U+E007F	
+378	iso3166-2-flag	🏴󠁡󠁲󠁦󠁿	AR-F	La Rioja	La Rioja	U+1F3F4 U+E0061 U+E0072 U+E0066 U+E007F	
+379	iso3166-2-flag	🏴󠁡󠁲󠁧󠁿	AR-G	Santiago del Estero	Santiago del Estero	U+1F3F4 U+E0061 U+E0072 U+E0067 U+E007F	
+380	iso3166-2-flag	🏴󠁡󠁲󠁨󠁿	AR-H	Chaco	Chaco	U+1F3F4 U+E0061 U+E0072 U+E0068 U+E007F	
+381	iso3166-2-flag	🏴󠁡󠁲󠁪󠁿	AR-J	San Juan	San Juan	U+1F3F4 U+E0061 U+E0072 U+E006A U+E007F	
+382	iso3166-2-flag	🏴󠁡󠁲󠁫󠁿	AR-K	Catamarca	Catamarca	U+1F3F4 U+E0061 U+E0072 U+E006B U+E007F	
+383	iso3166-2-flag	🏴󠁡󠁲󠁬󠁿	AR-L	La Pampa	La Pampa	U+1F3F4 U+E0061 U+E0072 U+E006C U+E007F	
+384	iso3166-2-flag	🏴󠁡󠁲󠁭󠁿	AR-M	Mendoza	Mendoza	U+1F3F4 U+E0061 U+E0072 U+E006D U+E007F	
+385	iso3166-2-flag	🏴󠁡󠁲󠁮󠁿	AR-N	Misiones	Misiones	U+1F3F4 U+E0061 U+E0072 U+E006E U+E007F	
+386	iso3166-2-flag	🏴󠁡󠁲󠁰󠁿	AR-P	Formosa	Formosa	U+1F3F4 U+E0061 U+E0072 U+E0070 U+E007F	
+387	iso3166-2-flag	🏴󠁡󠁲󠁱󠁿	AR-Q	Neuquén	Neuquén	U+1F3F4 U+E0061 U+E0072 U+E0071 U+E007F	
+388	iso3166-2-flag	🏴󠁡󠁲󠁲󠁿	AR-R	Río Negro	Río Negro	U+1F3F4 U+E0061 U+E0072 U+E0072 U+E007F	
+389	iso3166-2-flag	🏴󠁡󠁲󠁳󠁿	AR-S	Santa Fe	Santa Fe	U+1F3F4 U+E0061 U+E0072 U+E0073 U+E007F	
+390	iso3166-2-flag	🏴󠁡󠁲󠁴󠁿	AR-T	Tucumán	Tucumán	U+1F3F4 U+E0061 U+E0072 U+E0074 U+E007F	
+391	iso3166-2-flag	🏴󠁡󠁲󠁵󠁿	AR-U	Chubut	Chubut	U+1F3F4 U+E0061 U+E0072 U+E0075 U+E007F	
+392	iso3166-2-flag	🏴󠁡󠁲󠁷󠁿	AR-W	Corrientes	Corrientes	U+1F3F4 U+E0061 U+E0072 U+E0077 U+E007F	
+393	iso3166-2-flag	🏴󠁡󠁲󠁸󠁿	AR-X	Córdoba	Córdoba	U+1F3F4 U+E0061 U+E0072 U+E0078 U+E007F	
+394	iso3166-2-flag	🏴󠁡󠁲󠁹󠁿	AR-Y	Jujuy	Jujuy	U+1F3F4 U+E0061 U+E0072 U+E0079 U+E007F	
+395	iso3166-2-flag	🏴󠁡󠁲󠁺󠁿	AR-Z	Santa Cruz	Santa Cruz	U+1F3F4 U+E0061 U+E0072 U+E007A U+E007F	
+396	iso3166-2-flag	🏴󠁡󠁴󠀱󠁿	AT-1	Burgenland	Burgenland	U+1F3F4 U+E0061 U+E0074 U+E0031 U+E007F	
+397	iso3166-2-flag	🏴󠁡󠁴󠀲󠁿	AT-2	Kärnten	Kärnten	U+1F3F4 U+E0061 U+E0074 U+E0032 U+E007F	
+398	iso3166-2-flag	🏴󠁡󠁴󠀳󠁿	AT-3	Niederösterreich	Niederösterreich	U+1F3F4 U+E0061 U+E0074 U+E0033 U+E007F	
+399	iso3166-2-flag	🏴󠁡󠁴󠀴󠁿	AT-4	Oberösterreich	Oberösterreich	U+1F3F4 U+E0061 U+E0074 U+E0034 U+E007F	
+400	iso3166-2-flag	🏴󠁡󠁴󠀵󠁿	AT-5	Salzburg	Salzburg	U+1F3F4 U+E0061 U+E0074 U+E0035 U+E007F	
+401	iso3166-2-flag	🏴󠁡󠁴󠀶󠁿	AT-6	Steiermark	Steiermark	U+1F3F4 U+E0061 U+E0074 U+E0036 U+E007F	
+402	iso3166-2-flag	🏴󠁡󠁴󠀷󠁿	AT-7	Tirol	Tirol	U+1F3F4 U+E0061 U+E0074 U+E0037 U+E007F	
+403	iso3166-2-flag	🏴󠁡󠁴󠀸󠁿	AT-8	Vorarlberg	Vorarlberg	U+1F3F4 U+E0061 U+E0074 U+E0038 U+E007F	
+404	iso3166-2-flag	🏴󠁡󠁴󠀹󠁿	AT-9	Wien	Wien	U+1F3F4 U+E0061 U+E0074 U+E0039 U+E007F	
+405	iso3166-2-flag	🏴󠁢󠁥󠁢󠁲󠁵󠁿	BE-BRU	Bruxelles-Capitale, Région de	Bruxelles-Capitale, Région de	U+1F3F4 U+E0062 U+E0065 U+E0062 U+E0072 U+E0075 U+E007F	
+406	iso3166-2-flag	🏴󠁢󠁥󠁶󠁬󠁧󠁿	BE-VLG	Vlaams Gewest	Vlaams Gewest	U+1F3F4 U+E0062 U+E0065 U+E0076 U+E006C U+E0067 U+E007F	
+407	iso3166-2-flag	🏴󠁢󠁥󠁷󠁡󠁬󠁿	BE-WAL	wallonne, Région	wallonne, Région	U+1F3F4 U+E0062 U+E0065 U+E0077 U+E0061 U+E006C U+E007F	
+408	iso3166-2-flag	🏴󠁢󠁨󠀱󠀳󠁿	BH-13	Al ‘Āşimah	Al ‘Āşimah	U+1F3F4 U+E0062 U+E0068 U+E0031 U+E0033 U+E007F	
+409	iso3166-2-flag	🏴󠁢󠁨󠀱󠀴󠁿	BH-14	Al Janūbīyah	Al Janūbīyah	U+1F3F4 U+E0062 U+E0068 U+E0031 U+E0034 U+E007F	
+410	iso3166-2-flag	🏴󠁢󠁨󠀱󠀵󠁿	BH-15	Al Muḩarraq	Al Muḩarraq	U+1F3F4 U+E0062 U+E0068 U+E0031 U+E0035 U+E007F	
+411	iso3166-2-flag	🏴󠁢󠁨󠀱󠀷󠁿	BH-17	Ash Shamālīyah	Ash Shamālīyah	U+1F3F4 U+E0062 U+E0068 U+E0031 U+E0037 U+E007F	
+412	iso3166-2-flag	🏴󠁢󠁯󠁢󠁿	BO-B	El Beni	El Beni	U+1F3F4 U+E0062 U+E006F U+E0062 U+E007F	
+413	iso3166-2-flag	🏴󠁢󠁯󠁣󠁿	BO-C	Cochabamba	Cochabamba	U+1F3F4 U+E0062 U+E006F U+E0063 U+E007F	
+414	iso3166-2-flag	🏴󠁢󠁯󠁨󠁿	BO-H	Chuquisaca	Chuquisaca	U+1F3F4 U+E0062 U+E006F U+E0068 U+E007F	
+415	iso3166-2-flag	🏴󠁢󠁯󠁬󠁿	BO-L	La Paz	La Paz	U+1F3F4 U+E0062 U+E006F U+E006C U+E007F	
+416	iso3166-2-flag	🏴󠁢󠁯󠁮󠁿	BO-N	Pando	Pando	U+1F3F4 U+E0062 U+E006F U+E006E U+E007F	
+417	iso3166-2-flag	🏴󠁢󠁯󠁯󠁿	BO-O	Oruro	Oruro	U+1F3F4 U+E0062 U+E006F U+E006F U+E007F	
+418	iso3166-2-flag	🏴󠁢󠁯󠁰󠁿	BO-P	Potosí	Potosí	U+1F3F4 U+E0062 U+E006F U+E0070 U+E007F	
+419	iso3166-2-flag	🏴󠁢󠁯󠁳󠁿	BO-S	Santa Cruz	Santa Cruz	U+1F3F4 U+E0062 U+E006F U+E0073 U+E007F	
+420	iso3166-2-flag	🏴󠁢󠁯󠁴󠁿	BO-T	Tarija	Tarija	U+1F3F4 U+E0062 U+E006F U+E0074 U+E007F	
+421	iso3166-2-flag	🏴󠁢󠁲󠁡󠁣󠁿	BR-AC	Acre	Acre	U+1F3F4 U+E0062 U+E0072 U+E0061 U+E0063 U+E007F	
+422	iso3166-2-flag	🏴󠁢󠁲󠁡󠁬󠁿	BR-AL	Alagoas	Alagoas	U+1F3F4 U+E0062 U+E0072 U+E0061 U+E006C U+E007F	
+423	iso3166-2-flag	🏴󠁢󠁲󠁡󠁭󠁿	BR-AM	Amazonas	Amazonas	U+1F3F4 U+E0062 U+E0072 U+E0061 U+E006D U+E007F	
+424	iso3166-2-flag	🏴󠁢󠁲󠁡󠁰󠁿	BR-AP	Amapá	Amapá	U+1F3F4 U+E0062 U+E0072 U+E0061 U+E0070 U+E007F	
+425	iso3166-2-flag	🏴󠁢󠁲󠁢󠁡󠁿	BR-BA	Bahia	Bahia	U+1F3F4 U+E0062 U+E0072 U+E0062 U+E0061 U+E007F	
+426	iso3166-2-flag	🏴󠁢󠁲󠁣󠁥󠁿	BR-CE	Ceará	Ceará	U+1F3F4 U+E0062 U+E0072 U+E0063 U+E0065 U+E007F	
+427	iso3166-2-flag	🏴󠁢󠁲󠁤󠁦󠁿	BR-DF	Distrito Federal	Distrito Federal	U+1F3F4 U+E0062 U+E0072 U+E0064 U+E0066 U+E007F	
+428	iso3166-2-flag	🏴󠁢󠁲󠁥󠁳󠁿	BR-ES	Espírito Santo	Espírito Santo	U+1F3F4 U+E0062 U+E0072 U+E0065 U+E0073 U+E007F	
+429	iso3166-2-flag	🏴󠁢󠁲󠁧󠁯󠁿	BR-GO	Goiás	Goiás	U+1F3F4 U+E0062 U+E0072 U+E0067 U+E006F U+E007F	
+430	iso3166-2-flag	🏴󠁢󠁲󠁭󠁡󠁿	BR-MA	Maranhão	Maranhão	U+1F3F4 U+E0062 U+E0072 U+E006D U+E0061 U+E007F	
+431	iso3166-2-flag	🏴󠁢󠁲󠁭󠁧󠁿	BR-MG	Minas Gerais	Minas Gerais	U+1F3F4 U+E0062 U+E0072 U+E006D U+E0067 U+E007F	
+432	iso3166-2-flag	🏴󠁢󠁲󠁭󠁳󠁿	BR-MS	Mato Grosso do Sul	Mato Grosso do Sul	U+1F3F4 U+E0062 U+E0072 U+E006D U+E0073 U+E007F	
+433	iso3166-2-flag	🏴󠁢󠁲󠁭󠁴󠁿	BR-MT	Mato Grosso	Mato Grosso	U+1F3F4 U+E0062 U+E0072 U+E006D U+E0074 U+E007F	
+434	iso3166-2-flag	🏴󠁢󠁲󠁰󠁡󠁿	BR-PA	Pará	Pará	U+1F3F4 U+E0062 U+E0072 U+E0070 U+E0061 U+E007F	
+435	iso3166-2-flag	🏴󠁢󠁲󠁰󠁢󠁿	BR-PB	Paraíba	Paraíba	U+1F3F4 U+E0062 U+E0072 U+E0070 U+E0062 U+E007F	
+436	iso3166-2-flag	🏴󠁢󠁲󠁰󠁥󠁿	BR-PE	Pernambuco	Pernambuco	U+1F3F4 U+E0062 U+E0072 U+E0070 U+E0065 U+E007F	
+437	iso3166-2-flag	🏴󠁢󠁲󠁰󠁩󠁿	BR-PI	Piauí	Piauí	U+1F3F4 U+E0062 U+E0072 U+E0070 U+E0069 U+E007F	
+438	iso3166-2-flag	🏴󠁢󠁲󠁰󠁲󠁿	BR-PR	Paraná	Paraná	U+1F3F4 U+E0062 U+E0072 U+E0070 U+E0072 U+E007F	
+439	iso3166-2-flag	🏴󠁢󠁲󠁲󠁪󠁿	BR-RJ	Rio de Janeiro	Rio de Janeiro	U+1F3F4 U+E0062 U+E0072 U+E0072 U+E006A U+E007F	
+440	iso3166-2-flag	🏴󠁢󠁲󠁲󠁮󠁿	BR-RN	Rio Grande do Norte	Rio Grande do Norte	U+1F3F4 U+E0062 U+E0072 U+E0072 U+E006E U+E007F	
+441	iso3166-2-flag	🏴󠁢󠁲󠁲󠁯󠁿	BR-RO	Rondônia	Rondônia	U+1F3F4 U+E0062 U+E0072 U+E0072 U+E006F U+E007F	
+442	iso3166-2-flag	🏴󠁢󠁲󠁲󠁲󠁿	BR-RR	Roraima	Roraima	U+1F3F4 U+E0062 U+E0072 U+E0072 U+E0072 U+E007F	
+443	iso3166-2-flag	🏴󠁢󠁲󠁲󠁳󠁿	BR-RS	Rio Grande do Sul	Rio Grande do Sul	U+1F3F4 U+E0062 U+E0072 U+E0072 U+E0073 U+E007F	
+444	iso3166-2-flag	🏴󠁢󠁲󠁳󠁣󠁿	BR-SC	Santa Catarina	Santa Catarina	U+1F3F4 U+E0062 U+E0072 U+E0073 U+E0063 U+E007F	
+445	iso3166-2-flag	🏴󠁢󠁲󠁳󠁥󠁿	BR-SE	Sergipe	Sergipe	U+1F3F4 U+E0062 U+E0072 U+E0073 U+E0065 U+E007F	
+446	iso3166-2-flag	🏴󠁢󠁲󠁳󠁰󠁿	BR-SP	São Paulo	São Paulo	U+1F3F4 U+E0062 U+E0072 U+E0073 U+E0070 U+E007F	
+447	iso3166-2-flag	🏴󠁢󠁲󠁴󠁯󠁿	BR-TO	Tocantins	Tocantins	U+1F3F4 U+E0062 U+E0072 U+E0074 U+E006F U+E007F	
+448	iso3166-2-flag	🏴󠁢󠁹󠁢󠁲󠁿	BY-BR	Bresckaja voblasć	Bresckaja voblasć	U+1F3F4 U+E0062 U+E0079 U+E0062 U+E0072 U+E007F	
+449	iso3166-2-flag	🏴󠁢󠁹󠁨󠁭󠁿	BY-HM	Horad Minsk	Horad Minsk	U+1F3F4 U+E0062 U+E0079 U+E0068 U+E006D U+E007F	
+450	iso3166-2-flag	🏴󠁢󠁹󠁨󠁯󠁿	BY-HO	Homieĺskaja voblasć'	Homieĺskaja voblasć'	U+1F3F4 U+E0062 U+E0079 U+E0068 U+E006F U+E007F	
+451	iso3166-2-flag	🏴󠁢󠁹󠁨󠁲󠁿	BY-HR	Hrodzienskaja voblasć'	Hrodzienskaja voblasć'	U+1F3F4 U+E0062 U+E0079 U+E0068 U+E0072 U+E007F	
+452	iso3166-2-flag	🏴󠁢󠁹󠁭󠁡󠁿	BY-MA	Mahilioŭskaja voblasć	Mahilioŭskaja voblasć	U+1F3F4 U+E0062 U+E0079 U+E006D U+E0061 U+E007F	
+453	iso3166-2-flag	🏴󠁢󠁹󠁭󠁩󠁿	BY-MI	Minskaja voblasć'	Minskaja voblasć'	U+1F3F4 U+E0062 U+E0079 U+E006D U+E0069 U+E007F	
+454	iso3166-2-flag	🏴󠁢󠁹󠁶󠁩󠁿	BY-VI	Viciebskaja voblasć	Viciebskaja voblasć	U+1F3F4 U+E0062 U+E0079 U+E0076 U+E0069 U+E007F	
+455	iso3166-2-flag	🏴󠁣󠁡󠁡󠁢󠁿	CA-AB	Alberta	Alberta	U+1F3F4 U+E0063 U+E0061 U+E0061 U+E0062 U+E007F	
+456	iso3166-2-flag	🏴󠁣󠁡󠁢󠁣󠁿	CA-BC	British Columbia	British Columbia	U+1F3F4 U+E0063 U+E0061 U+E0062 U+E0063 U+E007F	
+457	iso3166-2-flag	🏴󠁣󠁡󠁭󠁢󠁿	CA-MB	Manitoba	Manitoba	U+1F3F4 U+E0063 U+E0061 U+E006D U+E0062 U+E007F	
+458	iso3166-2-flag	🏴󠁣󠁡󠁮󠁢󠁿	CA-NB	New Brunswick	New Brunswick	U+1F3F4 U+E0063 U+E0061 U+E006E U+E0062 U+E007F	
+459	iso3166-2-flag	🏴󠁣󠁡󠁮󠁬󠁿	CA-NL	Newfoundland and Labrador	Newfoundland and Labrador	U+1F3F4 U+E0063 U+E0061 U+E006E U+E006C U+E007F	
+460	iso3166-2-flag	🏴󠁣󠁡󠁮󠁳󠁿	CA-NS	Nova Scotia	Nova Scotia	U+1F3F4 U+E0063 U+E0061 U+E006E U+E0073 U+E007F	
+461	iso3166-2-flag	🏴󠁣󠁡󠁮󠁴󠁿	CA-NT	Northwest Territories	Northwest Territories	U+1F3F4 U+E0063 U+E0061 U+E006E U+E0074 U+E007F	
+462	iso3166-2-flag	🏴󠁣󠁡󠁮󠁵󠁿	CA-NU	Nunavut	Nunavut	U+1F3F4 U+E0063 U+E0061 U+E006E U+E0075 U+E007F	
+463	iso3166-2-flag	🏴󠁣󠁡󠁯󠁮󠁿	CA-ON	Ontario	Ontario	U+1F3F4 U+E0063 U+E0061 U+E006F U+E006E U+E007F	
+464	iso3166-2-flag	🏴󠁣󠁡󠁰󠁥󠁿	CA-PE	Prince Edward Island	Prince Edward Island	U+1F3F4 U+E0063 U+E0061 U+E0070 U+E0065 U+E007F	
+465	iso3166-2-flag	🏴󠁣󠁡󠁱󠁣󠁿	CA-QC	Quebec	Quebec	U+1F3F4 U+E0063 U+E0061 U+E0071 U+E0063 U+E007F	
+466	iso3166-2-flag	🏴󠁣󠁡󠁳󠁫󠁿	CA-SK	Saskatchewan	Saskatchewan	U+1F3F4 U+E0063 U+E0061 U+E0073 U+E006B U+E007F	
+467	iso3166-2-flag	🏴󠁣󠁡󠁹󠁴󠁿	CA-YT	Yukon	Yukon	U+1F3F4 U+E0063 U+E0061 U+E0079 U+E0074 U+E007F	
+468	iso3166-2-flag	🏴󠁣󠁨󠁡󠁧󠁿	CH-AG	Aargau	Aargau	U+1F3F4 U+E0063 U+E0068 U+E0061 U+E0067 U+E007F	
+469	iso3166-2-flag	🏴󠁣󠁨󠁡󠁩󠁿	CH-AI	Appenzell Innerrhoden	Appenzell Innerrhoden	U+1F3F4 U+E0063 U+E0068 U+E0061 U+E0069 U+E007F	
+470	iso3166-2-flag	🏴󠁣󠁨󠁡󠁲󠁿	CH-AR	Appenzell Ausserrhoden	Appenzell Ausserrhoden	U+1F3F4 U+E0063 U+E0068 U+E0061 U+E0072 U+E007F	
+471	iso3166-2-flag	🏴󠁣󠁨󠁢󠁥󠁿	CH-BE	Bern	Bern	U+1F3F4 U+E0063 U+E0068 U+E0062 U+E0065 U+E007F	
+472	iso3166-2-flag	🏴󠁣󠁨󠁢󠁬󠁿	CH-BL	Basel-Landschaft	Basel-Landschaft	U+1F3F4 U+E0063 U+E0068 U+E0062 U+E006C U+E007F	
+473	iso3166-2-flag	🏴󠁣󠁨󠁢󠁳󠁿	CH-BS	Basel-Stadt	Basel-Stadt	U+1F3F4 U+E0063 U+E0068 U+E0062 U+E0073 U+E007F	
+474	iso3166-2-flag	🏴󠁣󠁨󠁦󠁲󠁿	CH-FR	Fribourg	Fribourg	U+1F3F4 U+E0063 U+E0068 U+E0066 U+E0072 U+E007F	
+475	iso3166-2-flag	🏴󠁣󠁨󠁧󠁥󠁿	CH-GE	Genève	Genève	U+1F3F4 U+E0063 U+E0068 U+E0067 U+E0065 U+E007F	
+476	iso3166-2-flag	🏴󠁣󠁨󠁧󠁬󠁿	CH-GL	Glarus	Glarus	U+1F3F4 U+E0063 U+E0068 U+E0067 U+E006C U+E007F	
+477	iso3166-2-flag	🏴󠁣󠁨󠁧󠁲󠁿	CH-GR	Graubünden	Graubünden	U+1F3F4 U+E0063 U+E0068 U+E0067 U+E0072 U+E007F	
+478	iso3166-2-flag	🏴󠁣󠁨󠁪󠁵󠁿	CH-JU	Jura	Jura	U+1F3F4 U+E0063 U+E0068 U+E006A U+E0075 U+E007F	
+479	iso3166-2-flag	🏴󠁣󠁨󠁬󠁵󠁿	CH-LU	Luzern	Luzern	U+1F3F4 U+E0063 U+E0068 U+E006C U+E0075 U+E007F	
+480	iso3166-2-flag	🏴󠁣󠁨󠁮󠁥󠁿	CH-NE	Neuchâtel	Neuchâtel	U+1F3F4 U+E0063 U+E0068 U+E006E U+E0065 U+E007F	
+481	iso3166-2-flag	🏴󠁣󠁨󠁮󠁷󠁿	CH-NW	Nidwalden	Nidwalden	U+1F3F4 U+E0063 U+E0068 U+E006E U+E0077 U+E007F	
+482	iso3166-2-flag	🏴󠁣󠁨󠁯󠁷󠁿	CH-OW	Obwalden	Obwalden	U+1F3F4 U+E0063 U+E0068 U+E006F U+E0077 U+E007F	
+483	iso3166-2-flag	🏴󠁣󠁨󠁳󠁧󠁿	CH-SG	Sankt Gallen	Sankt Gallen	U+1F3F4 U+E0063 U+E0068 U+E0073 U+E0067 U+E007F	
+484	iso3166-2-flag	🏴󠁣󠁨󠁳󠁨󠁿	CH-SH	Schaffhausen	Schaffhausen	U+1F3F4 U+E0063 U+E0068 U+E0073 U+E0068 U+E007F	
+485	iso3166-2-flag	🏴󠁣󠁨󠁳󠁯󠁿	CH-SO	Solothurn	Solothurn	U+1F3F4 U+E0063 U+E0068 U+E0073 U+E006F U+E007F	
+486	iso3166-2-flag	🏴󠁣󠁨󠁳󠁺󠁿	CH-SZ	Schwyz	Schwyz	U+1F3F4 U+E0063 U+E0068 U+E0073 U+E007A U+E007F	
+487	iso3166-2-flag	🏴󠁣󠁨󠁴󠁧󠁿	CH-TG	Thurgau	Thurgau	U+1F3F4 U+E0063 U+E0068 U+E0074 U+E0067 U+E007F	
+488	iso3166-2-flag	🏴󠁣󠁨󠁴󠁩󠁿	CH-TI	Ticino	Ticino	U+1F3F4 U+E0063 U+E0068 U+E0074 U+E0069 U+E007F	
+489	iso3166-2-flag	🏴󠁣󠁨󠁵󠁲󠁿	CH-UR	Uri	Uri	U+1F3F4 U+E0063 U+E0068 U+E0075 U+E0072 U+E007F	
+490	iso3166-2-flag	🏴󠁣󠁨󠁶󠁤󠁿	CH-VD	Vaud	Vaud	U+1F3F4 U+E0063 U+E0068 U+E0076 U+E0064 U+E007F	
+491	iso3166-2-flag	🏴󠁣󠁨󠁶󠁳󠁿	CH-VS	Valais	Valais	U+1F3F4 U+E0063 U+E0068 U+E0076 U+E0073 U+E007F	
+492	iso3166-2-flag	🏴󠁣󠁨󠁺󠁧󠁿	CH-ZG	Zug	Zug	U+1F3F4 U+E0063 U+E0068 U+E007A U+E0067 U+E007F	
+493	iso3166-2-flag	🏴󠁣󠁨󠁺󠁨󠁿	CH-ZH	Zürich	Zürich	U+1F3F4 U+E0063 U+E0068 U+E007A U+E0068 U+E007F	
+494	iso3166-2-flag	🏴󠁣󠁬󠁡󠁩󠁿	CL-AI	Aisén del General Carlos Ibañez del Campo	Aisén del General Carlos Ibañez del Campo	U+1F3F4 U+E0063 U+E006C U+E0061 U+E0069 U+E007F	
+495	iso3166-2-flag	🏴󠁣󠁬󠁡󠁮󠁿	CL-AN	Antofagasta	Antofagasta	U+1F3F4 U+E0063 U+E006C U+E0061 U+E006E U+E007F	
+496	iso3166-2-flag	🏴󠁣󠁬󠁡󠁰󠁿	CL-AP	Arica y Parinacota	Arica y Parinacota	U+1F3F4 U+E0063 U+E006C U+E0061 U+E0070 U+E007F	
+497	iso3166-2-flag	🏴󠁣󠁬󠁡󠁲󠁿	CL-AR	La Araucanía	La Araucanía	U+1F3F4 U+E0063 U+E006C U+E0061 U+E0072 U+E007F	
+498	iso3166-2-flag	🏴󠁣󠁬󠁡󠁴󠁿	CL-AT	Atacama	Atacama	U+1F3F4 U+E0063 U+E006C U+E0061 U+E0074 U+E007F	
+499	iso3166-2-flag	🏴󠁣󠁬󠁢󠁩󠁿	CL-BI	Biobío	Biobío	U+1F3F4 U+E0063 U+E006C U+E0062 U+E0069 U+E007F	
+500	iso3166-2-flag	🏴󠁣󠁬󠁣󠁯󠁿	CL-CO	Coquimbo	Coquimbo	U+1F3F4 U+E0063 U+E006C U+E0063 U+E006F U+E007F	
+501	iso3166-2-flag	🏴󠁣󠁬󠁬󠁩󠁿	CL-LI	Libertador General Bernardo O'Higgins	Libertador General Bernardo O'Higgins	U+1F3F4 U+E0063 U+E006C U+E006C U+E0069 U+E007F	
+502	iso3166-2-flag	🏴󠁣󠁬󠁬󠁬󠁿	CL-LL	Los Lagos	Los Lagos	U+1F3F4 U+E0063 U+E006C U+E006C U+E006C U+E007F	
+503	iso3166-2-flag	🏴󠁣󠁬󠁬󠁲󠁿	CL-LR	Los Ríos	Los Ríos	U+1F3F4 U+E0063 U+E006C U+E006C U+E0072 U+E007F	
+504	iso3166-2-flag	🏴󠁣󠁬󠁭󠁬󠁿	CL-ML	Maule	Maule	U+1F3F4 U+E0063 U+E006C U+E006D U+E006C U+E007F	
+505	iso3166-2-flag	🏴󠁣󠁬󠁮󠁢󠁿	CL-NB	Ñuble	Ñuble	U+1F3F4 U+E0063 U+E006C U+E006E U+E0062 U+E007F	
+506	iso3166-2-flag	🏴󠁣󠁬󠁲󠁭󠁿	CL-RM	Región Metropolitana de Santiago	Región Metropolitana de Santiago	U+1F3F4 U+E0063 U+E006C U+E0072 U+E006D U+E007F	
+507	iso3166-2-flag	🏴󠁣󠁬󠁴󠁡󠁿	CL-TA	Tarapacá	Tarapacá	U+1F3F4 U+E0063 U+E006C U+E0074 U+E0061 U+E007F	
+508	iso3166-2-flag	🏴󠁣󠁬󠁶󠁳󠁿	CL-VS	Valparaíso	Valparaíso	U+1F3F4 U+E0063 U+E006C U+E0076 U+E0073 U+E007F	
+509	iso3166-2-flag	🏴󠁣󠁲󠁡󠁿	CR-A	Alajuela	Alajuela	U+1F3F4 U+E0063 U+E0072 U+E0061 U+E007F	
+510	iso3166-2-flag	🏴󠁣󠁲󠁣󠁿	CR-C	Cartago	Cartago	U+1F3F4 U+E0063 U+E0072 U+E0063 U+E007F	
+511	iso3166-2-flag	🏴󠁣󠁲󠁧󠁿	CR-G	Guanacaste	Guanacaste	U+1F3F4 U+E0063 U+E0072 U+E0067 U+E007F	
+512	iso3166-2-flag	🏴󠁣󠁲󠁨󠁿	CR-H	Heredia	Heredia	U+1F3F4 U+E0063 U+E0072 U+E0068 U+E007F	
+513	iso3166-2-flag	🏴󠁣󠁲󠁬󠁿	CR-L	Limón	Limón	U+1F3F4 U+E0063 U+E0072 U+E006C U+E007F	
+514	iso3166-2-flag	🏴󠁣󠁲󠁰󠁿	CR-P	Puntarenas	Puntarenas	U+1F3F4 U+E0063 U+E0072 U+E0070 U+E007F	
+515	iso3166-2-flag	🏴󠁣󠁲󠁳󠁪󠁿	CR-SJ	San José	San José	U+1F3F4 U+E0063 U+E0072 U+E0073 U+E006A U+E007F	
+516	iso3166-2-flag	🏴󠁤󠁥󠁢󠁢󠁿	DE-BB	Brandenburg	Brandenburg	U+1F3F4 U+E0064 U+E0065 U+E0062 U+E0062 U+E007F	
+517	iso3166-2-flag	🏴󠁤󠁥󠁢󠁥󠁿	DE-BE	Berlin	Berlin	U+1F3F4 U+E0064 U+E0065 U+E0062 U+E0065 U+E007F	
+518	iso3166-2-flag	🏴󠁤󠁥󠁢󠁷󠁿	DE-BW	Baden-Württemberg	Baden-Württemberg	U+1F3F4 U+E0064 U+E0065 U+E0062 U+E0077 U+E007F	
+519	iso3166-2-flag	🏴󠁤󠁥󠁢󠁹󠁿	DE-BY	Bayern	Bayern	U+1F3F4 U+E0064 U+E0065 U+E0062 U+E0079 U+E007F	
+520	iso3166-2-flag	🏴󠁤󠁥󠁨󠁢󠁿	DE-HB	Bremen	Bremen	U+1F3F4 U+E0064 U+E0065 U+E0068 U+E0062 U+E007F	
+521	iso3166-2-flag	🏴󠁤󠁥󠁨󠁥󠁿	DE-HE	Hessen	Hessen	U+1F3F4 U+E0064 U+E0065 U+E0068 U+E0065 U+E007F	
+522	iso3166-2-flag	🏴󠁤󠁥󠁨󠁨󠁿	DE-HH	Hamburg	Hamburg	U+1F3F4 U+E0064 U+E0065 U+E0068 U+E0068 U+E007F	
+523	iso3166-2-flag	🏴󠁤󠁥󠁭󠁶󠁿	DE-MV	Mecklenburg-Vorpommern	Mecklenburg-Vorpommern	U+1F3F4 U+E0064 U+E0065 U+E006D U+E0076 U+E007F	
+524	iso3166-2-flag	🏴󠁤󠁥󠁮󠁩󠁿	DE-NI	Niedersachsen	Niedersachsen	U+1F3F4 U+E0064 U+E0065 U+E006E U+E0069 U+E007F	
+525	iso3166-2-flag	🏴󠁤󠁥󠁮󠁷󠁿	DE-NW	Nordrhein-Westfalen	Nordrhein-Westfalen	U+1F3F4 U+E0064 U+E0065 U+E006E U+E0077 U+E007F	
+526	iso3166-2-flag	🏴󠁤󠁥󠁲󠁰󠁿	DE-RP	Rheinland-Pfalz	Rheinland-Pfalz	U+1F3F4 U+E0064 U+E0065 U+E0072 U+E0070 U+E007F	
+527	iso3166-2-flag	🏴󠁤󠁥󠁳󠁨󠁿	DE-SH	Schleswig-Holstein	Schleswig-Holstein	U+1F3F4 U+E0064 U+E0065 U+E0073 U+E0068 U+E007F	
+528	iso3166-2-flag	🏴󠁤󠁥󠁳󠁬󠁿	DE-SL	Saarland	Saarland	U+1F3F4 U+E0064 U+E0065 U+E0073 U+E006C U+E007F	
+529	iso3166-2-flag	🏴󠁤󠁥󠁳󠁮󠁿	DE-SN	Sachsen	Sachsen	U+1F3F4 U+E0064 U+E0065 U+E0073 U+E006E U+E007F	
+530	iso3166-2-flag	🏴󠁤󠁥󠁳󠁴󠁿	DE-ST	Sachsen-Anhalt	Sachsen-Anhalt	U+1F3F4 U+E0064 U+E0065 U+E0073 U+E0074 U+E007F	
+531	iso3166-2-flag	🏴󠁤󠁥󠁴󠁨󠁿	DE-TH	Thüringen	Thüringen	U+1F3F4 U+E0064 U+E0065 U+E0074 U+E0068 U+E007F	
+532	iso3166-2-flag	🏴󠁥󠁥󠀳󠀷󠁿	EE-37	Harjumaa	Harjumaa	U+1F3F4 U+E0065 U+E0065 U+E0033 U+E0037 U+E007F	
+533	iso3166-2-flag	🏴󠁥󠁥󠀳󠀹󠁿	EE-39	Hiiumaa	Hiiumaa	U+1F3F4 U+E0065 U+E0065 U+E0033 U+E0039 U+E007F	
+534	iso3166-2-flag	🏴󠁥󠁥󠀴󠀵󠁿	EE-45	Ida-Virumaa	Ida-Virumaa	U+1F3F4 U+E0065 U+E0065 U+E0034 U+E0035 U+E007F	
+535	iso3166-2-flag	🏴󠁥󠁥󠀵󠀰󠁿	EE-50	Jõgevamaa	Jõgevamaa	U+1F3F4 U+E0065 U+E0065 U+E0035 U+E0030 U+E007F	
+536	iso3166-2-flag	🏴󠁥󠁥󠀵󠀲󠁿	EE-52	Järvamaa	Järvamaa	U+1F3F4 U+E0065 U+E0065 U+E0035 U+E0032 U+E007F	
+537	iso3166-2-flag	🏴󠁥󠁥󠀵󠀶󠁿	EE-56	Läänemaa	Läänemaa	U+1F3F4 U+E0065 U+E0065 U+E0035 U+E0036 U+E007F	
+538	iso3166-2-flag	🏴󠁥󠁥󠀶󠀰󠁿	EE-60	Lääne-Virumaa	Lääne-Virumaa	U+1F3F4 U+E0065 U+E0065 U+E0036 U+E0030 U+E007F	
+539	iso3166-2-flag	🏴󠁥󠁥󠀶󠀴󠁿	EE-64	Põlvamaa	Põlvamaa	U+1F3F4 U+E0065 U+E0065 U+E0036 U+E0034 U+E007F	
+540	iso3166-2-flag	🏴󠁥󠁥󠀶󠀸󠁿	EE-68	Pärnumaa	Pärnumaa	U+1F3F4 U+E0065 U+E0065 U+E0036 U+E0038 U+E007F	
+541	iso3166-2-flag	🏴󠁥󠁥󠀷󠀱󠁿	EE-71	Raplamaa	Raplamaa	U+1F3F4 U+E0065 U+E0065 U+E0037 U+E0031 U+E007F	
+542	iso3166-2-flag	🏴󠁥󠁥󠀷󠀴󠁿	EE-74	Saaremaa	Saaremaa	U+1F3F4 U+E0065 U+E0065 U+E0037 U+E0034 U+E007F	
+543	iso3166-2-flag	🏴󠁥󠁥󠀷󠀹󠁿	EE-79	Tartumaa	Tartumaa	U+1F3F4 U+E0065 U+E0065 U+E0037 U+E0039 U+E007F	
+544	iso3166-2-flag	🏴󠁥󠁥󠀸󠀱󠁿	EE-81	Valgamaa	Valgamaa	U+1F3F4 U+E0065 U+E0065 U+E0038 U+E0031 U+E007F	
+545	iso3166-2-flag	🏴󠁥󠁥󠀸󠀴󠁿	EE-84	Viljandimaa	Viljandimaa	U+1F3F4 U+E0065 U+E0065 U+E0038 U+E0034 U+E007F	
+546	iso3166-2-flag	🏴󠁥󠁥󠀸󠀷󠁿	EE-87	Võrumaa	Võrumaa	U+1F3F4 U+E0065 U+E0065 U+E0038 U+E0037 U+E007F	
+547	iso3166-2-flag	🏴󠁥󠁴󠁡󠁡󠁿	ET-AA	Addis Ababa	Addis Ababa	U+1F3F4 U+E0065 U+E0074 U+E0061 U+E0061 U+E007F	
+548	iso3166-2-flag	🏴󠁥󠁴󠁡󠁦󠁿	ET-AF	Afar	Afar	U+1F3F4 U+E0065 U+E0074 U+E0061 U+E0066 U+E007F	
+549	iso3166-2-flag	🏴󠁥󠁴󠁡󠁭󠁿	ET-AM	Amara	Amara	U+1F3F4 U+E0065 U+E0074 U+E0061 U+E006D U+E007F	
+550	iso3166-2-flag	🏴󠁥󠁴󠁢󠁥󠁿	ET-BE	Benshangul-Gumaz	Benshangul-Gumaz	U+1F3F4 U+E0065 U+E0074 U+E0062 U+E0065 U+E007F	
+551	iso3166-2-flag	🏴󠁥󠁴󠁤󠁤󠁿	ET-DD	Dire Dawa	Dire Dawa	U+1F3F4 U+E0065 U+E0074 U+E0064 U+E0064 U+E007F	
+552	iso3166-2-flag	🏴󠁥󠁴󠁧󠁡󠁿	ET-GA	Gambela Peoples	Gambela Peoples	U+1F3F4 U+E0065 U+E0074 U+E0067 U+E0061 U+E007F	
+553	iso3166-2-flag	🏴󠁥󠁴󠁨󠁡󠁿	ET-HA	Harari People	Harari People	U+1F3F4 U+E0065 U+E0074 U+E0068 U+E0061 U+E007F	
+554	iso3166-2-flag	🏴󠁥󠁴󠁯󠁲󠁿	ET-OR	Oromia	Oromia	U+1F3F4 U+E0065 U+E0074 U+E006F U+E0072 U+E007F	
+555	iso3166-2-flag	🏴󠁥󠁴󠁳󠁩󠁿	ET-SI	Sidama	Sidama	U+1F3F4 U+E0065 U+E0074 U+E0073 U+E0069 U+E007F	
+556	iso3166-2-flag	🏴󠁥󠁴󠁳󠁯󠁿	ET-SO	Somali	Somali	U+1F3F4 U+E0065 U+E0074 U+E0073 U+E006F U+E007F	
+557	iso3166-2-flag	🏴󠁥󠁴󠁳󠁷󠁿	ET-SW	Southwest Ethiopia Peoples	Southwest Ethiopia Peoples	U+1F3F4 U+E0065 U+E0074 U+E0073 U+E0077 U+E007F	
+558	iso3166-2-flag	🏴󠁥󠁴󠁴󠁩󠁿	ET-TI	Tigrai	Tigrai	U+1F3F4 U+E0065 U+E0074 U+E0074 U+E0069 U+E007F	
+559	iso3166-2-flag	🏴󠁦󠁭󠁫󠁳󠁡󠁿	FM-KSA	Kosrae	Kosrae	U+1F3F4 U+E0066 U+E006D U+E006B U+E0073 U+E0061 U+E007F	
+560	iso3166-2-flag	🏴󠁦󠁭󠁰󠁮󠁩󠁿	FM-PNI	Pohnpei	Pohnpei	U+1F3F4 U+E0066 U+E006D U+E0070 U+E006E U+E0069 U+E007F	
+561	iso3166-2-flag	🏴󠁦󠁭󠁴󠁲󠁫󠁿	FM-TRK	Chuuk	Chuuk	U+1F3F4 U+E0066 U+E006D U+E0074 U+E0072 U+E006B U+E007F	
+562	iso3166-2-flag	🏴󠁦󠁭󠁹󠁡󠁰󠁿	FM-YAP	Yap	Yap	U+1F3F4 U+E0066 U+E006D U+E0079 U+E0061 U+E0070 U+E007F	
+563	iso3166-2-flag	🏴󠁨󠁲󠀰󠀱󠁿	HR-01	Zagrebačka županija	Zagrebačka županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0031 U+E007F	
+564	iso3166-2-flag	🏴󠁨󠁲󠀰󠀲󠁿	HR-02	Krapinsko-zagorska županija	Krapinsko-zagorska županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0032 U+E007F	
+565	iso3166-2-flag	🏴󠁨󠁲󠀰󠀳󠁿	HR-03	Sisačko-moslavačka županija	Sisačko-moslavačka županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0033 U+E007F	
+566	iso3166-2-flag	🏴󠁨󠁲󠀰󠀴󠁿	HR-04	Karlovačka županija	Karlovačka županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0034 U+E007F	
+567	iso3166-2-flag	🏴󠁨󠁲󠀰󠀵󠁿	HR-05	Varaždinska županija	Varaždinska županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0035 U+E007F	
+568	iso3166-2-flag	🏴󠁨󠁲󠀰󠀶󠁿	HR-06	Koprivničko-križevačka županija	Koprivničko-križevačka županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0036 U+E007F	
+569	iso3166-2-flag	🏴󠁨󠁲󠀰󠀷󠁿	HR-07	Bjelovarsko-bilogorska županija	Bjelovarsko-bilogorska županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0037 U+E007F	
+570	iso3166-2-flag	🏴󠁨󠁲󠀰󠀸󠁿	HR-08	Primorsko-goranska županija	Primorsko-goranska županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0038 U+E007F	
+571	iso3166-2-flag	🏴󠁨󠁲󠀰󠀹󠁿	HR-09	Ličko-senjska županija	Ličko-senjska županija	U+1F3F4 U+E0068 U+E0072 U+E0030 U+E0039 U+E007F	
+572	iso3166-2-flag	🏴󠁨󠁲󠀱󠀰󠁿	HR-10	Virovitičko-podravska županija	Virovitičko-podravska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0030 U+E007F	
+573	iso3166-2-flag	🏴󠁨󠁲󠀱󠀱󠁿	HR-11	Požeško-slavonska županija	Požeško-slavonska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0031 U+E007F	
+574	iso3166-2-flag	🏴󠁨󠁲󠀱󠀲󠁿	HR-12	Brodsko-posavska županija	Brodsko-posavska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0032 U+E007F	
+575	iso3166-2-flag	🏴󠁨󠁲󠀱󠀳󠁿	HR-13	Zadarska županija	Zadarska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0033 U+E007F	
+576	iso3166-2-flag	🏴󠁨󠁲󠀱󠀴󠁿	HR-14	Osječko-baranjska županija	Osječko-baranjska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0034 U+E007F	
+577	iso3166-2-flag	🏴󠁨󠁲󠀱󠀵󠁿	HR-15	Šibensko-kninska županija	Šibensko-kninska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0035 U+E007F	
+578	iso3166-2-flag	🏴󠁨󠁲󠀱󠀶󠁿	HR-16	Vukovarsko-srijemska županija	Vukovarsko-srijemska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0036 U+E007F	
+579	iso3166-2-flag	🏴󠁨󠁲󠀱󠀷󠁿	HR-17	Splitsko-dalmatinska županija	Splitsko-dalmatinska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0037 U+E007F	
+580	iso3166-2-flag	🏴󠁨󠁲󠀱󠀸󠁿	HR-18	Istarska županija	Istarska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0038 U+E007F	
+581	iso3166-2-flag	🏴󠁨󠁲󠀱󠀹󠁿	HR-19	Dubrovačko-neretvanska županija	Dubrovačko-neretvanska županija	U+1F3F4 U+E0068 U+E0072 U+E0031 U+E0039 U+E007F	
+582	iso3166-2-flag	🏴󠁨󠁲󠀲󠀰󠁿	HR-20	Međimurska županija	Međimurska županija	U+1F3F4 U+E0068 U+E0072 U+E0032 U+E0030 U+E007F	
+583	iso3166-2-flag	🏴󠁨󠁲󠀲󠀱󠁿	HR-21	Grad Zagreb	Grad Zagreb	U+1F3F4 U+E0068 U+E0072 U+E0032 U+E0031 U+E007F	
+584	iso3166-2-flag	🏴󠁨󠁵󠁢󠁡󠁿	HU-BA	Baranya	Baranya	U+1F3F4 U+E0068 U+E0075 U+E0062 U+E0061 U+E007F	
+585	iso3166-2-flag	🏴󠁨󠁵󠁢󠁥󠁿	HU-BE	Békés	Békés	U+1F3F4 U+E0068 U+E0075 U+E0062 U+E0065 U+E007F	
+586	iso3166-2-flag	🏴󠁨󠁵󠁢󠁫󠁿	HU-BK	Bács-Kiskun	Bács-Kiskun	U+1F3F4 U+E0068 U+E0075 U+E0062 U+E006B U+E007F	
+587	iso3166-2-flag	🏴󠁨󠁵󠁢󠁵󠁿	HU-BU	Budapest	Budapest	U+1F3F4 U+E0068 U+E0075 U+E0062 U+E0075 U+E007F	
+588	iso3166-2-flag	🏴󠁨󠁵󠁢󠁺󠁿	HU-BZ	Borsod-Abaúj-Zemplén	Borsod-Abaúj-Zemplén	U+1F3F4 U+E0068 U+E0075 U+E0062 U+E007A U+E007F	
+589	iso3166-2-flag	🏴󠁨󠁵󠁣󠁳󠁿	HU-CS	Csongrád-Csanád	Csongrád-Csanád	U+1F3F4 U+E0068 U+E0075 U+E0063 U+E0073 U+E007F	
+590	iso3166-2-flag	🏴󠁨󠁵󠁦󠁥󠁿	HU-FE	Fejér	Fejér	U+1F3F4 U+E0068 U+E0075 U+E0066 U+E0065 U+E007F	
+591	iso3166-2-flag	🏴󠁨󠁵󠁧󠁳󠁿	HU-GS	Győr-Moson-Sopron	Győr-Moson-Sopron	U+1F3F4 U+E0068 U+E0075 U+E0067 U+E0073 U+E007F	
+592	iso3166-2-flag	🏴󠁨󠁵󠁨󠁢󠁿	HU-HB	Hajdú-Bihar	Hajdú-Bihar	U+1F3F4 U+E0068 U+E0075 U+E0068 U+E0062 U+E007F	
+593	iso3166-2-flag	🏴󠁨󠁵󠁨󠁥󠁿	HU-HE	Heves	Heves	U+1F3F4 U+E0068 U+E0075 U+E0068 U+E0065 U+E007F	
+594	iso3166-2-flag	🏴󠁨󠁵󠁪󠁮󠁿	HU-JN	Jász-Nagykun-Szolnok	Jász-Nagykun-Szolnok	U+1F3F4 U+E0068 U+E0075 U+E006A U+E006E U+E007F	
+595	iso3166-2-flag	🏴󠁨󠁵󠁫󠁥󠁿	HU-KE	Komárom-Esztergom	Komárom-Esztergom	U+1F3F4 U+E0068 U+E0075 U+E006B U+E0065 U+E007F	
+596	iso3166-2-flag	🏴󠁨󠁵󠁮󠁯󠁿	HU-NO	Nógrád	Nógrád	U+1F3F4 U+E0068 U+E0075 U+E006E U+E006F U+E007F	
+597	iso3166-2-flag	🏴󠁨󠁵󠁰󠁥󠁿	HU-PE	Pest	Pest	U+1F3F4 U+E0068 U+E0075 U+E0070 U+E0065 U+E007F	
+598	iso3166-2-flag	🏴󠁨󠁵󠁳󠁯󠁿	HU-SO	Somogy	Somogy	U+1F3F4 U+E0068 U+E0075 U+E0073 U+E006F U+E007F	
+599	iso3166-2-flag	🏴󠁨󠁵󠁳󠁺󠁿	HU-SZ	Szabolcs-Szatmár-Bereg	Szabolcs-Szatmár-Bereg	U+1F3F4 U+E0068 U+E0075 U+E0073 U+E007A U+E007F	
+600	iso3166-2-flag	🏴󠁨󠁵󠁴󠁯󠁿	HU-TO	Tolna	Tolna	U+1F3F4 U+E0068 U+E0075 U+E0074 U+E006F U+E007F	
+601	iso3166-2-flag	🏴󠁨󠁵󠁶󠁡󠁿	HU-VA	Vas	Vas	U+1F3F4 U+E0068 U+E0075 U+E0076 U+E0061 U+E007F	
+602	iso3166-2-flag	🏴󠁨󠁵󠁶󠁥󠁿	HU-VE	Veszprém	Veszprém	U+1F3F4 U+E0068 U+E0075 U+E0076 U+E0065 U+E007F	
+603	iso3166-2-flag	🏴󠁨󠁵󠁺󠁡󠁿	HU-ZA	Zala	Zala	U+1F3F4 U+E0068 U+E0075 U+E007A U+E0061 U+E007F	
+604	iso3166-2-flag	🏴󠁩󠁤󠁡󠁣󠁿	ID-AC	Aceh	Aceh	U+1F3F4 U+E0069 U+E0064 U+E0061 U+E0063 U+E007F	
+605	iso3166-2-flag	🏴󠁩󠁤󠁢󠁡󠁿	ID-BA	Bali	Bali	U+1F3F4 U+E0069 U+E0064 U+E0062 U+E0061 U+E007F	
+606	iso3166-2-flag	🏴󠁩󠁤󠁢󠁢󠁿	ID-BB	Kepulauan Bangka Belitung	Kepulauan Bangka Belitung	U+1F3F4 U+E0069 U+E0064 U+E0062 U+E0062 U+E007F	
+607	iso3166-2-flag	🏴󠁩󠁤󠁢󠁥󠁿	ID-BE	Bengkulu	Bengkulu	U+1F3F4 U+E0069 U+E0064 U+E0062 U+E0065 U+E007F	
+608	iso3166-2-flag	🏴󠁩󠁤󠁢󠁴󠁿	ID-BT	Banten	Banten	U+1F3F4 U+E0069 U+E0064 U+E0062 U+E0074 U+E007F	
+609	iso3166-2-flag	🏴󠁩󠁤󠁧󠁯󠁿	ID-GO	Gorontalo	Gorontalo	U+1F3F4 U+E0069 U+E0064 U+E0067 U+E006F U+E007F	
+610	iso3166-2-flag	🏴󠁩󠁤󠁪󠁡󠁿	ID-JA	Jambi	Jambi	U+1F3F4 U+E0069 U+E0064 U+E006A U+E0061 U+E007F	
+611	iso3166-2-flag	🏴󠁩󠁤󠁪󠁢󠁿	ID-JB	Jawa Barat	Jawa Barat	U+1F3F4 U+E0069 U+E0064 U+E006A U+E0062 U+E007F	
+612	iso3166-2-flag	🏴󠁩󠁤󠁪󠁩󠁿	ID-JI	Jawa Timur	Jawa Timur	U+1F3F4 U+E0069 U+E0064 U+E006A U+E0069 U+E007F	
+613	iso3166-2-flag	🏴󠁩󠁤󠁪󠁫󠁿	ID-JK	Jakarta Raya	Jakarta Raya	U+1F3F4 U+E0069 U+E0064 U+E006A U+E006B U+E007F	
+614	iso3166-2-flag	🏴󠁩󠁤󠁪󠁴󠁿	ID-JT	Jawa Tengah	Jawa Tengah	U+1F3F4 U+E0069 U+E0064 U+E006A U+E0074 U+E007F	
+615	iso3166-2-flag	🏴󠁩󠁤󠁫󠁢󠁿	ID-KB	Kalimantan Barat	Kalimantan Barat	U+1F3F4 U+E0069 U+E0064 U+E006B U+E0062 U+E007F	
+616	iso3166-2-flag	🏴󠁩󠁤󠁫󠁩󠁿	ID-KI	Kalimantan Timur	Kalimantan Timur	U+1F3F4 U+E0069 U+E0064 U+E006B U+E0069 U+E007F	
+617	iso3166-2-flag	🏴󠁩󠁤󠁫󠁲󠁿	ID-KR	Kepulauan Riau	Kepulauan Riau	U+1F3F4 U+E0069 U+E0064 U+E006B U+E0072 U+E007F	
+618	iso3166-2-flag	🏴󠁩󠁤󠁫󠁳󠁿	ID-KS	Kalimantan Selatan	Kalimantan Selatan	U+1F3F4 U+E0069 U+E0064 U+E006B U+E0073 U+E007F	
+619	iso3166-2-flag	🏴󠁩󠁤󠁫󠁴󠁿	ID-KT	Kalimantan Tengah	Kalimantan Tengah	U+1F3F4 U+E0069 U+E0064 U+E006B U+E0074 U+E007F	
+620	iso3166-2-flag	🏴󠁩󠁤󠁫󠁵󠁿	ID-KU	Kalimantan Utara	Kalimantan Utara	U+1F3F4 U+E0069 U+E0064 U+E006B U+E0075 U+E007F	
+621	iso3166-2-flag	🏴󠁩󠁤󠁬󠁡󠁿	ID-LA	Lampung	Lampung	U+1F3F4 U+E0069 U+E0064 U+E006C U+E0061 U+E007F	
+622	iso3166-2-flag	🏴󠁩󠁤󠁭󠁡󠁿	ID-MA	Maluku	Maluku	U+1F3F4 U+E0069 U+E0064 U+E006D U+E0061 U+E007F	
+623	iso3166-2-flag	🏴󠁩󠁤󠁭󠁵󠁿	ID-MU	Maluku Utara	Maluku Utara	U+1F3F4 U+E0069 U+E0064 U+E006D U+E0075 U+E007F	
+624	iso3166-2-flag	🏴󠁩󠁤󠁮󠁢󠁿	ID-NB	Nusa Tenggara Barat	Nusa Tenggara Barat	U+1F3F4 U+E0069 U+E0064 U+E006E U+E0062 U+E007F	
+625	iso3166-2-flag	🏴󠁩󠁤󠁮󠁴󠁿	ID-NT	Nusa Tenggara Timur	Nusa Tenggara Timur	U+1F3F4 U+E0069 U+E0064 U+E006E U+E0074 U+E007F	
+626	iso3166-2-flag	🏴󠁩󠁤󠁰󠁡󠁿	ID-PA	Papua	Papua	U+1F3F4 U+E0069 U+E0064 U+E0070 U+E0061 U+E007F	
+627	iso3166-2-flag	🏴󠁩󠁤󠁰󠁢󠁿	ID-PB	Papua Barat	Papua Barat	U+1F3F4 U+E0069 U+E0064 U+E0070 U+E0062 U+E007F	
+628	iso3166-2-flag	🏴󠁩󠁤󠁰󠁤󠁿	ID-PD	Papua Barat Daya	Papua Barat Daya	U+1F3F4 U+E0069 U+E0064 U+E0070 U+E0064 U+E007F	
+629	iso3166-2-flag	🏴󠁩󠁤󠁰󠁥󠁿	ID-PE	Papua Pengunungan	Papua Pengunungan	U+1F3F4 U+E0069 U+E0064 U+E0070 U+E0065 U+E007F	
+630	iso3166-2-flag	🏴󠁩󠁤󠁰󠁳󠁿	ID-PS	Papua Selatan	Papua Selatan	U+1F3F4 U+E0069 U+E0064 U+E0070 U+E0073 U+E007F	
+631	iso3166-2-flag	🏴󠁩󠁤󠁰󠁴󠁿	ID-PT	Papua Tengah	Papua Tengah	U+1F3F4 U+E0069 U+E0064 U+E0070 U+E0074 U+E007F	
+632	iso3166-2-flag	🏴󠁩󠁤󠁲󠁩󠁿	ID-RI	Riau	Riau	U+1F3F4 U+E0069 U+E0064 U+E0072 U+E0069 U+E007F	
+633	iso3166-2-flag	🏴󠁩󠁤󠁳󠁡󠁿	ID-SA	Sulawesi Utara	Sulawesi Utara	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0061 U+E007F	
+634	iso3166-2-flag	🏴󠁩󠁤󠁳󠁢󠁿	ID-SB	Sumatera Barat	Sumatera Barat	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0062 U+E007F	
+635	iso3166-2-flag	🏴󠁩󠁤󠁳󠁧󠁿	ID-SG	Sulawesi Tenggara	Sulawesi Tenggara	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0067 U+E007F	
+636	iso3166-2-flag	🏴󠁩󠁤󠁳󠁮󠁿	ID-SN	Sulawesi Selatan	Sulawesi Selatan	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E006E U+E007F	
+637	iso3166-2-flag	🏴󠁩󠁤󠁳󠁲󠁿	ID-SR	Sulawesi Barat	Sulawesi Barat	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0072 U+E007F	
+638	iso3166-2-flag	🏴󠁩󠁤󠁳󠁳󠁿	ID-SS	Sumatera Selatan	Sumatera Selatan	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0073 U+E007F	
+639	iso3166-2-flag	🏴󠁩󠁤󠁳󠁴󠁿	ID-ST	Sulawesi Tengah	Sulawesi Tengah	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0074 U+E007F	
+640	iso3166-2-flag	🏴󠁩󠁤󠁳󠁵󠁿	ID-SU	Sumatera Utara	Sumatera Utara	U+1F3F4 U+E0069 U+E0064 U+E0073 U+E0075 U+E007F	
+641	iso3166-2-flag	🏴󠁩󠁤󠁹󠁯󠁿	ID-YO	Yogyakarta	Yogyakarta	U+1F3F4 U+E0069 U+E0064 U+E0079 U+E006F U+E007F	
+642	iso3166-2-flag	🏴󠁩󠁴󠀲󠀱󠁿	IT-21	Piemonte	Piemonte	U+1F3F4 U+E0069 U+E0074 U+E0032 U+E0031 U+E007F	
+643	iso3166-2-flag	🏴󠁩󠁴󠀲󠀳󠁿	IT-23	Val d'Aoste	Val d'Aoste	U+1F3F4 U+E0069 U+E0074 U+E0032 U+E0033 U+E007F	
+644	iso3166-2-flag	🏴󠁩󠁴󠀲󠀵󠁿	IT-25	Lombardia	Lombardia	U+1F3F4 U+E0069 U+E0074 U+E0032 U+E0035 U+E007F	
+645	iso3166-2-flag	🏴󠁩󠁴󠀳󠀲󠁿	IT-32	Trentino-Alto Adige	Trentino-Alto Adige	U+1F3F4 U+E0069 U+E0074 U+E0033 U+E0032 U+E007F	
+646	iso3166-2-flag	🏴󠁩󠁴󠀳󠀴󠁿	IT-34	Veneto	Veneto	U+1F3F4 U+E0069 U+E0074 U+E0033 U+E0034 U+E007F	
+647	iso3166-2-flag	🏴󠁩󠁴󠀳󠀶󠁿	IT-36	Friuli Venezia Giulia	Friuli Venezia Giulia	U+1F3F4 U+E0069 U+E0074 U+E0033 U+E0036 U+E007F	
+648	iso3166-2-flag	🏴󠁩󠁴󠀴󠀲󠁿	IT-42	Liguria	Liguria	U+1F3F4 U+E0069 U+E0074 U+E0034 U+E0032 U+E007F	
+649	iso3166-2-flag	🏴󠁩󠁴󠀴󠀵󠁿	IT-45	Emilia-Romagna	Emilia-Romagna	U+1F3F4 U+E0069 U+E0074 U+E0034 U+E0035 U+E007F	
+650	iso3166-2-flag	🏴󠁩󠁴󠀵󠀲󠁿	IT-52	Toscana	Toscana	U+1F3F4 U+E0069 U+E0074 U+E0035 U+E0032 U+E007F	
+651	iso3166-2-flag	🏴󠁩󠁴󠀵󠀵󠁿	IT-55	Umbria	Umbria	U+1F3F4 U+E0069 U+E0074 U+E0035 U+E0035 U+E007F	
+652	iso3166-2-flag	🏴󠁩󠁴󠀵󠀷󠁿	IT-57	Marche	Marche	U+1F3F4 U+E0069 U+E0074 U+E0035 U+E0037 U+E007F	
+653	iso3166-2-flag	🏴󠁩󠁴󠀶󠀲󠁿	IT-62	Lazio	Lazio	U+1F3F4 U+E0069 U+E0074 U+E0036 U+E0032 U+E007F	
+654	iso3166-2-flag	🏴󠁩󠁴󠀶󠀵󠁿	IT-65	Abruzzo	Abruzzo	U+1F3F4 U+E0069 U+E0074 U+E0036 U+E0035 U+E007F	
+655	iso3166-2-flag	🏴󠁩󠁴󠀶󠀷󠁿	IT-67	Molise	Molise	U+1F3F4 U+E0069 U+E0074 U+E0036 U+E0037 U+E007F	
+656	iso3166-2-flag	🏴󠁩󠁴󠀷󠀲󠁿	IT-72	Campania	Campania	U+1F3F4 U+E0069 U+E0074 U+E0037 U+E0032 U+E007F	
+657	iso3166-2-flag	🏴󠁩󠁴󠀷󠀵󠁿	IT-75	Puglia	Puglia	U+1F3F4 U+E0069 U+E0074 U+E0037 U+E0035 U+E007F	
+658	iso3166-2-flag	🏴󠁩󠁴󠀷󠀷󠁿	IT-77	Basilicata	Basilicata	U+1F3F4 U+E0069 U+E0074 U+E0037 U+E0037 U+E007F	
+659	iso3166-2-flag	🏴󠁩󠁴󠀷󠀸󠁿	IT-78	Calabria	Calabria	U+1F3F4 U+E0069 U+E0074 U+E0037 U+E0038 U+E007F	
+660	iso3166-2-flag	🏴󠁩󠁴󠀸󠀲󠁿	IT-82	Sicilia	Sicilia	U+1F3F4 U+E0069 U+E0074 U+E0038 U+E0032 U+E007F	
+661	iso3166-2-flag	🏴󠁩󠁴󠀸󠀸󠁿	IT-88	Sardegna	Sardegna	U+1F3F4 U+E0069 U+E0074 U+E0038 U+E0038 U+E007F	
+662	iso3166-2-flag	🏴󠁫󠁧󠁢󠁿	KG-B	Batken	Batken	U+1F3F4 U+E006B U+E0067 U+E0062 U+E007F	
+663	iso3166-2-flag	🏴󠁫󠁧󠁣󠁿	KG-C	Chüy	Chüy	U+1F3F4 U+E006B U+E0067 U+E0063 U+E007F	
+664	iso3166-2-flag	🏴󠁫󠁧󠁧󠁢󠁿	KG-GB	Bishkek Shaary	Bishkek Shaary	U+1F3F4 U+E006B U+E0067 U+E0067 U+E0062 U+E007F	
+665	iso3166-2-flag	🏴󠁫󠁧󠁧󠁯󠁿	KG-GO	Osh Shaary	Osh Shaary	U+1F3F4 U+E006B U+E0067 U+E0067 U+E006F U+E007F	
+666	iso3166-2-flag	🏴󠁫󠁧󠁪󠁿	KG-J	Jalal-Abad	Jalal-Abad	U+1F3F4 U+E006B U+E0067 U+E006A U+E007F	
+667	iso3166-2-flag	🏴󠁫󠁧󠁮󠁿	KG-N	Naryn	Naryn	U+1F3F4 U+E006B U+E0067 U+E006E U+E007F	
+668	iso3166-2-flag	🏴󠁫󠁧󠁯󠁿	KG-O	Osh	Osh	U+1F3F4 U+E006B U+E0067 U+E006F U+E007F	
+669	iso3166-2-flag	🏴󠁫󠁧󠁴󠁿	KG-T	Talas	Talas	U+1F3F4 U+E006B U+E0067 U+E0074 U+E007F	
+670	iso3166-2-flag	🏴󠁫󠁧󠁹󠁿	KG-Y	Ysyk-Köl	Ysyk-Köl	U+1F3F4 U+E006B U+E0067 U+E0079 U+E007F	
+671	iso3166-2-flag	🏴󠁫󠁭󠁡󠁿	KM-A	Anjouan	Anjouan	U+1F3F4 U+E006B U+E006D U+E0061 U+E007F	
+672	iso3166-2-flag	🏴󠁫󠁭󠁧󠁿	KM-G	Grande Comore	Grande Comore	U+1F3F4 U+E006B U+E006D U+E0067 U+E007F	
+673	iso3166-2-flag	🏴󠁫󠁭󠁭󠁿	KM-M	Mohéli	Mohéli	U+1F3F4 U+E006B U+E006D U+E006D U+E007F	
+674	iso3166-2-flag	🏴󠁬󠁩󠀰󠀱󠁿	LI-01	Balzers	Balzers	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0031 U+E007F	
+675	iso3166-2-flag	🏴󠁬󠁩󠀰󠀲󠁿	LI-02	Eschen	Eschen	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0032 U+E007F	
+676	iso3166-2-flag	🏴󠁬󠁩󠀰󠀳󠁿	LI-03	Gamprin	Gamprin	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0033 U+E007F	
+677	iso3166-2-flag	🏴󠁬󠁩󠀰󠀴󠁿	LI-04	Mauren	Mauren	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0034 U+E007F	
+678	iso3166-2-flag	🏴󠁬󠁩󠀰󠀵󠁿	LI-05	Planken	Planken	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0035 U+E007F	
+679	iso3166-2-flag	🏴󠁬󠁩󠀰󠀶󠁿	LI-06	Ruggell	Ruggell	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0036 U+E007F	
+680	iso3166-2-flag	🏴󠁬󠁩󠀰󠀷󠁿	LI-07	Schaan	Schaan	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0037 U+E007F	
+681	iso3166-2-flag	🏴󠁬󠁩󠀰󠀸󠁿	LI-08	Schellenberg	Schellenberg	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0038 U+E007F	
+682	iso3166-2-flag	🏴󠁬󠁩󠀰󠀹󠁿	LI-09	Triesen	Triesen	U+1F3F4 U+E006C U+E0069 U+E0030 U+E0039 U+E007F	
+683	iso3166-2-flag	🏴󠁬󠁩󠀱󠀰󠁿	LI-10	Triesenberg	Triesenberg	U+1F3F4 U+E006C U+E0069 U+E0031 U+E0030 U+E007F	
+684	iso3166-2-flag	🏴󠁬󠁩󠀱󠀱󠁿	LI-11	Vaduz	Vaduz	U+1F3F4 U+E006C U+E0069 U+E0031 U+E0031 U+E007F	
+685	iso3166-2-flag	🏴󠁬󠁫󠀱󠁿	LK-1	Western Province	Western Province	U+1F3F4 U+E006C U+E006B U+E0031 U+E007F	
+686	iso3166-2-flag	🏴󠁬󠁫󠀲󠁿	LK-2	Central Province	Central Province	U+1F3F4 U+E006C U+E006B U+E0032 U+E007F	
+687	iso3166-2-flag	🏴󠁬󠁫󠀳󠁿	LK-3	Southern Province	Southern Province	U+1F3F4 U+E006C U+E006B U+E0033 U+E007F	
+688	iso3166-2-flag	🏴󠁬󠁫󠀴󠁿	LK-4	Northern Province	Northern Province	U+1F3F4 U+E006C U+E006B U+E0034 U+E007F	
+689	iso3166-2-flag	🏴󠁬󠁫󠀵󠁿	LK-5	Eastern Province	Eastern Province	U+1F3F4 U+E006C U+E006B U+E0035 U+E007F	
+690	iso3166-2-flag	🏴󠁬󠁫󠀶󠁿	LK-6	North Western Province	North Western Province	U+1F3F4 U+E006C U+E006B U+E0036 U+E007F	
+691	iso3166-2-flag	🏴󠁬󠁫󠀷󠁿	LK-7	North Central Province	North Central Province	U+1F3F4 U+E006C U+E006B U+E0037 U+E007F	
+692	iso3166-2-flag	🏴󠁬󠁫󠀸󠁿	LK-8	Uva Province	Uva Province	U+1F3F4 U+E006C U+E006B U+E0038 U+E007F	
+693	iso3166-2-flag	🏴󠁬󠁫󠀹󠁿	LK-9	Sabaragamuwa Province	Sabaragamuwa Province	U+1F3F4 U+E006C U+E006B U+E0039 U+E007F	
+694	iso3166-2-flag	🏴󠁬󠁲󠁢󠁧󠁿	LR-BG	Bong	Bong	U+1F3F4 U+E006C U+E0072 U+E0062 U+E0067 U+E007F	
+695	iso3166-2-flag	🏴󠁬󠁲󠁢󠁭󠁿	LR-BM	Bomi	Bomi	U+1F3F4 U+E006C U+E0072 U+E0062 U+E006D U+E007F	
+696	iso3166-2-flag	🏴󠁬󠁲󠁣󠁭󠁿	LR-CM	Grand Cape Mount	Grand Cape Mount	U+1F3F4 U+E006C U+E0072 U+E0063 U+E006D U+E007F	
+697	iso3166-2-flag	🏴󠁬󠁲󠁧󠁢󠁿	LR-GB	Grand Bassa	Grand Bassa	U+1F3F4 U+E006C U+E0072 U+E0067 U+E0062 U+E007F	
+698	iso3166-2-flag	🏴󠁬󠁲󠁧󠁧󠁿	LR-GG	Grand Gedeh	Grand Gedeh	U+1F3F4 U+E006C U+E0072 U+E0067 U+E0067 U+E007F	
+699	iso3166-2-flag	🏴󠁬󠁲󠁧󠁫󠁿	LR-GK	Grand Kru	Grand Kru	U+1F3F4 U+E006C U+E0072 U+E0067 U+E006B U+E007F	
+700	iso3166-2-flag	🏴󠁬󠁲󠁧󠁰󠁿	LR-GP	Gbarpolu	Gbarpolu	U+1F3F4 U+E006C U+E0072 U+E0067 U+E0070 U+E007F	
+701	iso3166-2-flag	🏴󠁬󠁲󠁬󠁯󠁿	LR-LO	Lofa	Lofa	U+1F3F4 U+E006C U+E0072 U+E006C U+E006F U+E007F	
+702	iso3166-2-flag	🏴󠁬󠁲󠁭󠁧󠁿	LR-MG	Margibi	Margibi	U+1F3F4 U+E006C U+E0072 U+E006D U+E0067 U+E007F	
+703	iso3166-2-flag	🏴󠁬󠁲󠁭󠁯󠁿	LR-MO	Montserrado	Montserrado	U+1F3F4 U+E006C U+E0072 U+E006D U+E006F U+E007F	
+704	iso3166-2-flag	🏴󠁬󠁲󠁭󠁹󠁿	LR-MY	Maryland	Maryland	U+1F3F4 U+E006C U+E0072 U+E006D U+E0079 U+E007F	
+705	iso3166-2-flag	🏴󠁬󠁲󠁮󠁩󠁿	LR-NI	Nimba	Nimba	U+1F3F4 U+E006C U+E0072 U+E006E U+E0069 U+E007F	
+706	iso3166-2-flag	🏴󠁬󠁲󠁲󠁧󠁿	LR-RG	River Gee	River Gee	U+1F3F4 U+E006C U+E0072 U+E0072 U+E0067 U+E007F	
+707	iso3166-2-flag	🏴󠁬󠁲󠁲󠁩󠁿	LR-RI	River Cess	River Cess	U+1F3F4 U+E006C U+E0072 U+E0072 U+E0069 U+E007F	
+708	iso3166-2-flag	🏴󠁬󠁲󠁳󠁩󠁿	LR-SI	Sinoe	Sinoe	U+1F3F4 U+E006C U+E0072 U+E0073 U+E0069 U+E007F	
+709	iso3166-2-flag	🏴󠁭󠁭󠀰󠀱󠁿	MM-01	Sagaing	Sagaing	U+1F3F4 U+E006D U+E006D U+E0030 U+E0031 U+E007F	
+710	iso3166-2-flag	🏴󠁭󠁭󠀰󠀲󠁿	MM-02	Bago	Bago	U+1F3F4 U+E006D U+E006D U+E0030 U+E0032 U+E007F	
+711	iso3166-2-flag	🏴󠁭󠁭󠀰󠀳󠁿	MM-03	Magway	Magway	U+1F3F4 U+E006D U+E006D U+E0030 U+E0033 U+E007F	
+712	iso3166-2-flag	🏴󠁭󠁭󠀰󠀴󠁿	MM-04	Mandalay	Mandalay	U+1F3F4 U+E006D U+E006D U+E0030 U+E0034 U+E007F	
+713	iso3166-2-flag	🏴󠁭󠁭󠀰󠀵󠁿	MM-05	Tanintharyi	Tanintharyi	U+1F3F4 U+E006D U+E006D U+E0030 U+E0035 U+E007F	
+714	iso3166-2-flag	🏴󠁭󠁭󠀰󠀶󠁿	MM-06	Yangon	Yangon	U+1F3F4 U+E006D U+E006D U+E0030 U+E0036 U+E007F	
+715	iso3166-2-flag	🏴󠁭󠁭󠀰󠀷󠁿	MM-07	Ayeyarwady	Ayeyarwady	U+1F3F4 U+E006D U+E006D U+E0030 U+E0037 U+E007F	
+716	iso3166-2-flag	🏴󠁭󠁭󠀱󠀱󠁿	MM-11	Kachin	Kachin	U+1F3F4 U+E006D U+E006D U+E0031 U+E0031 U+E007F	
+717	iso3166-2-flag	🏴󠁭󠁭󠀱󠀲󠁿	MM-12	Kayah	Kayah	U+1F3F4 U+E006D U+E006D U+E0031 U+E0032 U+E007F	
+718	iso3166-2-flag	🏴󠁭󠁭󠀱󠀳󠁿	MM-13	Kayin	Kayin	U+1F3F4 U+E006D U+E006D U+E0031 U+E0033 U+E007F	
+719	iso3166-2-flag	🏴󠁭󠁭󠀱󠀴󠁿	MM-14	Chin	Chin	U+1F3F4 U+E006D U+E006D U+E0031 U+E0034 U+E007F	
+720	iso3166-2-flag	🏴󠁭󠁭󠀱󠀵󠁿	MM-15	Mon	Mon	U+1F3F4 U+E006D U+E006D U+E0031 U+E0035 U+E007F	
+721	iso3166-2-flag	🏴󠁭󠁭󠀱󠀶󠁿	MM-16	Rakhine	Rakhine	U+1F3F4 U+E006D U+E006D U+E0031 U+E0036 U+E007F	
+722	iso3166-2-flag	🏴󠁭󠁭󠀱󠀷󠁿	MM-17	Shan	Shan	U+1F3F4 U+E006D U+E006D U+E0031 U+E0037 U+E007F	
+723	iso3166-2-flag	🏴󠁭󠁭󠀱󠀸󠁿	MM-18	Nay Pyi Taw	Nay Pyi Taw	U+1F3F4 U+E006D U+E006D U+E0031 U+E0038 U+E007F	
+724	iso3166-2-flag	🏴󠁭󠁮󠀰󠀳󠀵󠁿	MN-035	Orhon	Orhon	U+1F3F4 U+E006D U+E006E U+E0030 U+E0033 U+E0035 U+E007F	
+725	iso3166-2-flag	🏴󠁭󠁮󠀰󠀳󠀷󠁿	MN-037	Darhan uul	Darhan uul	U+1F3F4 U+E006D U+E006E U+E0030 U+E0033 U+E0037 U+E007F	
+726	iso3166-2-flag	🏴󠁭󠁮󠀰󠀳󠀹󠁿	MN-039	Hentiy	Hentiy	U+1F3F4 U+E006D U+E006E U+E0030 U+E0033 U+E0039 U+E007F	
+727	iso3166-2-flag	🏴󠁭󠁮󠀰󠀴󠀱󠁿	MN-041	Hövsgöl	Hövsgöl	U+1F3F4 U+E006D U+E006E U+E0030 U+E0034 U+E0031 U+E007F	
+728	iso3166-2-flag	🏴󠁭󠁮󠀰󠀴󠀳󠁿	MN-043	Hovd	Hovd	U+1F3F4 U+E006D U+E006E U+E0030 U+E0034 U+E0033 U+E007F	
+729	iso3166-2-flag	🏴󠁭󠁮󠀰󠀴󠀶󠁿	MN-046	Uvs	Uvs	U+1F3F4 U+E006D U+E006E U+E0030 U+E0034 U+E0036 U+E007F	
+730	iso3166-2-flag	🏴󠁭󠁮󠀰󠀴󠀷󠁿	MN-047	Töv	Töv	U+1F3F4 U+E006D U+E006E U+E0030 U+E0034 U+E0037 U+E007F	
+731	iso3166-2-flag	🏴󠁭󠁮󠀰󠀴󠀹󠁿	MN-049	Selenge	Selenge	U+1F3F4 U+E006D U+E006E U+E0030 U+E0034 U+E0039 U+E007F	
+732	iso3166-2-flag	🏴󠁭󠁮󠀰󠀵󠀱󠁿	MN-051	Sühbaatar	Sühbaatar	U+1F3F4 U+E006D U+E006E U+E0030 U+E0035 U+E0031 U+E007F	
+733	iso3166-2-flag	🏴󠁭󠁮󠀰󠀵󠀳󠁿	MN-053	Ömnögovĭ	Ömnögovĭ	U+1F3F4 U+E006D U+E006E U+E0030 U+E0035 U+E0033 U+E007F	
+734	iso3166-2-flag	🏴󠁭󠁮󠀰󠀵󠀵󠁿	MN-055	Övörhangay	Övörhangay	U+1F3F4 U+E006D U+E006E U+E0030 U+E0035 U+E0035 U+E007F	
+735	iso3166-2-flag	🏴󠁭󠁮󠀰󠀵󠀷󠁿	MN-057	Dzavhan	Dzavhan	U+1F3F4 U+E006D U+E006E U+E0030 U+E0035 U+E0037 U+E007F	
+736	iso3166-2-flag	🏴󠁭󠁮󠀰󠀵󠀹󠁿	MN-059	Dundgovĭ	Dundgovĭ	U+1F3F4 U+E006D U+E006E U+E0030 U+E0035 U+E0039 U+E007F	
+737	iso3166-2-flag	🏴󠁭󠁮󠀰󠀶󠀱󠁿	MN-061	Dornod	Dornod	U+1F3F4 U+E006D U+E006E U+E0030 U+E0036 U+E0031 U+E007F	
+738	iso3166-2-flag	🏴󠁭󠁮󠀰󠀶󠀳󠁿	MN-063	Dornogovĭ	Dornogovĭ	U+1F3F4 U+E006D U+E006E U+E0030 U+E0036 U+E0033 U+E007F	
+739	iso3166-2-flag	🏴󠁭󠁮󠀰󠀶󠀴󠁿	MN-064	Govĭ-Sümber	Govĭ-Sümber	U+1F3F4 U+E006D U+E006E U+E0030 U+E0036 U+E0034 U+E007F	
+740	iso3166-2-flag	🏴󠁭󠁮󠀰󠀶󠀵󠁿	MN-065	Govĭ-Altay	Govĭ-Altay	U+1F3F4 U+E006D U+E006E U+E0030 U+E0036 U+E0035 U+E007F	
+741	iso3166-2-flag	🏴󠁭󠁮󠀰󠀶󠀷󠁿	MN-067	Bulgan	Bulgan	U+1F3F4 U+E006D U+E006E U+E0030 U+E0036 U+E0037 U+E007F	
+742	iso3166-2-flag	🏴󠁭󠁮󠀰󠀶󠀹󠁿	MN-069	Bayanhongor	Bayanhongor	U+1F3F4 U+E006D U+E006E U+E0030 U+E0036 U+E0039 U+E007F	
+743	iso3166-2-flag	🏴󠁭󠁮󠀰󠀷󠀱󠁿	MN-071	Bayan-Ölgiy	Bayan-Ölgiy	U+1F3F4 U+E006D U+E006E U+E0030 U+E0037 U+E0031 U+E007F	
+744	iso3166-2-flag	🏴󠁭󠁮󠀰󠀷󠀳󠁿	MN-073	Arhangay	Arhangay	U+1F3F4 U+E006D U+E006E U+E0030 U+E0037 U+E0033 U+E007F	
+745	iso3166-2-flag	🏴󠁭󠁮󠀱󠁿	MN-1	Ulaanbaatar	Ulaanbaatar	U+1F3F4 U+E006D U+E006E U+E0031 U+E007F	
+746	iso3166-2-flag	🏴󠁭󠁹󠀰󠀱󠁿	MY-01	Johor	Johor	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0031 U+E007F	
+747	iso3166-2-flag	🏴󠁭󠁹󠀰󠀲󠁿	MY-02	Kedah	Kedah	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0032 U+E007F	
+748	iso3166-2-flag	🏴󠁭󠁹󠀰󠀳󠁿	MY-03	Kelantan	Kelantan	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0033 U+E007F	
+749	iso3166-2-flag	🏴󠁭󠁹󠀰󠀴󠁿	MY-04	Melaka	Melaka	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0034 U+E007F	
+750	iso3166-2-flag	🏴󠁭󠁹󠀰󠀵󠁿	MY-05	Negeri Sembilan	Negeri Sembilan	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0035 U+E007F	
+751	iso3166-2-flag	🏴󠁭󠁹󠀰󠀶󠁿	MY-06	Pahang	Pahang	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0036 U+E007F	
+752	iso3166-2-flag	🏴󠁭󠁹󠀰󠀷󠁿	MY-07	Pulau Pinang	Pulau Pinang	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0037 U+E007F	
+753	iso3166-2-flag	🏴󠁭󠁹󠀰󠀸󠁿	MY-08	Perak	Perak	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0038 U+E007F	
+754	iso3166-2-flag	🏴󠁭󠁹󠀰󠀹󠁿	MY-09	Perlis	Perlis	U+1F3F4 U+E006D U+E0079 U+E0030 U+E0039 U+E007F	
+755	iso3166-2-flag	🏴󠁭󠁹󠀱󠀰󠁿	MY-10	Selangor	Selangor	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0030 U+E007F	
+756	iso3166-2-flag	🏴󠁭󠁹󠀱󠀱󠁿	MY-11	Terengganu	Terengganu	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0031 U+E007F	
+757	iso3166-2-flag	🏴󠁭󠁹󠀱󠀲󠁿	MY-12	Sabah	Sabah	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0032 U+E007F	
+758	iso3166-2-flag	🏴󠁭󠁹󠀱󠀳󠁿	MY-13	Sarawak	Sarawak	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0033 U+E007F	
+759	iso3166-2-flag	🏴󠁭󠁹󠀱󠀴󠁿	MY-14	Wilayah Persekutuan Kuala Lumpur	Wilayah Persekutuan Kuala Lumpur	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0034 U+E007F	
+760	iso3166-2-flag	🏴󠁭󠁹󠀱󠀵󠁿	MY-15	Wilayah Persekutuan Labuan	Wilayah Persekutuan Labuan	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0035 U+E007F	
+761	iso3166-2-flag	🏴󠁭󠁹󠀱󠀶󠁿	MY-16	Wilayah Persekutuan Putrajaya	Wilayah Persekutuan Putrajaya	U+1F3F4 U+E006D U+E0079 U+E0031 U+E0036 U+E007F	
+762	iso3166-2-flag	🏴󠁰󠁥󠁡󠁭󠁡󠁿	PE-AMA	Amazonas	Amazonas	U+1F3F4 U+E0070 U+E0065 U+E0061 U+E006D U+E0061 U+E007F	
+763	iso3166-2-flag	🏴󠁰󠁥󠁡󠁮󠁣󠁿	PE-ANC	Ancash	Ancash	U+1F3F4 U+E0070 U+E0065 U+E0061 U+E006E U+E0063 U+E007F	
+764	iso3166-2-flag	🏴󠁰󠁥󠁡󠁰󠁵󠁿	PE-APU	Apurímac	Apurímac	U+1F3F4 U+E0070 U+E0065 U+E0061 U+E0070 U+E0075 U+E007F	
+765	iso3166-2-flag	🏴󠁰󠁥󠁡󠁲󠁥󠁿	PE-ARE	Arequipa	Arequipa	U+1F3F4 U+E0070 U+E0065 U+E0061 U+E0072 U+E0065 U+E007F	
+766	iso3166-2-flag	🏴󠁰󠁥󠁡󠁹󠁡󠁿	PE-AYA	Ayacucho	Ayacucho	U+1F3F4 U+E0070 U+E0065 U+E0061 U+E0079 U+E0061 U+E007F	
+767	iso3166-2-flag	🏴󠁰󠁥󠁣󠁡󠁪󠁿	PE-CAJ	Cajamarca	Cajamarca	U+1F3F4 U+E0070 U+E0065 U+E0063 U+E0061 U+E006A U+E007F	
+768	iso3166-2-flag	🏴󠁰󠁥󠁣󠁡󠁬󠁿	PE-CAL	El Callao	El Callao	U+1F3F4 U+E0070 U+E0065 U+E0063 U+E0061 U+E006C U+E007F	
+769	iso3166-2-flag	🏴󠁰󠁥󠁣󠁵󠁳󠁿	PE-CUS	Cusco	Cusco	U+1F3F4 U+E0070 U+E0065 U+E0063 U+E0075 U+E0073 U+E007F	
+770	iso3166-2-flag	🏴󠁰󠁥󠁨󠁵󠁣󠁿	PE-HUC	Huánuco	Huánuco	U+1F3F4 U+E0070 U+E0065 U+E0068 U+E0075 U+E0063 U+E007F	
+771	iso3166-2-flag	🏴󠁰󠁥󠁨󠁵󠁶󠁿	PE-HUV	Huancavelica	Huancavelica	U+1F3F4 U+E0070 U+E0065 U+E0068 U+E0075 U+E0076 U+E007F	
+772	iso3166-2-flag	🏴󠁰󠁥󠁩󠁣󠁡󠁿	PE-ICA	Ica	Ica	U+1F3F4 U+E0070 U+E0065 U+E0069 U+E0063 U+E0061 U+E007F	
+773	iso3166-2-flag	🏴󠁰󠁥󠁪󠁵󠁮󠁿	PE-JUN	Junín	Junín	U+1F3F4 U+E0070 U+E0065 U+E006A U+E0075 U+E006E U+E007F	
+774	iso3166-2-flag	🏴󠁰󠁥󠁬󠁡󠁬󠁿	PE-LAL	La Libertad	La Libertad	U+1F3F4 U+E0070 U+E0065 U+E006C U+E0061 U+E006C U+E007F	
+775	iso3166-2-flag	🏴󠁰󠁥󠁬󠁡󠁭󠁿	PE-LAM	Lambayeque	Lambayeque	U+1F3F4 U+E0070 U+E0065 U+E006C U+E0061 U+E006D U+E007F	
+776	iso3166-2-flag	🏴󠁰󠁥󠁬󠁩󠁭󠁿	PE-LIM	Lima	Lima	U+1F3F4 U+E0070 U+E0065 U+E006C U+E0069 U+E006D U+E007F	
+777	iso3166-2-flag	🏴󠁰󠁥󠁬󠁯󠁲󠁿	PE-LOR	Loreto	Loreto	U+1F3F4 U+E0070 U+E0065 U+E006C U+E006F U+E0072 U+E007F	
+778	iso3166-2-flag	🏴󠁰󠁥󠁭󠁤󠁤󠁿	PE-MDD	Madre de Dios	Madre de Dios	U+1F3F4 U+E0070 U+E0065 U+E006D U+E0064 U+E0064 U+E007F	
+779	iso3166-2-flag	🏴󠁰󠁥󠁭󠁯󠁱󠁿	PE-MOQ	Moquegua	Moquegua	U+1F3F4 U+E0070 U+E0065 U+E006D U+E006F U+E0071 U+E007F	
+780	iso3166-2-flag	🏴󠁰󠁥󠁰󠁡󠁳󠁿	PE-PAS	Pasco	Pasco	U+1F3F4 U+E0070 U+E0065 U+E0070 U+E0061 U+E0073 U+E007F	
+781	iso3166-2-flag	🏴󠁰󠁥󠁰󠁩󠁵󠁿	PE-PIU	Piura	Piura	U+1F3F4 U+E0070 U+E0065 U+E0070 U+E0069 U+E0075 U+E007F	
+782	iso3166-2-flag	🏴󠁰󠁥󠁰󠁵󠁮󠁿	PE-PUN	Puno	Puno	U+1F3F4 U+E0070 U+E0065 U+E0070 U+E0075 U+E006E U+E007F	
+783	iso3166-2-flag	🏴󠁰󠁥󠁳󠁡󠁭󠁿	PE-SAM	San Martín	San Martín	U+1F3F4 U+E0070 U+E0065 U+E0073 U+E0061 U+E006D U+E007F	
+784	iso3166-2-flag	🏴󠁰󠁥󠁴󠁡󠁣󠁿	PE-TAC	Tacna	Tacna	U+1F3F4 U+E0070 U+E0065 U+E0074 U+E0061 U+E0063 U+E007F	
+785	iso3166-2-flag	🏴󠁰󠁥󠁴󠁵󠁭󠁿	PE-TUM	Tumbes	Tumbes	U+1F3F4 U+E0070 U+E0065 U+E0074 U+E0075 U+E006D U+E007F	
+786	iso3166-2-flag	🏴󠁰󠁥󠁵󠁣󠁡󠁿	PE-UCA	Ucayali	Ucayali	U+1F3F4 U+E0070 U+E0065 U+E0075 U+E0063 U+E0061 U+E007F	
+787	iso3166-2-flag	🏴󠁰󠁧󠁣󠁰󠁫󠁿	PG-CPK	Chimbu	Chimbu	U+1F3F4 U+E0070 U+E0067 U+E0063 U+E0070 U+E006B U+E007F	
+788	iso3166-2-flag	🏴󠁰󠁧󠁣󠁰󠁭󠁿	PG-CPM	Central	Central	U+1F3F4 U+E0070 U+E0067 U+E0063 U+E0070 U+E006D U+E007F	
+789	iso3166-2-flag	🏴󠁰󠁧󠁥󠁢󠁲󠁿	PG-EBR	East New Britain	East New Britain	U+1F3F4 U+E0070 U+E0067 U+E0065 U+E0062 U+E0072 U+E007F	
+790	iso3166-2-flag	🏴󠁰󠁧󠁥󠁨󠁧󠁿	PG-EHG	Eastern Highlands	Eastern Highlands	U+1F3F4 U+E0070 U+E0067 U+E0065 U+E0068 U+E0067 U+E007F	
+791	iso3166-2-flag	🏴󠁰󠁧󠁥󠁰󠁷󠁿	PG-EPW	Enga	Enga	U+1F3F4 U+E0070 U+E0067 U+E0065 U+E0070 U+E0077 U+E007F	
+792	iso3166-2-flag	🏴󠁰󠁧󠁥󠁳󠁷󠁿	PG-ESW	East Sepik	East Sepik	U+1F3F4 U+E0070 U+E0067 U+E0065 U+E0073 U+E0077 U+E007F	
+793	iso3166-2-flag	🏴󠁰󠁧󠁧󠁰󠁫󠁿	PG-GPK	Gulf	Gulf	U+1F3F4 U+E0070 U+E0067 U+E0067 U+E0070 U+E006B U+E007F	
+794	iso3166-2-flag	🏴󠁰󠁧󠁨󠁬󠁡󠁿	PG-HLA	Hela	Hela	U+1F3F4 U+E0070 U+E0067 U+E0068 U+E006C U+E0061 U+E007F	
+795	iso3166-2-flag	🏴󠁰󠁧󠁪󠁷󠁫󠁿	PG-JWK	Jiwaka	Jiwaka	U+1F3F4 U+E0070 U+E0067 U+E006A U+E0077 U+E006B U+E007F	
+796	iso3166-2-flag	🏴󠁰󠁧󠁭󠁢󠁡󠁿	PG-MBA	Milne Bay	Milne Bay	U+1F3F4 U+E0070 U+E0067 U+E006D U+E0062 U+E0061 U+E007F	
+797	iso3166-2-flag	🏴󠁰󠁧󠁭󠁰󠁬󠁿	PG-MPL	Morobe	Morobe	U+1F3F4 U+E0070 U+E0067 U+E006D U+E0070 U+E006C U+E007F	
+798	iso3166-2-flag	🏴󠁰󠁧󠁭󠁰󠁭󠁿	PG-MPM	Madang	Madang	U+1F3F4 U+E0070 U+E0067 U+E006D U+E0070 U+E006D U+E007F	
+799	iso3166-2-flag	🏴󠁰󠁧󠁭󠁲󠁬󠁿	PG-MRL	Manus	Manus	U+1F3F4 U+E0070 U+E0067 U+E006D U+E0072 U+E006C U+E007F	
+800	iso3166-2-flag	🏴󠁰󠁧󠁮󠁣󠁤󠁿	PG-NCD	National Capital District (Port Moresby)	National Capital District (Port Moresby)	U+1F3F4 U+E0070 U+E0067 U+E006E U+E0063 U+E0064 U+E007F	
+801	iso3166-2-flag	🏴󠁰󠁧󠁮󠁩󠁫󠁿	PG-NIK	New Ireland	New Ireland	U+1F3F4 U+E0070 U+E0067 U+E006E U+E0069 U+E006B U+E007F	
+802	iso3166-2-flag	🏴󠁰󠁧󠁮󠁰󠁰󠁿	PG-NPP	Northern	Northern	U+1F3F4 U+E0070 U+E0067 U+E006E U+E0070 U+E0070 U+E007F	
+803	iso3166-2-flag	🏴󠁰󠁧󠁮󠁳󠁢󠁿	PG-NSB	Bougainville	Bougainville	U+1F3F4 U+E0070 U+E0067 U+E006E U+E0073 U+E0062 U+E007F	
+804	iso3166-2-flag	🏴󠁰󠁧󠁳󠁡󠁮󠁿	PG-SAN	West Sepik	West Sepik	U+1F3F4 U+E0070 U+E0067 U+E0073 U+E0061 U+E006E U+E007F	
+805	iso3166-2-flag	🏴󠁰󠁧󠁳󠁨󠁭󠁿	PG-SHM	Southern Highlands	Southern Highlands	U+1F3F4 U+E0070 U+E0067 U+E0073 U+E0068 U+E006D U+E007F	
+806	iso3166-2-flag	🏴󠁰󠁧󠁷󠁢󠁫󠁿	PG-WBK	West New Britain	West New Britain	U+1F3F4 U+E0070 U+E0067 U+E0077 U+E0062 U+E006B U+E007F	
+807	iso3166-2-flag	🏴󠁰󠁧󠁷󠁨󠁭󠁿	PG-WHM	Western Highlands	Western Highlands	U+1F3F4 U+E0070 U+E0067 U+E0077 U+E0068 U+E006D U+E007F	
+808	iso3166-2-flag	🏴󠁰󠁧󠁷󠁰󠁤󠁿	PG-WPD	Western	Western	U+1F3F4 U+E0070 U+E0067 U+E0077 U+E0070 U+E0064 U+E007F	
+809	iso3166-2-flag	🏴󠁰󠁹󠀱󠁿	PY-1	Concepción	Concepción	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E007F	
+810	iso3166-2-flag	🏴󠁰󠁹󠀱󠀰󠁿	PY-10	Alto Paraná	Alto Paraná	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0030 U+E007F	
+811	iso3166-2-flag	🏴󠁰󠁹󠀱󠀱󠁿	PY-11	Central	Central	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0031 U+E007F	
+812	iso3166-2-flag	🏴󠁰󠁹󠀱󠀲󠁿	PY-12	Ñeembucú	Ñeembucú	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0032 U+E007F	
+813	iso3166-2-flag	🏴󠁰󠁹󠀱󠀳󠁿	PY-13	Amambay	Amambay	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0033 U+E007F	
+814	iso3166-2-flag	🏴󠁰󠁹󠀱󠀴󠁿	PY-14	Canindeyú	Canindeyú	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0034 U+E007F	
+815	iso3166-2-flag	🏴󠁰󠁹󠀱󠀵󠁿	PY-15	Presidente Hayes	Presidente Hayes	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0035 U+E007F	
+816	iso3166-2-flag	🏴󠁰󠁹󠀱󠀶󠁿	PY-16	Alto Paraguay	Alto Paraguay	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0036 U+E007F	
+817	iso3166-2-flag	🏴󠁰󠁹󠀱󠀹󠁿	PY-19	Boquerón	Boquerón	U+1F3F4 U+E0070 U+E0079 U+E0031 U+E0039 U+E007F	
+818	iso3166-2-flag	🏴󠁰󠁹󠀲󠁿	PY-2	San Pedro	San Pedro	U+1F3F4 U+E0070 U+E0079 U+E0032 U+E007F	
+819	iso3166-2-flag	🏴󠁰󠁹󠀳󠁿	PY-3	Cordillera	Cordillera	U+1F3F4 U+E0070 U+E0079 U+E0033 U+E007F	
+820	iso3166-2-flag	🏴󠁰󠁹󠀴󠁿	PY-4	Guairá	Guairá	U+1F3F4 U+E0070 U+E0079 U+E0034 U+E007F	
+821	iso3166-2-flag	🏴󠁰󠁹󠀵󠁿	PY-5	Caaguazú	Caaguazú	U+1F3F4 U+E0070 U+E0079 U+E0035 U+E007F	
+822	iso3166-2-flag	🏴󠁰󠁹󠀶󠁿	PY-6	Caazapá	Caazapá	U+1F3F4 U+E0070 U+E0079 U+E0036 U+E007F	
+823	iso3166-2-flag	🏴󠁰󠁹󠀷󠁿	PY-7	Itapúa	Itapúa	U+1F3F4 U+E0070 U+E0079 U+E0037 U+E007F	
+824	iso3166-2-flag	🏴󠁰󠁹󠀸󠁿	PY-8	Misiones	Misiones	U+1F3F4 U+E0070 U+E0079 U+E0038 U+E007F	
+825	iso3166-2-flag	🏴󠁰󠁹󠀹󠁿	PY-9	Paraguarí	Paraguarí	U+1F3F4 U+E0070 U+E0079 U+E0039 U+E007F	
+826	iso3166-2-flag	🏴󠁰󠁹󠁡󠁳󠁵󠁿	PY-ASU	Asunción	Asunción	U+1F3F4 U+E0070 U+E0079 U+E0061 U+E0073 U+E0075 U+E007F	
+827	iso3166-2-flag	🏴󠁲󠁵󠁡󠁤󠁿	RU-AD	Adygeja, Respublika	Adygeja, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0061 U+E0064 U+E007F	
+828	iso3166-2-flag	🏴󠁲󠁵󠁡󠁬󠁿	RU-AL	Altaj, Respublika	Altaj, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0061 U+E006C U+E007F	
+829	iso3166-2-flag	🏴󠁲󠁵󠁡󠁬󠁴󠁿	RU-ALT	Altajskij kraj	Altajskij kraj	U+1F3F4 U+E0072 U+E0075 U+E0061 U+E006C U+E0074 U+E007F	
+830	iso3166-2-flag	🏴󠁲󠁵󠁡󠁭󠁵󠁿	RU-AMU	Amurskaja oblast'	Amurskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0061 U+E006D U+E0075 U+E007F	
+831	iso3166-2-flag	🏴󠁲󠁵󠁡󠁲󠁫󠁿	RU-ARK	Arhangel'skaja oblast'	Arhangel'skaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0061 U+E0072 U+E006B U+E007F	
+832	iso3166-2-flag	🏴󠁲󠁵󠁡󠁳󠁴󠁿	RU-AST	Astrahanskaja oblast'	Astrahanskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0061 U+E0073 U+E0074 U+E007F	
+833	iso3166-2-flag	🏴󠁲󠁵󠁢󠁡󠁿	RU-BA	Bashkortostan, Respublika	Bashkortostan, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0062 U+E0061 U+E007F	
+834	iso3166-2-flag	🏴󠁲󠁵󠁢󠁥󠁬󠁿	RU-BEL	Belgorodskaja oblast'	Belgorodskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0062 U+E0065 U+E006C U+E007F	
+835	iso3166-2-flag	🏴󠁲󠁵󠁢󠁲󠁹󠁿	RU-BRY	Brjanskaja oblast'	Brjanskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0062 U+E0072 U+E0079 U+E007F	
+836	iso3166-2-flag	🏴󠁲󠁵󠁢󠁵󠁿	RU-BU	Burjatija, Respublika	Burjatija, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0062 U+E0075 U+E007F	
+837	iso3166-2-flag	🏴󠁲󠁵󠁣󠁥󠁿	RU-CE	Chechenskaya Respublika	Chechenskaya Respublika	U+1F3F4 U+E0072 U+E0075 U+E0063 U+E0065 U+E007F	
+838	iso3166-2-flag	🏴󠁲󠁵󠁣󠁨󠁥󠁿	RU-CHE	Chelyabinskaya oblast'	Chelyabinskaya oblast'	U+1F3F4 U+E0072 U+E0075 U+E0063 U+E0068 U+E0065 U+E007F	
+839	iso3166-2-flag	🏴󠁲󠁵󠁣󠁨󠁵󠁿	RU-CHU	Chukotskiy avtonomnyy okrug	Chukotskiy avtonomnyy okrug	U+1F3F4 U+E0072 U+E0075 U+E0063 U+E0068 U+E0075 U+E007F	
+840	iso3166-2-flag	🏴󠁲󠁵󠁣󠁵󠁿	RU-CU	Chuvashskaya Respublika	Chuvashskaya Respublika	U+1F3F4 U+E0072 U+E0075 U+E0063 U+E0075 U+E007F	
+841	iso3166-2-flag	🏴󠁲󠁵󠁤󠁡󠁿	RU-DA	Dagestan, Respublika	Dagestan, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0064 U+E0061 U+E007F	
+842	iso3166-2-flag	🏴󠁲󠁵󠁩󠁮󠁿	RU-IN	Ingushetiya, Respublika	Ingushetiya, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0069 U+E006E U+E007F	
+843	iso3166-2-flag	🏴󠁲󠁵󠁩󠁲󠁫󠁿	RU-IRK	Irkutskaja oblast'	Irkutskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0069 U+E0072 U+E006B U+E007F	
+844	iso3166-2-flag	🏴󠁲󠁵󠁩󠁶󠁡󠁿	RU-IVA	Ivanovskaja oblast'	Ivanovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0069 U+E0076 U+E0061 U+E007F	
+845	iso3166-2-flag	🏴󠁲󠁵󠁫󠁡󠁭󠁿	RU-KAM	Kamchatskiy kray	Kamchatskiy kray	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0061 U+E006D U+E007F	
+846	iso3166-2-flag	🏴󠁲󠁵󠁫󠁢󠁿	RU-KB	Kabardino-Balkarskaja Respublika	Kabardino-Balkarskaja Respublika	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0062 U+E007F	
+847	iso3166-2-flag	🏴󠁲󠁵󠁫󠁣󠁿	RU-KC	Karachayevo-Cherkesskaya Respublika	Karachayevo-Cherkesskaya Respublika	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0063 U+E007F	
+848	iso3166-2-flag	🏴󠁲󠁵󠁫󠁤󠁡󠁿	RU-KDA	Krasnodarskij kraj	Krasnodarskij kraj	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0064 U+E0061 U+E007F	
+849	iso3166-2-flag	🏴󠁲󠁵󠁫󠁥󠁭󠁿	RU-KEM	Kemerovskaja oblast'	Kemerovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0065 U+E006D U+E007F	
+850	iso3166-2-flag	🏴󠁲󠁵󠁫󠁧󠁤󠁿	RU-KGD	Kaliningradskaja oblast'	Kaliningradskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0067 U+E0064 U+E007F	
+851	iso3166-2-flag	🏴󠁲󠁵󠁫󠁧󠁮󠁿	RU-KGN	Kurganskaja oblast'	Kurganskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0067 U+E006E U+E007F	
+852	iso3166-2-flag	🏴󠁲󠁵󠁫󠁨󠁡󠁿	RU-KHA	Habarovskij kraj	Habarovskij kraj	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0068 U+E0061 U+E007F	
+853	iso3166-2-flag	🏴󠁲󠁵󠁫󠁨󠁭󠁿	RU-KHM	Hanty-Mansijskij avtonomnyj okrug	Hanty-Mansijskij avtonomnyj okrug	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0068 U+E006D U+E007F	
+854	iso3166-2-flag	🏴󠁲󠁵󠁫󠁩󠁲󠁿	RU-KIR	Kirovskaja oblast'	Kirovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0069 U+E0072 U+E007F	
+855	iso3166-2-flag	🏴󠁲󠁵󠁫󠁫󠁿	RU-KK	Hakasija, Respublika	Hakasija, Respublika	U+1F3F4 U+E0072 U+E0075 U+E006B U+E006B U+E007F	
+856	iso3166-2-flag	🏴󠁲󠁵󠁫󠁬󠁿	RU-KL	Kalmykija, Respublika	Kalmykija, Respublika	U+1F3F4 U+E0072 U+E0075 U+E006B U+E006C U+E007F	
+857	iso3166-2-flag	🏴󠁲󠁵󠁫󠁬󠁵󠁿	RU-KLU	Kaluzhskaya oblast'	Kaluzhskaya oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E006C U+E0075 U+E007F	
+858	iso3166-2-flag	🏴󠁲󠁵󠁫󠁯󠁿	RU-KO	Komi, Respublika	Komi, Respublika	U+1F3F4 U+E0072 U+E0075 U+E006B U+E006F U+E007F	
+859	iso3166-2-flag	🏴󠁲󠁵󠁫󠁯󠁳󠁿	RU-KOS	Kostromskaja oblast'	Kostromskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E006F U+E0073 U+E007F	
+860	iso3166-2-flag	🏴󠁲󠁵󠁫󠁲󠁿	RU-KR	Karelija, Respublika	Karelija, Respublika	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0072 U+E007F	
+861	iso3166-2-flag	🏴󠁲󠁵󠁫󠁲󠁳󠁿	RU-KRS	Kurskaja oblast'	Kurskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0072 U+E0073 U+E007F	
+862	iso3166-2-flag	🏴󠁲󠁵󠁫󠁹󠁡󠁿	RU-KYA	Krasnojarskij kraj	Krasnojarskij kraj	U+1F3F4 U+E0072 U+E0075 U+E006B U+E0079 U+E0061 U+E007F	
+863	iso3166-2-flag	🏴󠁲󠁵󠁬󠁥󠁮󠁿	RU-LEN	Leningradskaja oblast'	Leningradskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006C U+E0065 U+E006E U+E007F	
+864	iso3166-2-flag	🏴󠁲󠁵󠁬󠁩󠁰󠁿	RU-LIP	Lipeckaja oblast'	Lipeckaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006C U+E0069 U+E0070 U+E007F	
+865	iso3166-2-flag	🏴󠁲󠁵󠁭󠁡󠁧󠁿	RU-MAG	Magadanskaja oblast'	Magadanskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006D U+E0061 U+E0067 U+E007F	
+866	iso3166-2-flag	🏴󠁲󠁵󠁭󠁥󠁿	RU-ME	Marij Èl, Respublika	Marij Èl, Respublika	U+1F3F4 U+E0072 U+E0075 U+E006D U+E0065 U+E007F	
+867	iso3166-2-flag	🏴󠁲󠁵󠁭󠁯󠁿	RU-MO	Mordovija, Respublika	Mordovija, Respublika	U+1F3F4 U+E0072 U+E0075 U+E006D U+E006F U+E007F	
+868	iso3166-2-flag	🏴󠁲󠁵󠁭󠁯󠁳󠁿	RU-MOS	Moskovskaja oblast'	Moskovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006D U+E006F U+E0073 U+E007F	
+869	iso3166-2-flag	🏴󠁲󠁵󠁭󠁯󠁷󠁿	RU-MOW	Moskva	Moskva	U+1F3F4 U+E0072 U+E0075 U+E006D U+E006F U+E0077 U+E007F	
+870	iso3166-2-flag	🏴󠁲󠁵󠁭󠁵󠁲󠁿	RU-MUR	Murmanskaja oblast'	Murmanskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006D U+E0075 U+E0072 U+E007F	
+871	iso3166-2-flag	🏴󠁲󠁵󠁮󠁥󠁮󠁿	RU-NEN	Neneckij avtonomnyj okrug	Neneckij avtonomnyj okrug	U+1F3F4 U+E0072 U+E0075 U+E006E U+E0065 U+E006E U+E007F	
+872	iso3166-2-flag	🏴󠁲󠁵󠁮󠁧󠁲󠁿	RU-NGR	Novgorodskaja oblast'	Novgorodskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006E U+E0067 U+E0072 U+E007F	
+873	iso3166-2-flag	🏴󠁲󠁵󠁮󠁩󠁺󠁿	RU-NIZ	Nizhegorodskaya oblast'	Nizhegorodskaya oblast'	U+1F3F4 U+E0072 U+E0075 U+E006E U+E0069 U+E007A U+E007F	
+874	iso3166-2-flag	🏴󠁲󠁵󠁮󠁶󠁳󠁿	RU-NVS	Novosibirskaja oblast'	Novosibirskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006E U+E0076 U+E0073 U+E007F	
+875	iso3166-2-flag	🏴󠁲󠁵󠁯󠁭󠁳󠁿	RU-OMS	Omskaja oblast'	Omskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006F U+E006D U+E0073 U+E007F	
+876	iso3166-2-flag	🏴󠁲󠁵󠁯󠁲󠁥󠁿	RU-ORE	Orenburgskaja oblast'	Orenburgskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006F U+E0072 U+E0065 U+E007F	
+877	iso3166-2-flag	🏴󠁲󠁵󠁯󠁲󠁬󠁿	RU-ORL	Orlovskaja oblast'	Orlovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E006F U+E0072 U+E006C U+E007F	
+878	iso3166-2-flag	🏴󠁲󠁵󠁰󠁥󠁲󠁿	RU-PER	Permskij kraj	Permskij kraj	U+1F3F4 U+E0072 U+E0075 U+E0070 U+E0065 U+E0072 U+E007F	
+879	iso3166-2-flag	🏴󠁲󠁵󠁰󠁮󠁺󠁿	RU-PNZ	Penzenskaja oblast'	Penzenskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0070 U+E006E U+E007A U+E007F	
+880	iso3166-2-flag	🏴󠁲󠁵󠁰󠁲󠁩󠁿	RU-PRI	Primorskij kraj	Primorskij kraj	U+1F3F4 U+E0072 U+E0075 U+E0070 U+E0072 U+E0069 U+E007F	
+881	iso3166-2-flag	🏴󠁲󠁵󠁰󠁳󠁫󠁿	RU-PSK	Pskovskaja oblast'	Pskovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0070 U+E0073 U+E006B U+E007F	
+882	iso3166-2-flag	🏴󠁲󠁵󠁲󠁯󠁳󠁿	RU-ROS	Rostovskaja oblast'	Rostovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0072 U+E006F U+E0073 U+E007F	
+883	iso3166-2-flag	🏴󠁲󠁵󠁲󠁹󠁡󠁿	RU-RYA	Rjazanskaja oblast'	Rjazanskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0072 U+E0079 U+E0061 U+E007F	
+884	iso3166-2-flag	🏴󠁲󠁵󠁳󠁡󠁿	RU-SA	Saha, Respublika	Saha, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0061 U+E007F	
+885	iso3166-2-flag	🏴󠁲󠁵󠁳󠁡󠁫󠁿	RU-SAK	Sahalinskaja oblast'	Sahalinskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0061 U+E006B U+E007F	
+886	iso3166-2-flag	🏴󠁲󠁵󠁳󠁡󠁭󠁿	RU-SAM	Samarskaja oblast'	Samarskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0061 U+E006D U+E007F	
+887	iso3166-2-flag	🏴󠁲󠁵󠁳󠁡󠁲󠁿	RU-SAR	Saratovskaja oblast'	Saratovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0061 U+E0072 U+E007F	
+888	iso3166-2-flag	🏴󠁲󠁵󠁳󠁥󠁿	RU-SE	Severnaja Osetija, Respublika	Severnaja Osetija, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0065 U+E007F	
+889	iso3166-2-flag	🏴󠁲󠁵󠁳󠁭󠁯󠁿	RU-SMO	Smolenskaja oblast'	Smolenskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E006D U+E006F U+E007F	
+890	iso3166-2-flag	🏴󠁲󠁵󠁳󠁰󠁥󠁿	RU-SPE	Sankt-Peterburg	Sankt-Peterburg	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0070 U+E0065 U+E007F	
+891	iso3166-2-flag	🏴󠁲󠁵󠁳󠁴󠁡󠁿	RU-STA	Stavropol'skij kraj	Stavropol'skij kraj	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0074 U+E0061 U+E007F	
+892	iso3166-2-flag	🏴󠁲󠁵󠁳󠁶󠁥󠁿	RU-SVE	Sverdlovskaja oblast'	Sverdlovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0073 U+E0076 U+E0065 U+E007F	
+893	iso3166-2-flag	🏴󠁲󠁵󠁴󠁡󠁿	RU-TA	Tatarstan, Respublika	Tatarstan, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E0061 U+E007F	
+894	iso3166-2-flag	🏴󠁲󠁵󠁴󠁡󠁭󠁿	RU-TAM	Tambovskaja oblast'	Tambovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E0061 U+E006D U+E007F	
+895	iso3166-2-flag	🏴󠁲󠁵󠁴󠁯󠁭󠁿	RU-TOM	Tomskaja oblast'	Tomskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E006F U+E006D U+E007F	
+896	iso3166-2-flag	🏴󠁲󠁵󠁴󠁵󠁬󠁿	RU-TUL	Tul'skaja oblast'	Tul'skaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E0075 U+E006C U+E007F	
+897	iso3166-2-flag	🏴󠁲󠁵󠁴󠁶󠁥󠁿	RU-TVE	Tverskaja oblast'	Tverskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E0076 U+E0065 U+E007F	
+898	iso3166-2-flag	🏴󠁲󠁵󠁴󠁹󠁿	RU-TY	Tyva, Respublika	Tyva, Respublika	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E0079 U+E007F	
+899	iso3166-2-flag	🏴󠁲󠁵󠁴󠁹󠁵󠁿	RU-TYU	Tjumenskaja oblast'	Tjumenskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0074 U+E0079 U+E0075 U+E007F	
+900	iso3166-2-flag	🏴󠁲󠁵󠁵󠁤󠁿	RU-UD	Udmurtskaja Respublika	Udmurtskaja Respublika	U+1F3F4 U+E0072 U+E0075 U+E0075 U+E0064 U+E007F	
+901	iso3166-2-flag	🏴󠁲󠁵󠁵󠁬󠁹󠁿	RU-ULY	Ul'janovskaja oblast'	Ul'janovskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0075 U+E006C U+E0079 U+E007F	
+902	iso3166-2-flag	🏴󠁲󠁵󠁶󠁧󠁧󠁿	RU-VGG	Volgogradskaja oblast'	Volgogradskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0076 U+E0067 U+E0067 U+E007F	
+903	iso3166-2-flag	🏴󠁲󠁵󠁶󠁬󠁡󠁿	RU-VLA	Vladimirskaja oblast'	Vladimirskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0076 U+E006C U+E0061 U+E007F	
+904	iso3166-2-flag	🏴󠁲󠁵󠁶󠁬󠁧󠁿	RU-VLG	Vologodskaja oblast'	Vologodskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0076 U+E006C U+E0067 U+E007F	
+905	iso3166-2-flag	🏴󠁲󠁵󠁶󠁯󠁲󠁿	RU-VOR	Voronezhskaya oblast'	Voronezhskaya oblast'	U+1F3F4 U+E0072 U+E0075 U+E0076 U+E006F U+E0072 U+E007F	
+906	iso3166-2-flag	🏴󠁲󠁵󠁹󠁡󠁮󠁿	RU-YAN	Jamalo-Neneckij avtonomnyj okrug	Jamalo-Neneckij avtonomnyj okrug	U+1F3F4 U+E0072 U+E0075 U+E0079 U+E0061 U+E006E U+E007F	
+907	iso3166-2-flag	🏴󠁲󠁵󠁹󠁡󠁲󠁿	RU-YAR	Jaroslavskaja oblast'	Jaroslavskaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0079 U+E0061 U+E0072 U+E007F	
+908	iso3166-2-flag	🏴󠁲󠁵󠁹󠁥󠁶󠁿	RU-YEV	Evrejskaja avtonomnaja oblast'	Evrejskaja avtonomnaja oblast'	U+1F3F4 U+E0072 U+E0075 U+E0079 U+E0065 U+E0076 U+E007F	
+909	iso3166-2-flag	🏴󠁲󠁵󠁺󠁡󠁢󠁿	RU-ZAB	Zabajkal'skij kraj	Zabajkal'skij kraj	U+1F3F4 U+E0072 U+E0075 U+E007A U+E0061 U+E0062 U+E007F	
+910	iso3166-2-flag	🏴󠁳󠁢󠁣󠁥󠁿	SB-CE	Central	Central	U+1F3F4 U+E0073 U+E0062 U+E0063 U+E0065 U+E007F	
+911	iso3166-2-flag	🏴󠁳󠁢󠁣󠁨󠁿	SB-CH	Choiseul	Choiseul	U+1F3F4 U+E0073 U+E0062 U+E0063 U+E0068 U+E007F	
+912	iso3166-2-flag	🏴󠁳󠁢󠁣󠁴󠁿	SB-CT	Capital Territory (Honiara)	Capital Territory (Honiara)	U+1F3F4 U+E0073 U+E0062 U+E0063 U+E0074 U+E007F	
+913	iso3166-2-flag	🏴󠁳󠁢󠁧󠁵󠁿	SB-GU	Guadalcanal	Guadalcanal	U+1F3F4 U+E0073 U+E0062 U+E0067 U+E0075 U+E007F	
+914	iso3166-2-flag	🏴󠁳󠁢󠁩󠁳󠁿	SB-IS	Isabel	Isabel	U+1F3F4 U+E0073 U+E0062 U+E0069 U+E0073 U+E007F	
+915	iso3166-2-flag	🏴󠁳󠁢󠁭󠁫󠁿	SB-MK	Makira-Ulawa	Makira-Ulawa	U+1F3F4 U+E0073 U+E0062 U+E006D U+E006B U+E007F	
+916	iso3166-2-flag	🏴󠁳󠁢󠁭󠁬󠁿	SB-ML	Malaita	Malaita	U+1F3F4 U+E0073 U+E0062 U+E006D U+E006C U+E007F	
+917	iso3166-2-flag	🏴󠁳󠁢󠁲󠁢󠁿	SB-RB	Rennell and Bellona	Rennell and Bellona	U+1F3F4 U+E0073 U+E0062 U+E0072 U+E0062 U+E007F	
+918	iso3166-2-flag	🏴󠁳󠁢󠁴󠁥󠁿	SB-TE	Temotu	Temotu	U+1F3F4 U+E0073 U+E0062 U+E0074 U+E0065 U+E007F	
+919	iso3166-2-flag	🏴󠁳󠁢󠁷󠁥󠁿	SB-WE	Western	Western	U+1F3F4 U+E0073 U+E0062 U+E0077 U+E0065 U+E007F	
+920	iso3166-2-flag	🏴󠁳󠁫󠁢󠁣󠁿	SK-BC	Banskobystrický kraj	Banskobystrický kraj	U+1F3F4 U+E0073 U+E006B U+E0062 U+E0063 U+E007F	
+921	iso3166-2-flag	🏴󠁳󠁫󠁢󠁬󠁿	SK-BL	Bratislavský kraj	Bratislavský kraj	U+1F3F4 U+E0073 U+E006B U+E0062 U+E006C U+E007F	
+922	iso3166-2-flag	🏴󠁳󠁫󠁫󠁩󠁿	SK-KI	Košický kraj	Košický kraj	U+1F3F4 U+E0073 U+E006B U+E006B U+E0069 U+E007F	
+923	iso3166-2-flag	🏴󠁳󠁫󠁮󠁩󠁿	SK-NI	Nitriansky kraj	Nitriansky kraj	U+1F3F4 U+E0073 U+E006B U+E006E U+E0069 U+E007F	
+924	iso3166-2-flag	🏴󠁳󠁫󠁰󠁶󠁿	SK-PV	Prešovský kraj	Prešovský kraj	U+1F3F4 U+E0073 U+E006B U+E0070 U+E0076 U+E007F	
+925	iso3166-2-flag	🏴󠁳󠁫󠁴󠁡󠁿	SK-TA	Trnavský kraj	Trnavský kraj	U+1F3F4 U+E0073 U+E006B U+E0074 U+E0061 U+E007F	
+926	iso3166-2-flag	🏴󠁳󠁫󠁴󠁣󠁿	SK-TC	Trenčiansky kraj	Trenčiansky kraj	U+1F3F4 U+E0073 U+E006B U+E0074 U+E0063 U+E007F	
+927	iso3166-2-flag	🏴󠁳󠁫󠁺󠁩󠁿	SK-ZI	Žilinský kraj	Žilinský kraj	U+1F3F4 U+E0073 U+E006B U+E007A U+E0069 U+E007F	
+928	iso3166-2-flag	🏴󠁳󠁭󠀰󠀱󠁿	SM-01	Acquaviva	Acquaviva	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0031 U+E007F	
+929	iso3166-2-flag	🏴󠁳󠁭󠀰󠀲󠁿	SM-02	Chiesanuova	Chiesanuova	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0032 U+E007F	
+930	iso3166-2-flag	🏴󠁳󠁭󠀰󠀳󠁿	SM-03	Domagnano	Domagnano	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0033 U+E007F	
+931	iso3166-2-flag	🏴󠁳󠁭󠀰󠀴󠁿	SM-04	Faetano	Faetano	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0034 U+E007F	
+932	iso3166-2-flag	🏴󠁳󠁭󠀰󠀵󠁿	SM-05	Fiorentino	Fiorentino	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0035 U+E007F	
+933	iso3166-2-flag	🏴󠁳󠁭󠀰󠀶󠁿	SM-06	Borgo Maggiore	Borgo Maggiore	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0036 U+E007F	
+934	iso3166-2-flag	🏴󠁳󠁭󠀰󠀷󠁿	SM-07	Città di San Marino	Città di San Marino	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0037 U+E007F	
+935	iso3166-2-flag	🏴󠁳󠁭󠀰󠀸󠁿	SM-08	Montegiardino	Montegiardino	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0038 U+E007F	
+936	iso3166-2-flag	🏴󠁳󠁭󠀰󠀹󠁿	SM-09	Serravalle	Serravalle	U+1F3F4 U+E0073 U+E006D U+E0030 U+E0039 U+E007F	
+937	iso3166-2-flag	🏴󠁵󠁡󠀰󠀵󠁿	UA-05	Vinnytska oblast	Vinnytska oblast	U+1F3F4 U+E0075 U+E0061 U+E0030 U+E0035 U+E007F	
+938	iso3166-2-flag	🏴󠁵󠁡󠀰󠀷󠁿	UA-07	Volynska oblast	Volynska oblast	U+1F3F4 U+E0075 U+E0061 U+E0030 U+E0037 U+E007F	
+939	iso3166-2-flag	🏴󠁵󠁡󠀰󠀹󠁿	UA-09	Luhanska oblast	Luhanska oblast	U+1F3F4 U+E0075 U+E0061 U+E0030 U+E0039 U+E007F	
+940	iso3166-2-flag	🏴󠁵󠁡󠀱󠀲󠁿	UA-12	Dnipropetrovska oblast	Dnipropetrovska oblast	U+1F3F4 U+E0075 U+E0061 U+E0031 U+E0032 U+E007F	
+941	iso3166-2-flag	🏴󠁵󠁡󠀱󠀴󠁿	UA-14	Donetska oblast	Donetska oblast	U+1F3F4 U+E0075 U+E0061 U+E0031 U+E0034 U+E007F	
+942	iso3166-2-flag	🏴󠁵󠁡󠀱󠀸󠁿	UA-18	Zhytomyrska oblast	Zhytomyrska oblast	U+1F3F4 U+E0075 U+E0061 U+E0031 U+E0038 U+E007F	
+943	iso3166-2-flag	🏴󠁵󠁡󠀲󠀱󠁿	UA-21	Zakarpatska oblast	Zakarpatska oblast	U+1F3F4 U+E0075 U+E0061 U+E0032 U+E0031 U+E007F	
+944	iso3166-2-flag	🏴󠁵󠁡󠀲󠀳󠁿	UA-23	Zaporizka oblast	Zaporizka oblast	U+1F3F4 U+E0075 U+E0061 U+E0032 U+E0033 U+E007F	
+945	iso3166-2-flag	🏴󠁵󠁡󠀲󠀶󠁿	UA-26	Ivano-Frankivska oblast	Ivano-Frankivska oblast	U+1F3F4 U+E0075 U+E0061 U+E0032 U+E0036 U+E007F	
+946	iso3166-2-flag	🏴󠁵󠁡󠀳󠀰󠁿	UA-30	Kyiv	Kyiv	U+1F3F4 U+E0075 U+E0061 U+E0033 U+E0030 U+E007F	
+947	iso3166-2-flag	🏴󠁵󠁡󠀳󠀲󠁿	UA-32	Kyivska oblast	Kyivska oblast	U+1F3F4 U+E0075 U+E0061 U+E0033 U+E0032 U+E007F	
+948	iso3166-2-flag	🏴󠁵󠁡󠀳󠀵󠁿	UA-35	Kirovohradska oblast	Kirovohradska oblast	U+1F3F4 U+E0075 U+E0061 U+E0033 U+E0035 U+E007F	
+949	iso3166-2-flag	🏴󠁵󠁡󠀴󠀰󠁿	UA-40	Sevastopol	Sevastopol	U+1F3F4 U+E0075 U+E0061 U+E0034 U+E0030 U+E007F	
+950	iso3166-2-flag	🏴󠁵󠁡󠀴󠀳󠁿	UA-43	Avtonomna Respublika Krym	Avtonomna Respublika Krym	U+1F3F4 U+E0075 U+E0061 U+E0034 U+E0033 U+E007F	
+951	iso3166-2-flag	🏴󠁵󠁡󠀴󠀶󠁿	UA-46	Lvivska oblast	Lvivska oblast	U+1F3F4 U+E0075 U+E0061 U+E0034 U+E0036 U+E007F	
+952	iso3166-2-flag	🏴󠁵󠁡󠀴󠀸󠁿	UA-48	Mykolaivska oblast	Mykolaivska oblast	U+1F3F4 U+E0075 U+E0061 U+E0034 U+E0038 U+E007F	
+953	iso3166-2-flag	🏴󠁵󠁡󠀵󠀱󠁿	UA-51	Odeska oblast	Odeska oblast	U+1F3F4 U+E0075 U+E0061 U+E0035 U+E0031 U+E007F	
+954	iso3166-2-flag	🏴󠁵󠁡󠀵󠀳󠁿	UA-53	Poltavska oblast	Poltavska oblast	U+1F3F4 U+E0075 U+E0061 U+E0035 U+E0033 U+E007F	
+955	iso3166-2-flag	🏴󠁵󠁡󠀵󠀶󠁿	UA-56	Rivnenska oblast	Rivnenska oblast	U+1F3F4 U+E0075 U+E0061 U+E0035 U+E0036 U+E007F	
+956	iso3166-2-flag	🏴󠁵󠁡󠀵󠀹󠁿	UA-59	Sumska oblast	Sumska oblast	U+1F3F4 U+E0075 U+E0061 U+E0035 U+E0039 U+E007F	
+957	iso3166-2-flag	🏴󠁵󠁡󠀶󠀱󠁿	UA-61	Ternopilska oblast	Ternopilska oblast	U+1F3F4 U+E0075 U+E0061 U+E0036 U+E0031 U+E007F	
+958	iso3166-2-flag	🏴󠁵󠁡󠀶󠀳󠁿	UA-63	Kharkivska oblast	Kharkivska oblast	U+1F3F4 U+E0075 U+E0061 U+E0036 U+E0033 U+E007F	
+959	iso3166-2-flag	🏴󠁵󠁡󠀶󠀵󠁿	UA-65	Khersonska oblast	Khersonska oblast	U+1F3F4 U+E0075 U+E0061 U+E0036 U+E0035 U+E007F	
+960	iso3166-2-flag	🏴󠁵󠁡󠀶󠀸󠁿	UA-68	Khmelnytska oblast	Khmelnytska oblast	U+1F3F4 U+E0075 U+E0061 U+E0036 U+E0038 U+E007F	
+961	iso3166-2-flag	🏴󠁵󠁡󠀷󠀱󠁿	UA-71	Cherkaska oblast	Cherkaska oblast	U+1F3F4 U+E0075 U+E0061 U+E0037 U+E0031 U+E007F	
+962	iso3166-2-flag	🏴󠁵󠁡󠀷󠀴󠁿	UA-74	Chernihivska oblast	Chernihivska oblast	U+1F3F4 U+E0075 U+E0061 U+E0037 U+E0034 U+E007F	
+963	iso3166-2-flag	🏴󠁵󠁡󠀷󠀷󠁿	UA-77	Chernivetska oblast	Chernivetska oblast	U+1F3F4 U+E0075 U+E0061 U+E0037 U+E0037 U+E007F	
+964	iso3166-2-flag	🏴󠁶󠁵󠁭󠁡󠁰󠁿	VU-MAP	Malampa	Malampa	U+1F3F4 U+E0076 U+E0075 U+E006D U+E0061 U+E0070 U+E007F	
+965	iso3166-2-flag	🏴󠁶󠁵󠁰󠁡󠁭󠁿	VU-PAM	Pénama	Pénama	U+1F3F4 U+E0076 U+E0075 U+E0070 U+E0061 U+E006D U+E007F	
+966	iso3166-2-flag	🏴󠁶󠁵󠁳󠁡󠁭󠁿	VU-SAM	Sanma	Sanma	U+1F3F4 U+E0076 U+E0075 U+E0073 U+E0061 U+E006D U+E007F	
+967	iso3166-2-flag	🏴󠁶󠁵󠁳󠁥󠁥󠁿	VU-SEE	Shéfa	Shéfa	U+1F3F4 U+E0076 U+E0075 U+E0073 U+E0065 U+E0065 U+E007F	
+968	iso3166-2-flag	🏴󠁶󠁵󠁴󠁡󠁥󠁿	VU-TAE	Taféa	Taféa	U+1F3F4 U+E0076 U+E0075 U+E0074 U+E0061 U+E0065 U+E007F	
+969	iso3166-2-flag	🏴󠁶󠁵󠁴󠁯󠁢󠁿	VU-TOB	Torba	Torba	U+1F3F4 U+E0076 U+E0075 U+E0074 U+E006F U+E0062 U+E007F	
